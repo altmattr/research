@@ -1,0 +1,77 @@
+# Canonical venue names used by the landscape generator.
+# OpenAlex source IDs can be added once resolved; discover.py also tries to
+# resolve names automatically and records unknown venues in TODO.md.
+venues:
+  - name: Computers & Education
+    aliases:
+      - Computers and Education
+      - Comput. Educ.
+    openalex_ids: []
+  - name: "Computers and Education: Artificial Intelligence"
+    aliases:
+      - Computers and Education Artificial Intelligence
+      - CAEAI
+    openalex_ids: []
+  - name: British Journal of Educational Technology
+    aliases:
+      - BJET
+    openalex_ids: []
+  - name: IEEE Transactions on Education
+    aliases:
+      - IEEE Trans. Educ.
+    openalex_ids: []
+  - name: ACM Transactions on Computing Education
+    aliases:
+      - TOCE
+      - Trans. Comput. Educ.
+    openalex_ids: []
+  - name: Journal of Educational Computing Research
+    aliases:
+      - JECR
+    openalex_ids: []
+  - name: International Journal of Educational Technology in Higher Education
+    aliases:
+      - IJETHE
+    openalex_ids: []
+  - name: Innovations in Education and Teaching International
+    aliases:
+      - IETI
+    openalex_ids: []
+  - name: Assessment & Evaluation in Higher Education
+    aliases:
+      - Assessment and Evaluation in Higher Education
+    openalex_ids: []
+  - name: SIGCSE Technical Symposium
+    aliases:
+      - SIGCSE TS
+      - SIGCSE
+      - Technical Symposium on Computer Science Education
+    openalex_ids: []
+  - name: ITiCSE
+    aliases:
+      - Innovation and Technology in Computer Science Education
+      - Annual Conference on Innovation and Technology in Computer Science Education
+    openalex_ids: []
+  - name: ICER
+    aliases:
+      - International Computing Education Research
+      - International Computing Education Research Conference
+    openalex_ids: []
+  - name: ACE
+    aliases:
+      - Australasian Computing Education Conference
+    openalex_ids: []
+  - name: ACSW
+    aliases:
+      - Australasian Computer Science Week
+    openalex_ids: []
+  - name: Frontiers in Education
+    aliases:
+      - FIE
+      - Frontiers in Education Conference
+    openalex_ids: []
+  - name: IEEE EDUCON
+    aliases:
+      - EDUCON
+      - Global Engineering Education Conference
+    openalex_ids: []

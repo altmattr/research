@@ -1,0 +1,48 @@
+site:
+  title: Research Landscape
+  description: Living research landscapes, one page per research question.
+  output_dir: site
+  contact_email: "aperson@aplace.com"
+  timezone: Australia/Sydney
+
+discovery:
+  providers:
+    - openalex
+    - semantic_scholar
+    - crossref
+    - manual
+  timeout_seconds: 30
+  retries: 2
+  overlap_days: 14
+  max_results_per_topic: 50
+  initial_from_year: 2020
+  user_agent: research-landscape-generator/1.0
+  openalex:
+    mailto: ""
+    per_page: 50
+  semantic_scholar:
+    api_key_env: SEMANTIC_SCHOLAR_API_KEY
+    limit: 50
+  crossref:
+    mailto: ""
+    rows: 50
+
+review:
+  agent: research-paper-reviewer
+  max_papers_per_run: 10
+  delay_seconds: 1
+  prompt_version: "1"
+  max_text_chars: 15000
+  timeout_seconds: 600
+  model: opencode/deepseek-v4.1-flash-free
+  abstract_screen:
+    enabled: true
+    agent: research-paper-screener
+    min_abstract_chars: 200
+    max_abstract_chars: 5000
+
+narrative:
+  agent: research-landscape-writer
+  model: opencode/deepseek-v4.1-flash-free
+  max_papers: 30
+  stale_days: 30

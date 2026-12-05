@@ -1,0 +1,89 @@
+id: cognitive-effects-of-ai-use
+title: Cognitive effects of AI use
+description: >-
+  Evidence about how using artificial intelligence tools changes students'
+  thinking, learning, and higher-order cognitive outcomes.
+
+search_terms:
+  - >-
+    "cognitive effects of AI use" OR "generative AI" AND
+    ("critical thinking" OR "higher-order thinking" OR cognition OR learning)
+  - >-
+    ("AI chatbot" OR "generative AI" OR "large language model") AND
+    ("critical thinking" OR "cognitive" OR "metacognition") AND education
+
+providers:
+  - openalex
+  - semantic_scholar
+  - crossref
+  - manual
+
+year_from: 2020
+year_to: null
+allow_abstract_review: false
+
+preferred_venues:
+  - Computers & Education
+  - "Computers and Education: Artificial Intelligence"
+  - British Journal of Educational Technology
+  - IEEE Transactions on Education
+  - ACM Transactions on Computing Education
+  - Journal of Educational Computing Research
+  - International Journal of Educational Technology in Higher Education
+  - Innovations in Education and Teaching International
+  - Assessment & Evaluation in Higher Education
+  - SIGCSE Technical Symposium
+  - ITiCSE
+  - ICER
+  - ACE
+  - ACSW
+  - Frontiers in Education
+  - IEEE EDUCON
+
+specific_guidance:
+  - Separate all analysis into two streams.  One for general tools and one for those designed for teaching.  Make a point of the differences.
+  - Does using generative AI improve or harm students' critical thinking and higher-order thinking?
+  - Which patterns of AI use are associated with cognitive gain, and which with over-reliance?
+  - Do AI literacy, feedback literacy, and reflective thinking mediate or moderate the relationship?
+  - Are the reported effects causal, or are they mostly cross-sectional associations?
+  - What evidence exists for long-term cognitive effects rather than short-term performance gains?
+
+subquestions:
+  - What cognitive outcomes are measured, and how are they operationalised?
+  - Which student populations and educational settings are represented?
+  - How does the effect differ between guided and unguided AI use?
+  - Do systematic reviews and meta-analyses agree on the direction and size of effects?
+  - What moderators and mediators are reported?
+  - What gaps remain in the evidence base?
+
+topic_filters:
+  - id: cognitive_outcome
+    question: Does the paper report a cognitive, learning, or higher-order thinking outcome linked to AI use?
+    instruction: Reject papers that only report satisfaction, attitudes, or tool adoption without a cognitive or learning outcome.
+  - id: ai_exposure
+    question: Is the exposure or intervention an AI tool used by learners?
+    instruction: The paper must study learners using AI, not just teachers using AI or general AI policy.
+  - id: education_setting
+    question: Is the study set in an education context?
+    instruction: Higher education is preferred, but school or other formal education contexts are relevant if they address cognition.
+  - id: empirical_or_review
+    question: Does the paper report primary empirical evidence or a systematic review or meta-analysis?
+    instruction: Opinion pieces, editorials, and purely conceptual papers should fail this filter.
+
+display_fields:
+  - year
+  - venue
+  - title
+  - authors
+  - study_type
+  - sample_size
+  - key_findings
+  - evidence_strength
+  - doi
+  - url
+
+narrative:
+  history: narrative/history.md
+  known_results: narrative/known-results.md
+  current_questions: narrative/current-questions.md
+  annotations: narrative/annotations.yaml

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% set asset_prefix = "" %}
+{% set home_prefix = "" %}
+{% block title %}{{ site.title }}{% endblock %}
+{% block content %}
+  <section class="hero">
+    <h1>{{ site.title }}</h1>
+    <p class="lede">{{ site.description }}</p>
+    <p class="meta">Generated {{ generated_at }}{% if todo_count %} · <a href="TODO.html">{{ todo_count }} human task(s)</a>{% endif %}</p>
+  </section>
+
+  <section>
+    <h2>Research questions</h2>
+    {% if topics %}
+      <div class="topic-grid">
+        {% for topic in topics %}
+          <article class="topic-card">
+            <h3><a href="{{ topic.url }}">{{ topic.title }}</a></h3>
+            <p>{{ topic.description }}</p>
+            <p class="meta">
+              {{ topic.counts.accepted }} accepted ·
+              {{ topic.counts.rejected }} desk rejected ·
+              {{ topic.counts.needs_source }} awaiting source
+            </p>
+            {% if topic.last_updated %}<p class="meta">Last updated {{ topic.last_updated }}</p>{% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>No topics configured yet.</p>
+    {% endif %}
+  </section>
+{% endblock %}

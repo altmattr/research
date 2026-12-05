@@ -1,0 +1,17 @@
+# Human commentary and overrides for generated narrative blocks.
+#
+# Keys can be section names (history, known_results, current_questions,
+# specific_guidance) or paper keys (paper:<key>). Each entry may contain:
+#   override: replace the generated text entirely
+#   commentary: human commentary shown as the primary text; the AI draft is
+#               still available in a collapsed block
+#
+# Example:
+# history:
+#   commentary: |
+#     The draft overstates the causal evidence. Most of the early work is
+#     cross-sectional.
+# paper:doi:10.1234/example:
+#   commentary: |
+#     The sample is non-representative; interpret the effect size cautiously.
+{}

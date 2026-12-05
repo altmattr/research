@@ -1,0 +1,11 @@
+[Unit]
+Description=Update the local research landscape
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/klipper/repos/research/research_landscape
+Environment=PATH=/home/klipper/.opencode/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 /home/klipper/repos/research/research_landscape/scripts/update.py
+Nice=10

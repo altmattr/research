@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% set asset_prefix = "" %}
+{% set home_prefix = "" %}
+{% block title %}Human tasks · {{ site.title }}{% endblock %}
+{% block content %}
+  <article class="todo-page">
+    <header class="todo-header">
+      <p class="breadcrumb"><a href="index.html">Research questions</a></p>
+      <h1>Human tasks</h1>
+      <p class="lede">Work that needs a person before the landscape is fully trusted.</p>
+      <p class="meta">
+        {{ task_count }} open task(s) · generated {{ generated_at }}
+        {% if task_count %} · <a href="TODO.md">Raw TODO.md</a>{% endif %}
+      </p>
+    </header>
+
+    {% if groups %}
+      <section class="todo-summary">
+        <h2>By category</h2>
+        <ul class="todo-summary-list">
+          {% for group in groups %}
+            <li>
+              <a href="#kind-{{ group.kind }}">
+                <span class="task-kind kind-{{ group.kind }}">{{ group.label }}</span>
+                <span class="count">{{ group.count }}</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="todo-help">
+        <h2>How to resolve</h2>
+        <p>Use the command shown on each card. Some tasks close automatically after a successful review or rebuild; others need an explicit resolve.</p>
+        <pre><code>python3 scripts/todo.py list
+python3 scripts/todo.py resolve --id &lt;task-id&gt;</code></pre>
+      </section>
+
+      {% for group in groups %}
+        <section id="kind-{{ group.kind }}" class="todo-group">
+          <h2>{{ group.label }} <span class="count">{{ group.count }}</span></h2>
+          {% if group.description %}<p class="meta">{{ group.description }}</p>{% endif %}
+          <div class="todo-list">
+            {% for task in group.tasks %}
+              <article class="todo-card" id="task-{{ task.id }}">
+                <div class="todo-card-head">
+                  <span class="task-kind kind-{{ task.kind }}">{{ group.label }}</span>
+                  <code class="task-id">{{ task.id }}</code>
+                </div>
+                <h3>{{ task.message }}</h3>
+                {% if task.topic or task.paper %}
+                  <ul class="task-context">
+                    {% if task.topic %}
+                      <li>
+                        Topic:
+                        {% if task.topic_url %}<a href="{{ task.topic_url }}">{{ task.topic_title or task.topic }}</a>{% else %}{{ task.topic }}{% endif %}
+                      </li>
+                    {% endif %}
+                    {% if task.paper %}
+                      <li>
+                        Paper: {{ task.paper_title or task.paper }}
+                        {% if task.paper_pdf_url %} · <a class="pdf-link" href="{{ task.paper_pdf_url }}">PDF</a>{% elif task.paper_source_url %} · <a class="source-link" href="{{ task.paper_source_url }}">Source</a>{% endif %}
+                      </li>
+                    {% endif %}
+                  </ul>
+                {% endif %}
+                {% if task.action %}<p class="task-action"><strong>Action:</strong> {{ task.action }}</p>{% endif %}
+                <p class="task-resolve">Resolve: <code>{{ task.resolve_command }}</code></p>
+                {% if task.created_label %}
+                  <p class="meta">
+                    Created {{ task.created_label }}
+                    {% if task.updated_label and task.updated_label != task.created_label %} · updated {{ task.updated_label }}{% endif %}
+                  </p>
+                {% endif %}
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+      {% endfor %}
+    {% else %}
+      <section class="todo-empty">
+        <h2>No open tasks</h2>
+        <p>Everything generated so far has been reviewed or resolved.</p>
+      </section>
+    {% endif %}
+  </article>
+{% endblock %}
