@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2081001149",
+  "openalex_id": "W2081001149",
+  "title": "Proving the correctness of storage representations",
+  "authors": [
+    "Mitchell Wand",
+    "Dino P. Oliva"
+  ],
+  "year": 1992,
+  "published_date": "1992-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "venue_id": "S7407104572",
+  "doi": "10.1145/141471.141528",
+  "url": "https://doi.org/10.1145/141471.141528",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/141478.141528",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/141478.141528",
+    "https://doi.org/10.1145/141471.141528"
+  ],
+  "abstract": "Conventional techniques for semantics-directed compiler derivation yield abstract machines that manipulate trees. However, in order to produce a real compiler, one has to represent these trees in memory. In this paper we show how the technique of storage-layout relations can be applied to verify the correctness of storage representations in a very general way. This technique allows us to separate denotational from operational reasoning, so that each can be used when needed. As an example, we show the correctness of a stack implementation of a language including dynamic catch and throw. The representation uses static and dynamic links to thread the environment and continuation through the stack. We discuss other uses of these techniques.",
+  "is_oa": true,
+  "key": "doi:10.1145/141471.141528",
+  "paper_id": "463b1bf7aaaa",
+  "discovered_at": "2026-12-07T23:20:35.409732+00:00"
+}

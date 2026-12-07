@@ -19,6 +19,14 @@
   "key": "doi:10.1017/s0956796816000174",
   "paper_id": "484f88e3490a",
   "discovered_at": "2026-12-07T01:41:12.525933+00:00",
-  "updated_at": "2026-12-07T01:41:12.525941+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:10.603748+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://lirias.kuleuven.be/retrieve/4eaab46f-6254-4eaa-b954-90ee289d3656",
+    "https://lirias.kuleuven.be/handle/123456789/548901",
+    "https://biblio.vub.ac.be/vubir/eliminating-dependent-pattern-matching-without-k(359ebe23-c557-49b6-9e48-1f02f2faa089).html",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4BC4EA2D02D801E5ABED264FE5FB177A/S0956796816000174a.pdf/div-class-title-eliminating-dependent-pattern-matching-without-k-div.pdf",
+    "https://doi.org/10.1017/s0956796816000174"
+  ],
+  "venue_id": "S12266929"
 }

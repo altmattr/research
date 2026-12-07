@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4220682704",
+  "openalex_id": "W4220682704",
+  "title": "QRANE: lifting QASM programs to an affine IR",
+  "authors": [
+    "Blake Gerard",
+    "Tobias Grosser",
+    "Martin Kong"
+  ],
+  "year": 2022,
+  "published_date": "2022-03-18",
+  "venue": "ACM SIGPLAN International Conference on Compiler Construction (CC)",
+  "venue_id": "S7407086238",
+  "doi": "10.1145/3497776.3517775",
+  "url": "https://doi.org/10.1145/3497776.3517775",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3497776.3517775",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3497776.3517775",
+    "https://doi.org/10.1145/3497776.3517775"
+  ],
+  "abstract": "This paper introduces QRANE, a tool that produces the affine intermediate representation (IR) from a quantum program expressed in Quantum Assembly language such as OpenQASM. QRANE finds subsets of quantum gates prescribed by the same operation type and linear relationships, and constructs a structured program representation expressed with polyhedral iteration domains and access relations, all while preserving the original semantics of the quantum program. We explore various policies for deciding amongst different delinearization strategies and discuss their effect on the quality of the reconstruction. Our evaluation demonstrates the high coverage and efficiency obtained with QRANE while enabling research on the benefits of affine transformations for large quantum circuits. Specifically, QRANE reconstructs affine iteration domains of up to 6 dimensions and up to 184 points per domain.",
+  "is_oa": true,
+  "key": "doi:10.1145/3497776.3517775",
+  "paper_id": "20bed007bc85",
+  "discovered_at": "2026-12-07T23:20:35.519651+00:00"
+}

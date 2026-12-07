@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W7240216454",
+  "openalex_id": "W7240216454",
+  "title": "The rise of dialogue as authentic assessment for professional recognition",
+  "authors": [
+    "Christopher J. L. Little",
+    "Kirsteen Aubrey",
+    "Gladson Chikwa",
+    "Valeria Ruiz Vargas",
+    "Orlagh McCabe"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-26",
+  "venue": "Innovations in Education and Teaching International",
+  "doi": "10.1080/14703297.2026.2768382",
+  "url": "https://doi.org/10.1080/14703297.2026.2768382",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/14703297.2026.2768382?needAccess=true",
+  "source_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/14703297.2026.2768382?needAccess=true",
+    "https://doi.org/10.1080/14703297.2026.2768382"
+  ],
+  "abstract": "This study explores the experiences of colleagues who gained Advance HE Senior Fellowship (SFHEA) recognition at a UK university via a professional dialogue application route. Using service statistics and research data, the article examines the experiences of colleagues who gained SFHEA via professional dialogue. Findings reveal a significant shift in engagement from viewing a dialogic route as a time-efficient alternative to written applications, to being experienced as a more authentic and transformative process. Additionally, data reveals the dialogue as a confidence building process and the importance of mentors and assessors. With over 85% of SFHEA applications now submitted via dialogue at the institution being researched, the study offers insights into establishing dialogic assessment while maintaining its reflective and inclusive ethos. The paper contributes to academic development theory by evidencing how dialogic CPD practices can offer recognition via authentic assessment, which fosters meaningful engagement and builds professional communities.",
+  "is_oa": true,
+  "key": "doi:10.1080/14703297.2026.2768382",
+  "paper_id": "3a885703d0be",
+  "discovered_at": "2026-12-07T07:08:23.413197+00:00",
+  "updated_at": "2026-12-07T07:28:18.110690+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

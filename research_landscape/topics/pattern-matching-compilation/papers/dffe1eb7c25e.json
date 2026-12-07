@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1997044756",
+  "openalex_id": "W1997044756",
+  "title": "Alloy: fast generic transformations for Haskell",
+  "authors": [
+    "Neil C. C. Brown",
+    "Adam T. Sampson"
+  ],
+  "year": 2009,
+  "published_date": "2009-09-03",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/1596638.1596652",
+  "url": "https://doi.org/10.1145/1596638.1596652",
+  "pdf_url": "https://kar.kent.ac.uk/30595/1/Alloy.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/30595/1/Alloy.pdf",
+    "https://kar.kent.ac.uk/30595/"
+  ],
+  "abstract": "Data-type generic programming can be used to traverse and manipulate specific parts of large heterogeneously-typed tree structures, without the need for tedious boilerplate. Generic programming is often approached from a theoretical perspective, where the emphasis lies on the power of the representation rather than on efficiency. We describe use cases for a generic system derived from our work on a nanopass compiler, where efficiency is a real concern, and detail a new generics approach (Alloy) that we have developed in Haskell to allow our compiler passes to traverse the abstract syntax tree quickly. We benchmark our approach against several other Haskell generics approaches and statistically analyse the results, finding that Alloy is fastest on heterogeneously-typed trees.",
+  "is_oa": true,
+  "key": "doi:10.1145/1596638.1596652",
+  "paper_id": "dffe1eb7c25e",
+  "discovered_at": "2026-12-07T23:20:35.408981+00:00"
+}

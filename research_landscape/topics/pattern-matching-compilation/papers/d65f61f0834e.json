@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2295135584",
+  "openalex_id": "W2295135584",
+  "title": "Mixin modules",
+  "authors": [
+    "Dominic Duggan",
+    "Constantinos Sourelis"
+  ],
+  "year": 1996,
+  "published_date": "1996-06-15",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/232627.232654",
+  "url": "https://doi.org/10.1145/232627.232654",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/232629.232654",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/232629.232654",
+    "https://doi.org/10.1145/232627.232654"
+  ],
+  "abstract": "Mixin modules are proposed as a new construct for module languages, allowing recursive definitions to span module boundaries. Mixin modules are proposed specifically for the Standard ML language. Several applications are described, including the resolution of cycles in module import dependency graphs, as well as functionality related to Haskell type classes and CLOS generic functions, though without any complications to the core language semantics. Mixin modules require no changes to the core ML type system, and only a very minor change to its run-time semantics. A type system and reduction semantics are provided, and the former is verified to be sound relative to the latter.",
+  "is_oa": true,
+  "key": "doi:10.1145/232627.232654",
+  "paper_id": "d65f61f0834e",
+  "discovered_at": "2026-12-07T23:20:35.388235+00:00"
+}

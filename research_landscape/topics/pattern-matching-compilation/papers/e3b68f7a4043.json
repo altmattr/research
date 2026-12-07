@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4403223400",
+  "openalex_id": "W4403223400",
+  "title": "A Typed Multi-level Datalog IR and Its Compiler Framework",
+  "authors": [
+    "David Klopp",
+    "Sebastian Thore Erdweg",
+    "André Pacak"
+  ],
+  "year": 2024,
+  "published_date": "2024-10-08",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3689767",
+  "url": "https://doi.org/10.1145/3689767",
+  "pdf_url": "",
+  "source_urls": [
+    "https://publikationen.bibliothek.kit.edu/1000188610/171091116",
+    "https://publikationen.bibliothek.kit.edu/1000188610",
+    "https://doi.org/10.5445/ir/1000188610",
+    "https://doi.org/10.1145/3689767"
+  ],
+  "abstract": "The resurgence of Datalog in the last two decades has led to a multitude of new Datalog systems. These systems explore novel ideas for improving Datalog’s programmability and performance, making important contributions to the field. Unfortunately, the individual systems progress at a much slower pace than the overall field, because improvements in one system are rarely ported to other systems. The reason for this rift is that each system provides its own Datalog dialect with specific notation, language features, and invariants, enabling specific optimization and execution strategies. This paper presents the first compiler framework for Datalog that can be used to support any Datalog frontend language and to target any Datalog backend. The centerpiece of our framework is a novel typed multi-level Datalog IR that supports IR extensions and guarantees executability. Existing Datalog systems can provide a compiler frontend that translates their Datalog dialect to the extended IR. The IR is then progressively lowered toward core Datalog, allowing optimizations at each level. At last, compiler backends can target different Datalog solvers. We have implemented the compiler framework and integrated 4 Datalog frontends and 3 Datalog backends, using 16 IR extensions. We also formalize the IR’s flexible type system, which is bidirectional, flow-sensitive, bipolar, and uses three-valued typing contexts. The type system simultaneously validates type compatibility and precisely tracks bindings of logic variables while permitting IR extensions.",
+  "is_oa": true,
+  "key": "doi:10.1145/3689767",
+  "paper_id": "e3b68f7a4043",
+  "discovered_at": "2026-12-07T23:20:35.407109+00:00"
+}

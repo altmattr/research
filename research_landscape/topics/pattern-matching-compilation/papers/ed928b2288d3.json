@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W651439628",
+  "openalex_id": "W651439628",
+  "title": "LETOS - a lightweight execution tool for operational semantics",
+  "authors": [
+    "Pieter Hartel"
+  ],
+  "year": 1999,
+  "published_date": "1999-12-25",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/(sici)1097-024x(19991225)29:15<1379::aid-spe286>3.0.co;2-v",
+  "url": "https://doi.org/10.1002/(sici)1097-024x(19991225)29:15<1379::aid-spe286>3.0.co;2-v",
+  "pdf_url": "https://ris.utwente.nl/ws/files/6552798/fulltext.pdf",
+  "source_urls": [
+    "https://ris.utwente.nl/ws/files/6552798/fulltext.pdf",
+    "https://research.utwente.nl/en/publications/7ef747d1-3c94-4e7e-a2ce-8ad473dc7d53",
+    "https://eprints.soton.ac.uk/250556/",
+    "https://research.utwente.nl/en/publications/7e5ff593-695d-4b75-a285-54e9f112b6aa"
+  ],
+  "abstract": "A lightweight tool is proposed to aid in the development of operational semantics. To use LETOS an operational semantics must be expressed in its meta-language, which itself is a superset of Miranda. The LETOS compiler is smaller than comparable tools, yet LETOS is powerful enough to support publication quality rendering using LaTeX, fast enough to provide competitive execution using Haskell, and versatile enough to support browsing of execution traces using Netscape. LETOS can be characterised as an experiment in ‘creative laziness’, showing how far one can get by gluing existing components together. The major specifications built using LETOS to-date are a smart card version of the Java Virtual Machine, a deterministic version of the π-calculus, and an electronic payment protocol. In addition, we have specified the semantics of many small programming languages and systems, totaling over 9000 lines of formal text. LETOS is unique in that it helps to check that a specification is operationally conservative. Copyright © 1999 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/(sici)1097-024x(19991225)29:15<1379::aid-spe286>3.0.co;2-v",
+  "paper_id": "ed928b2288d3",
+  "discovered_at": "2026-12-07T23:20:35.466996+00:00"
+}

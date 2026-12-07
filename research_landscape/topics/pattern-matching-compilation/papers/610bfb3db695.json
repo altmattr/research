@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2141447233",
+  "openalex_id": "W2141447233",
+  "title": "Pattern matching with abstract data types",
+  "authors": [
+    "F. Warren Burton",
+    "Robert D. Cameron"
+  ],
+  "year": 1993,
+  "published_date": "1993-04-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s095679680000068x",
+  "url": "https://doi.org/10.1017/s095679680000068x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/04DD26A0E6CA3A1E87E0E6AE8BC02EED/S095679680000068Xa.pdf/div-class-title-pattern-matching-with-abstract-data-types-a-href-fn01-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/04DD26A0E6CA3A1E87E0E6AE8BC02EED/S095679680000068Xa.pdf/div-class-title-pattern-matching-with-abstract-data-types-a-href-fn01-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+    "https://doi.org/10.1017/s095679680000068x"
+  ],
+  "abstract": "Pattern matching in modern functional programming languages is tied to the representation of data. Unfortunately, this is incompatible with the philosophy of abstract data types. Two proposals have been made to generalize pattern matching to a broader class of types. The laws mechanism of Miranda allows pattern matching with non-free algebraic data types. More recently, Wadler proposed the concept of views as a more general solution, making it possible to define arbitrary mappings between a physical implementation and a view supporting pattern matching. Originally, it was intended to include views in the new standard lazy functional programming language Haskell. Laws and views each offer important advantages, particularly with respect to data abstraction. However, if not used with great care, they also introduce serious problems in equational reasoning. As a result, laws have been removed from Miranda and views were not included in the final version of Haskell. We propose a third approach which unifies the laws and views mechanisms while avoiding their problems. Philosophically, we view pattern matching as a bundling of case recognition and component selection functions instead of a method for inverting data construction. This can be achieved by removing the implied equivalence between data constructors and pattern constructors. In practice, we allow automatic mapping into a view but not out of the view. We show that equational reasoning can still be used with the resulting system. In fact, equational reasoning is easier, since there are fewer hidden traps.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679680000068x",
+  "paper_id": "610bfb3db695",
+  "discovered_at": "2026-12-07T23:20:35.512979+00:00"
+}

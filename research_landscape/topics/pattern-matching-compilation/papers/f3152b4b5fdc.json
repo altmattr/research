@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2056160788",
+  "openalex_id": "W2056160788",
+  "title": "A systematic study of functional language implementations",
+  "authors": [
+    "Rémi Douence",
+    "Pascal Fradet"
+  ],
+  "year": 1998,
+  "published_date": "1998-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/276393.276397",
+  "url": "https://doi.org/10.1145/276393.276397",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/276393.276397",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/276393.276397",
+    "https://doi.org/10.1145/276393.276397"
+  ],
+  "abstract": "We introduce a unified framework to describe, relate, compare, and classify functional language implementations. The compilation process is expressed as a succession of program transformations in the common framework. At each step, different transformations model fundamental choices. A benefit of this approach is to structure and decompose the implementation process. The correctness proofs can be tackled independently for each step and amount to proving program transformations in the functional world. This approach also paves the way to formal comparisons by making it possible to estimate the complexity of individual transformations or compositions of them. Our study aims at covering the whole known design space of sequential functional language implementations. In particular, we consider call-by-value, call-by-name, call-by-need reduction strategies as well as environment- and graph-based implementations. We describe for each compilation step the diverse alternatives as program transformations. In some cases, we illustrate how to compare or relate compilation techniques, express global optimizations, or hybrid implementations. We also provide a classification of well-known abstract machines.",
+  "is_oa": true,
+  "key": "doi:10.1145/276393.276397",
+  "paper_id": "f3152b4b5fdc",
+  "discovered_at": "2026-12-07T23:20:35.491829+00:00"
+}

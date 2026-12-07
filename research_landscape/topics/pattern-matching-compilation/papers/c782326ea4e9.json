@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4290608224",
+  "openalex_id": "W4290608224",
+  "title": "A well-known representation of monoids and its application to the function ‘vector reverse’",
+  "authors": [
+    "Wouter Swierstra"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-08",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796822000065",
+  "url": "https://doi.org/10.1017/s0956796822000065",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/929D15452762F6BB0A4A68503026D1C4/S0956796822000065a.pdf/div-class-title-a-well-known-representation-of-monoids-and-its-application-to-the-function-vector-reverse-div.pdf",
+  "source_urls": [
+    "https://dspace.library.uu.nl/handle/1874/425559",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/929D15452762F6BB0A4A68503026D1C4/S0956796822000065a.pdf/div-class-title-a-well-known-representation-of-monoids-and-its-application-to-the-function-vector-reverse-div.pdf",
+    "https://doi.org/10.1017/s0956796822000065"
+  ],
+  "abstract": "Vectors—or length-indexed lists—are classic example of a dependent type. Yet, most tutorials stay clear of any function on vectors whose definition requires non-trivial equalities between natural numbers to type check. This pearl shows how to write functions, such as vector reverse, that rely on monoidal equalities to be type correct without having to write any additional proofs. These techniques can be applied to many other functions over types indexed by a monoid, written using an accumulating parameter, and even be used to decide arbitrary equalities over monoids ‘for free.’",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796822000065",
+  "paper_id": "c782326ea4e9",
+  "discovered_at": "2026-12-07T23:20:35.518509+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "source": "openalex",
+  "source_id": "W7140281543",
+  "openalex_id": "W7140281543",
+  "title": "Three Years with Classroom AI in Introductory Programming: Shifts in Student Awareness, Interaction, and Performance",
+  "authors": [
+    "Boxuan Ma",
+    "Huiyong Li",
+    "Gen Li",
+    "Li Chen",
+    "Cheng Tang",
+    "Atsushi Shimada",
+    "Shin’ichi Konomi"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-12",
+  "venue": "ACM Transactions on Computing Education",
+  "doi": "10.1145/3862769",
+  "url": "https://doi.org/10.1145/3862769",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3862769?download=true",
+  "source_urls": [
+    "https://arxiv.org/pdf/2603.22672",
+    "http://arxiv.org/abs/2603.22672",
+    "https://dl.acm.org/doi/pdf/10.1145/3862769?download=true",
+    "https://doi.org/10.1145/3862769"
+  ],
+  "abstract": "Generative AI (GenAI) tools such as ChatGPT now provide novice programmers with instant, personalized support and are reshaping computing education. While a growing body of work has examined AI's immediate impacts, multi-year classroom evidence remains limited on how students’ awareness of AI, student-AI interaction patterns, and course outcomes evolve as GenAI becomes routine in classrooms. To address this gap, we investigate an introductory Python course across three successive AI-supported cohorts (2023-2025). Using questionnaires, coded student-AI dialogue logs, and course assessment records, we examine cohort-to-cohort shifts in students’ AI awareness, interaction practices, and course outcomes. We find clear cohort-to-cohort differences in students’ relationships with GenAI. Across cohorts, familiarity and prior use became increasingly normalized before course entry, and student-AI interaction shifted from more implementation-oriented use toward more iterative workflows centered on verification, debugging, and refinement. At the same time, course outcomes remained broadly stable. Together, these findings suggest that, during a period in which GenAI became increasingly normalized in everyday life and classrooms, the most visible cohort-level differences appeared in how students sought help, verified their work, and coordinated problem-solving with AI, rather than in final course performance. The central instructional challenge, therefore, is not simply whether students use AI, but how courses can cultivate productive, course-aligned, and agency-preserving forms of AI use.",
+  "is_oa": true,
+  "key": "doi:10.1145/3862769",
+  "paper_id": "c1d22ac941b6",
+  "discovered_at": "2026-12-07T07:10:23.272531+00:00",
+  "updated_at": "2026-12-07T07:11:58.210628+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

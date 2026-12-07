@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4410039044",
+  "openalex_id": "W4410039044",
+  "title": "Context-Free Binding Grammars",
+  "authors": [
+    "Björn Lötters",
+    "Uwe Meyer"
+  ],
+  "year": 2024,
+  "published_date": "2024-08-26",
+  "venue": "Implementation and Application of Functional Languages",
+  "venue_id": "S4306418865",
+  "doi": "10.1145/3723325.3723338",
+  "url": "https://doi.org/10.1145/3723325.3723338",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3723325.3723338",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3723325.3723338",
+    "https://doi.org/10.1145/3723325.3723338"
+  ],
+  "abstract": "Binding Trees extend Abstract Syntax Trees with binding structure. We take up on this idea and propose Context-Free Binding Grammars : a novel extension to Context-Free Grammars that allows us to express binding structure in a declarative fashion. In this way, we are able to define not only the syntax of a language but also how its variables are bound within their scope. By means of two representative examples from functional programming, we illustrate this capability. Our work is complemented by a proof of completeness and a restricted form of soundness, which ultimately renders our grammar formalism as a context-sensitive approach. In summary, our formalism facilitates the description of languages that incorporate the idea of name binding and thus contributes to the development of (Embedded) Domain-Specific Languages .",
+  "is_oa": true,
+  "key": "doi:10.1145/3723325.3723338",
+  "paper_id": "6097e1d5e83d",
+  "discovered_at": "2026-12-07T23:20:35.428808+00:00"
+}

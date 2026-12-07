@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4247716642",
+  "openalex_id": "W4247716642",
+  "title": "An experiment in table driven code generation",
+  "authors": [
+    "Susan L. Graham",
+    "Robert R. Henry",
+    "Robert A. Schulman"
+  ],
+  "year": 1982,
+  "published_date": "1982-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/872726.806978",
+  "url": "https://doi.org/10.1145/872726.806978",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/872726.806978",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/872726.806978",
+    "https://doi.org/10.1145/872726.806978"
+  ],
+  "abstract": "We have constructed a local code generator for the VAX-11 2 using a parser-like instruction pattern matcher. The code generator replaces the second pass of the UNIX 3 Portable “Crdquo; compiler. This paper describes the design of the code generator and the special considerations imposed by the pattern matching process. We summarize the structure of the machine description grammar and its associated semantic actions, as well as the tools we developed to manipulate the large VAX description. In our experience, this approach makes the instruction selection phase of the compiler easier and faster to implement, and more likely to be correct than traditional techniques.",
+  "is_oa": true,
+  "key": "doi:10.1145/872726.806978",
+  "paper_id": "432106b13028",
+  "discovered_at": "2026-12-07T23:20:35.408241+00:00"
+}

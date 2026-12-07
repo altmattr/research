@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2750805175",
+  "openalex_id": "W2750805175",
+  "title": "Verifying efficient function calls in CakeML",
+  "authors": [
+    "Scott Owens",
+    "Michael Norrish",
+    "Ramana Kumar",
+    "Magnus O. Myreen",
+    "Yong Kiam Tan"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3110262",
+  "url": "https://doi.org/10.1145/3110262",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110262&type=pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/62156/1/icfp17.pdf",
+    "https://kar.kent.ac.uk/62156/",
+    "https://research.chalmers.se/en/publication/527417",
+    "https://dl.acm.org/ft_gateway.cfm?id=3110262&type=pdf",
+    "https://doi.org/10.1145/3110262"
+  ],
+  "abstract": "We have designed an intermediate language (IL) for the CakeML compiler that supports the verified, efficient compilation of functions and calls. Verified compilation steps include batching of multiple curried arguments, detecting calls to statically known functions, and specialising calls to known functions with no free variables. Finally, we verify the translation to a lower-level IL that only supports closed, first-order functions. These compilation steps resemble those found in other compilers (especially OCaml). Our contribution here is the design of the semantics of the IL, and the demonstration that our verification techniques over this semantics work well in practice at this scale. The entire development was carried out in the HOL4 theorem prover.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110262",
+  "paper_id": "ca8207e2889c",
+  "discovered_at": "2026-12-07T23:20:35.502683+00:00"
+}

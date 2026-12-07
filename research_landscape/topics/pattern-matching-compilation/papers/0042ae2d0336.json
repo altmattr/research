@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W4232736436",
+  "openalex_id": "W4232736436",
+  "title": "Not all patterns, but enough: an automatic verifier for partial but sufficient pattern matching",
+  "authors": [
+    "Neil Mitchell",
+    "Colin Runciman"
+  ],
+  "year": 2008,
+  "published_date": "2008-09-25",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/1543134.1411293",
+  "url": "https://doi.org/10.1145/1543134.1411293",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "We describe an automated analysis of Haskell 98 programs to check statically that, despite the possible use of partial (or non-exhaustive) pattern matching, no pattern-match failure can occur. Our method is an iterative backward analysis using a novel form of pattern-constraint to represent sets of data values. The analysis is defined for a core first-order language to which Haskell 98 programs are reduced. Our analysis tool has been successfully applied to a range of programs, and our techniques seem to scale well. Throughout the paper, methods are represented much as we have implemented them in practice, again in Haskell.",
+  "is_oa": false,
+  "key": "doi:10.1145/1543134.1411293",
+  "paper_id": "0042ae2d0336",
+  "discovered_at": "2026-12-07T23:20:35.452314+00:00"
+}

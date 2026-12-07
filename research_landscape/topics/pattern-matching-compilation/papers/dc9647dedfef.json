@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2068706008",
+  "openalex_id": "W2068706008",
+  "title": "AspectML: A polymorphic aspect-oriented functional programming language",
+  "authors": [
+    "Daniel S. Dantas",
+    "David Walker",
+    "Geoffrey Washburn",
+    "Stephanie Weirich"
+  ],
+  "year": 2008,
+  "published_date": "2008-05-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1353445.1353448",
+  "url": "https://doi.org/10.1145/1353445.1353448",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1353445.1353448",
+  "source_urls": [
+    "https://repository.upenn.edu/handle/20.500.14332/6423",
+    "https://repository.upenn.edu/bitstreams/a4ed3236-8587-49b4-9f3f-81b66940b053/download",
+    "https://dl.acm.org/doi/pdf/10.1145/1353445.1353448",
+    "https://doi.org/10.1145/1353445.1353448"
+  ],
+  "abstract": "This article defines AspectML, a typed functional, aspect-oriented programming language. The main contribution of AspectML is the seamless integration of polymorphism, run-time type analysis and aspect-oriented programming language features. In particular, AspectML allows programmers to define type-safe polymorphic advice using pointcuts constructed from a collection of polymorphic join points. AspectML also comes equipped with a type inference algorithm that conservatively extends Hindley--Milner type inference. To support first-class polymorphic point-cut designators, a crucial feature for developing aspect-oriented profiling or logging libraries, the algorithm blends the conventional Hindley--Milner type inference algorithm with a simple form of local type inference. We give our language operational meaning via a type-directed translation into an expressive type-safe intermediate language. Many complexities of the source language are eliminated in this translation, leading to a modular specification of its semantics. One of the novelties of the intermediate language is the definition of polymorphic labels for marking control-flow points. When a set of labels is assembled as a pointcut, the type of each label is an instance of the type of the pointcut.",
+  "is_oa": true,
+  "key": "doi:10.1145/1353445.1353448",
+  "paper_id": "dc9647dedfef",
+  "discovered_at": "2026-12-07T23:20:35.523436+00:00"
+}

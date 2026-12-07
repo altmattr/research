@@ -11,31 +11,11 @@
       <p class="meta">
         {{ counts.accepted }} accepted for human review ·
         {{ counts.rejected }} desk rejected ·
-        {{ counts.needs_source }} awaiting source ·
-        {{ counts.pending }} pending ·
+        {{ counts.pending }} pending ({{ counts.needs_source }} awaiting source) ·
         {{ counts.total }} papers
         {% if last_updated %} · last updated {{ last_updated }}{% endif %}
       </p>
     </header>
-
-    <section id="specific-guidance">
-      <details class="section-disclosure">
-        <summary><h2>Specific guidance</h2></summary>
-        <div class="section-body">
-          {% if specific_guidance_override %}
-            <div class="narrative human">{{ specific_guidance_override }}</div>
-          {% elif specific_guidance_html %}
-            <div class="narrative guidance">{{ specific_guidance_html }}</div>
-          {% elif specific_guidance_items %}
-            <ul class="guidance-list">
-              {% for item in specific_guidance_items %}<li>{{ item }}</li>{% endfor %}
-            </ul>
-          {% else %}
-            <p>No specific guidance configured yet.</p>
-          {% endif %}
-        </div>
-      </details>
-    </section>
 
     {% for key, title, anchor in [
       ("history", "History of this topic", "history"),
@@ -49,12 +29,6 @@
           <div class="section-body">
             {% if section.badge %}<p class="badge {{ section.source }}">{{ section.badge }}</p>{% endif %}
             <div class="narrative {{ section.source }}">{{ section.primary }}</div>
-            {% if section.draft %}
-              <details class="ai-draft">
-                <summary>Show AI draft</summary>
-                <div class="narrative ai-draft">{{ section.draft }}</div>
-              </details>
-            {% endif %}
           </div>
         </details>
       </section>
@@ -79,8 +53,8 @@
                   {% for row in accepted_table_rows %}
                     <tr>
                       <td data-sort-value="{{ row.sort_date }}">{{ row.date }}</td>
-                      <td data-sort-value="{{ row.title|lower }}">{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}</td>
-                      <td data-sort-value="{{ row.venue|lower }}">{{ row.venue or "not reported" }}</td>
+                      <td data-sort-value="{{ row.title|lower }}">{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}{% if row.pdf_url %} · <a class="pdf-link" href="{{ row.pdf_url }}">PDF</a>{% endif %}</td>
+                      <td data-sort-value="{{ row.venue|lower }}">{% if row.venue %}<abbr title="{{ row.venue_full }}">{{ row.venue }}</abbr>{% else %}not reported{% endif %}</td>
                       <td data-sort-value="{{ row.status|lower }}"><span class="status {{ row.status_class }}">{{ row.status }}</span></td>
                     </tr>
                   {% endfor %}
@@ -113,8 +87,8 @@
                   {% for row in rejected_table_rows %}
                     <tr>
                       <td data-sort-value="{{ row.sort_date }}">{{ row.date }}</td>
-                      <td data-sort-value="{{ row.title|lower }}">{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}</td>
-                      <td data-sort-value="{{ row.venue|lower }}">{{ row.venue or "not reported" }}</td>
+                      <td data-sort-value="{{ row.title|lower }}">{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}{% if row.pdf_url %} · <a class="pdf-link" href="{{ row.pdf_url }}">PDF</a>{% endif %}</td>
+                      <td data-sort-value="{{ row.venue|lower }}">{% if row.venue %}<abbr title="{{ row.venue_full }}">{{ row.venue }}</abbr>{% else %}not reported{% endif %}</td>
                       <td data-sort-value="{{ row.status|lower }}"><span class="status {{ row.status_class }}">{{ row.status }}</span></td>
                     </tr>
                   {% endfor %}
@@ -123,6 +97,19 @@
             </div>
           {% else %}
             <p>No desk rejections recorded yet.</p>
+          {% endif %}
+        </div>
+      </details>
+    </section>
+
+    <section id="specific-guidance">
+      <details class="section-disclosure">
+        <summary><h2>Specific guidance</h2></summary>
+        <div class="section-body">
+          {% if guidance_html %}
+            <div class="narrative guidance">{{ guidance_html }}</div>
+          {% else %}
+            <p>No specific guidance configured yet.</p>
           {% endif %}
         </div>
       </details>
@@ -140,7 +127,7 @@
               </div>
               <div>
                 <h3>Preferred venues</h3>
-                <ul>{% for venue in topic.preferred_venues %}<li>{{ venue }}</li>{% endfor %}</ul>
+                <ul>{% for venue in venues %}<li><abbr title="{{ venue.name }}">{{ venue.short }}</abbr></li>{% endfor %}</ul>
               </div>
             </div>
           </div>

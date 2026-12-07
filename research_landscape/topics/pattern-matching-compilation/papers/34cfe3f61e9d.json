@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2039631300",
+  "openalex_id": "W2039631300",
+  "title": "Transformational program development in a particular problem domain",
+  "authors": [
+    "H. Partsch"
+  ],
+  "year": 1986,
+  "published_date": "1986-01-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/0167-6423(86)90008-0",
+  "url": "https://doi.org/10.1016/0167-6423(86)90008-0",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/0167642386900080/pdf",
+  "source_urls": [
+    "http://hdl.handle.net/10068/129656",
+    "https://www.sciencedirect.com/science/article/pii/0167642386900080/pdf",
+    "https://doi.org/10.1016/0167-6423(86)90008-0"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/0167-6423(86)90008-0",
+  "paper_id": "34cfe3f61e9d",
+  "discovered_at": "2026-12-07T23:20:35.447469+00:00"
+}

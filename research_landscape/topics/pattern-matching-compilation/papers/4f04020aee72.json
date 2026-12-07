@@ -19,6 +19,13 @@
   "key": "doi:10.1145/3546189.3549917",
   "paper_id": "4f04020aee72",
   "discovered_at": "2026-12-07T01:41:12.524386+00:00",
-  "updated_at": "2026-12-07T01:41:12.524393+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:30:47.932275+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://arxiv.org/pdf/2108.13114",
+    "http://arxiv.org/abs/2108.13114",
+    "https://dspace.library.uu.nl/handle/1874/424708",
+    "https://doi.org/10.1145/3546189.3549917"
+  ],
+  "venue_id": "S4306420149"
 }

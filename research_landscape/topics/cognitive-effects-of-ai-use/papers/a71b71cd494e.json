@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W7225878285",
+  "openalex_id": "W7225878285",
+  "title": "Demystifying AI Literacy Across Developmental Stages: An Integrative Review and the PACES Framework",
+  "authors": [
+    "Zemin Guo",
+    "Muhammad Ali",
+    "Gary K. W. Wong"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-01",
+  "venue": "Computers and Education Artificial Intelligence",
+  "doi": "10.1016/j.caeai.2026.100693",
+  "url": "https://doi.org/10.1016/j.caeai.2026.100693",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001554/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S2666920X26001554/pdf",
+    "https://doi.org/10.1016/j.caeai.2026.100693"
+  ],
+  "abstract": "Amid the proliferation of systematic reviews on artificial intelligence (AI) literacy, divergence persists—a predictable consequence of multiplicity in a fast-moving field. Frequency-driven syntheses tend to flatten heterogeneity by privileging top-down definitions, while, at times, underemphasizing developmental considerations and stakeholder perspectives. This integrative review foregrounds context, stakeholder vantage points, and evaluative aims. Through inductive content analysis, we examine AI literacy frameworks, developmental considerations, and validated assessment instruments and practices that shape the design and enactment of K–12 AI literacy. Across 118 records selected from five databases and appraised, nine categories coalesced from thirty-five subcategories, and three converging shifts across AI literacy frameworks came into view: (1) human-centered reorientation that foregrounds human attributes; (2) bidirectional construction that triangulates top-down review with bottom-up calibration; and (3) interdisciplinary rebalancing that invites higher-order thinking. Building on these insights, we propose the Progressions Across Cognition, Ethics, and Skills (PACES) framework, which integrates ten developmental considerations, maps each to cognition, ethics, and skills, and delineates psychosocial enablers that scaffold advancement. PACES offers actionable checkpoints for progression and is adaptable across K–12 contexts. For assessment, we recommend developmentally attuned priorities: extend beyond lower-order to higher-order cognitive skills and prioritize process-oriented performance-based evidence; operationalize AI ethics through concrete, scenario-based tasks; substantiate psychosocial enablers with evidence from lived human–AI interactions and specify how they support progression in AI literacy. We close with implications for researchers and practitioners and invite empirical work that localizes, refines, and tests the framework’s generalizability.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.caeai.2026.100693",
+  "paper_id": "a71b71cd494e",
+  "discovered_at": "2026-12-07T07:10:23.275153+00:00",
+  "updated_at": "2026-12-07T07:29:41.564365+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

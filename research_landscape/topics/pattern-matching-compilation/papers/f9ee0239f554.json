@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W1990575438",
+  "openalex_id": "W1990575438",
+  "title": "Incremental generation of lexical scanners",
+  "authors": [
+    "Jan Heering",
+    "Paul Klint",
+    "J. Rekers"
+  ],
+  "year": 1992,
+  "published_date": "1992-10-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/133233.133240",
+  "url": "https://doi.org/10.1145/133233.133240",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/133233.133240",
+  "source_urls": [
+    "https://ir.cwi.nl/pub/6037/6037D.pdf",
+    "https://ir.cwi.nl/pub/6037",
+    "https://dl.acm.org/doi/pdf/10.1145/133233.133240",
+    "https://doi.org/10.1145/133233.133240"
+  ],
+  "abstract": "It is common practice to specify textual patterns by means of a set of regular expressions and to transform this set into a finite automaton to be used for the scanning of input strings. In many applications, the cost of this preprocessing phase can be amortized over many uses of the constructed automaton. In this paper new techniques for lazy and incremental scanner generation are presented. The lazy technique postpones the construction of parts of the automaton until they are really needed during the scanning of input. The incremental technique allows modifications to the original set of regular expressions to be made and reuses major parts of the previous automaton. This is interesting in applications such as environments for the interactive development of language definitions in which modifications to the definition of lexical syntax and the uses of the generated scanners alternate frequently.",
+  "is_oa": true,
+  "key": "doi:10.1145/133233.133240",
+  "paper_id": "f9ee0239f554",
+  "discovered_at": "2026-12-07T23:20:35.440353+00:00"
+}

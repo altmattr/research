@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1998223715",
+  "openalex_id": "W1998223715",
+  "title": "Concurrent programming in Orient84/K: an object-oriented knowledge representation language",
+  "authors": [
+    "Mario Tokoro",
+    "Yutaka Ishikawa"
+  ],
+  "year": 1986,
+  "published_date": "1986-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/323648.323741",
+  "url": "https://doi.org/10.1145/323648.323741",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/323648.323741",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/323648.323741",
+    "https://doi.org/10.1145/323648.323741"
+  ],
+  "abstract": "Orient84/K is a concurrent programming language/system which is designed to be used in describing knowledge systems and systems of more general applications. The basic construct of Orient8UK is designed based on and extended from Smalltalk-80. It has the mctaclass-classinstance hierarchy and multiple inheritance from multiple super classes. Constructs and functions for concurrent programming are incorporated, such as asynchronous message passing, synchronization, priority control, access control, and mutual exclusion. In addition, each object is extended in order to store its local knowledge in terms of Horn clauses for knowledge-based programming. Predefined methods for unification are provided for inferring from an object's local knowledge. The demon function is also provided for knowledge-based programming and for exception handling. In this paper, the design philosophy, the concurrent constructs, the model for concurrent programming, and an example for mutual exclusion and access control, are described.",
+  "is_oa": true,
+  "key": "doi:10.1145/323648.323741",
+  "paper_id": "b42c39f34e1b",
+  "discovered_at": "2026-12-07T23:20:35.517492+00:00"
+}

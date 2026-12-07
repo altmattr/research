@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W4410832269",
+  "openalex_id": "W4410832269",
+  "title": "Practical Adaptive Dynamic Bitvectors",
+  "authors": [
+    "Gonzalo Navarro"
+  ],
+  "year": 2025,
+  "published_date": "2025-05-28",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.3433",
+  "url": "https://doi.org/10.1002/spe.3433",
+  "pdf_url": "",
+  "source_urls": [
+    "https://repositorio.uchile.cl/handle/2250/211457"
+  ],
+  "abstract": "Introduction While operations rank and select on static bitvectors can be supported in constant time, lower bounds show that this is impossible when supporting updates; practical implementations offer time for the operations, which is close to optimal. This is a shame in scenarios where updates are possible but uncommon. Methods We develop a representation of bitvectors that we call adaptive dynamic bitvector, which can use bits of space for any constant and, if there are queries per update, supports all the operations in amortized time. Results Our experimental results support the theoretical findings, displaying speedups of orders of magnitude compared to standard dynamic implementations. We offer a public implementation of our data structure.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.3433",
+  "paper_id": "2c9fa79c73c5",
+  "discovered_at": "2026-12-07T23:20:35.528185+00:00"
+}

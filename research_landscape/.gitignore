@@ -1,9 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
-.env
-.env.*
-!.env.example
 site/
 state/
 topics/*/cache/
+inbox/

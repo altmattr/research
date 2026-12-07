@@ -1,0 +1,35 @@
+{
+  "source": "openalex",
+  "source_id": "W7165883481",
+  "openalex_id": "W7165883481",
+  "title": "Curriculum-aligned analysis of assessment feedback: a retrieval-augmented large language model approach for revealing fine-grained student error patterns in higher education",
+  "authors": [
+    "Linxin Hua",
+    "Xu Jia",
+    "Lirui Guo",
+    "Nan Zheng",
+    "Qingtan Shen",
+    "Dilang Tan",
+    "Ye Lu"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-16",
+  "venue": "International Journal of Educational Technology in Higher Education",
+  "doi": "10.1186/s41239-026-00640-7",
+  "url": "https://doi.org/10.1186/s41239-026-00640-7",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00640-7.pdf",
+  "source_urls": [
+    "https://www.researchsquare.com/article/rs-9561394/latest.pdf",
+    "https://doi.org/10.21203/rs.3.rs-9561394/v1",
+    "https://doaj.org/article/4ad9f70c5188482896146b5cf3ac9e31",
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00640-7.pdf",
+    "https://doi.org/10.1186/s41239-026-00640-7"
+  ],
+  "abstract": "Assessment feedback in higher education provides fine-grained evidence about students’ specific errors but remains underutilized as a data source for teaching improvement. This study proposes a method based on a large language model (LLM) that transforms unstructured feedback into curriculum-aligned error analysis in three steps, deriving an error taxonomy from the feedback, mapping each piece to curriculum content by retrieval-augmented generation, and aggregating the annotations into error patterns with quantified cohort coverage. The method was applied to 6072 pieces of feedback across four cohorts (2022–2025) of an undergraduate engineering course. The feedback resolved into recurring, curriculum-aligned error patterns, dominated by missing content and justification, clustered in identifiable modules and weeks, and more than half recurring across cohorts. The resulting annotations achieved 89.1% agreement with human judgment, substantially higher than the 74.7% obtained when an expert-designed taxonomy was applied to the same data. In a focus group, the teaching team confirmed the patterns against their marking experience, proposed course revisions from them, and set the bound that they serve as a reference and not as a direct measure of teaching quality. The study reports a process account of this team’s use of curriculum-aligned error analytics, built on sensemaking and pedagogical response. The analysis turns feedback written for students into evidence on the teaching that preceded it, by which a teaching team can check the alignment between intended outcomes, teaching, and assessment in students’ actual work, reflect on its own practice, and improve its teaching across cohorts.",
+  "is_oa": true,
+  "key": "doi:10.1186/s41239-026-00640-7",
+  "paper_id": "23e68bf57382",
+  "discovered_at": "2026-12-07T07:10:23.271457+00:00",
+  "updated_at": "2026-12-07T07:10:52.858855+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

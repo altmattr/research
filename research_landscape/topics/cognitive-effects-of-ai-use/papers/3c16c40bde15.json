@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W7223286857",
+  "openalex_id": "W7223286857",
+  "title": "How postgraduate learning engagement in generative AI-assisted contexts supports critical thinking: A grounded theory study",
+  "authors": [
+    "Changhong Teng",
+    "Chunmei Yang",
+    "Qiushi Liu"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-23",
+  "venue": "Innovations in Education and Teaching International",
+  "doi": "10.1080/14703297.2026.2754178",
+  "url": "https://doi.org/10.1080/14703297.2026.2754178",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Despite growing interest in generative artificial intelligence (GenAI) in higher education, limited attention has been paid to how learning engagement is reconfigured in GenAI-assisted contexts and how it supports critical thinking. This study adopts a grounded theory approach to examine the dimensions of postgraduate learning engagement and its underlying mechanisms. Based on semi-structured interviews with 32 postgraduates, four dimensions are identified: cognitive, emotional, human-AI interaction, and agentic engagement. Extending existing frameworks, the findings show that engagement promotes critical thinking through both direct and indirect pathways. Learning self-efficacy and lower-order cognitive offloading act as key mediators, while GenAI trust serves as a contextual moderator. A process-oriented model is proposed to explain how GenAI reshapes engagement and fosters higher-order thinking.",
+  "is_oa": false,
+  "key": "doi:10.1080/14703297.2026.2754178",
+  "paper_id": "3c16c40bde15",
+  "discovered_at": "2026-12-07T07:10:23.277306+00:00",
+  "updated_at": "2026-12-07T07:29:51.646163+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

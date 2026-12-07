@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2534996962",
+  "openalex_id": "W2534996962",
+  "title": "Special issue dedicated to ICFP 2014: Editorial",
+  "authors": [
+    "Derek R. Dreyer",
+    "Mary Sheeran"
+  ],
+  "year": 2016,
+  "published_date": "2016-10-25",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796816000228",
+  "url": "https://doi.org/10.1017/s0956796816000228",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/014390426F6D74E82AC2D68EFDEF4DD3/S0956796816000228a.pdf/div-class-title-special-issue-dedicated-to-icfp-2014-editorial-div.pdf",
+  "source_urls": [
+    "https://research.chalmers.se/en/publication/246103",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/014390426F6D74E82AC2D68EFDEF4DD3/S0956796816000228a.pdf/div-class-title-special-issue-dedicated-to-icfp-2014-editorial-div.pdf",
+    "https://doi.org/10.1017/s0956796816000228"
+  ],
+  "abstract": "The 19th ACM SIGPLAN International Conference on Functional Programming (ICFP) took place on September 1–3, 2014 in Gothenburg, Sweden. After the conference, the programme committee, chaired by Manuel Chakravarty, selected several outstanding papers and invited their authors to submit to this special issue of JFP. We acted as editors for these submissions. This issue includes the six accepted papers, each of which provides substantial new material beyond the original conference version. The selected papers demonstrate both the quality and the breadth of the conference, with a strong emphasis on types and their applications, and ranging from compilation methods through contract verification to homotopy type theory.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796816000228",
+  "paper_id": "58bdcd493e56",
+  "discovered_at": "2026-12-07T23:20:35.492966+00:00"
+}

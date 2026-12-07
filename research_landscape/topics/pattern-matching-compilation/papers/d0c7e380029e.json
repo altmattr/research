@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W4390605281",
+  "openalex_id": "W4390605281",
+  "title": "The Essence of Generalized Algebraic Data Types",
+  "authors": [
+    "Filip Sieczkowski",
+    "Sergei Stepanenko",
+    "Jonathan Sterling",
+    "Lars Birkedal"
+  ],
+  "year": 2024,
+  "published_date": "2024-01-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3632866",
+  "url": "https://doi.org/10.1145/3632866",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3632866",
+  "source_urls": [
+    "https://www.repository.cam.ac.uk/bitstreams/591f4399-99de-47f2-b417-197eceaec53c/download",
+    "https://www.repository.cam.ac.uk/handle/1810/363221",
+    "https://dl.acm.org/doi/pdf/10.1145/3632866",
+    "https://doi.org/10.1145/3632866",
+    "https://pure.au.dk/portal/en/publications/21ce707f-e751-4cab-ab4c-9caa715fd7df"
+  ],
+  "abstract": "This paper considers direct encodings of generalized algebraic data types (GADTs) in a minimal suitable lambda-calculus. To this end, we develop an extension of System F ω with recursive types and internalized type equalities with injective constant type constructors. We show how GADTs and associated pattern-matching constructs can be directly expressed in the calculus, thus showing that it may be treated as a highly idealized modern functional programming language. We prove that the internalized type equalities in conjunction with injectivity rules increase the expressive power of the calculus by establishing a non-macro-expressibility result in F ω, and prove the system type-sound via a syntactic argument. Finally, we build two relational models of our calculus: a simple, unary model that illustrates a novel, two-stage interpretation technique, necessary to account for the equational constraints; and a more sophisticated, binary model that relaxes the construction to allow, for the first time, formal reasoning about data-abstraction in a calculus equipped with GADTs.",
+  "is_oa": true,
+  "key": "doi:10.1145/3632866",
+  "paper_id": "d0c7e380029e",
+  "discovered_at": "2026-12-07T23:20:35.451757+00:00"
+}

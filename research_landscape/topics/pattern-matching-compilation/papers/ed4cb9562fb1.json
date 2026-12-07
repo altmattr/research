@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2751801311",
+  "openalex_id": "W2751801311",
+  "title": "Prototyping a query compiler using Coq (experience report)",
+  "authors": [
+    "Joshua S. Auerbach",
+    "Martin J. Hirzel",
+    "Louis Mandel",
+    "Avraham Shinnar",
+    "Jérǒme Simèon"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3110253",
+  "url": "https://doi.org/10.1145/3110253",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110253&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=3110253&type=pdf",
+    "https://doi.org/10.1145/3110253"
+  ],
+  "abstract": "Designing and prototyping new features is important in many industrial projects. Functional programming and formal verification tools can prove valuable for that purpose, but lead to challenges when integrating with existing product code or when planning technology transfer. This article reports on our experience using the Coq proof assistant as a prototyping environment for building a query compiler intended for use in IBM's ODM Insights product. We discuss the pros and cons of using Coq for this purpose and describe our methodology for porting the compiler to Java, as required for product integration.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110253",
+  "paper_id": "ed4cb9562fb1",
+  "discovered_at": "2026-12-07T23:20:35.406167+00:00"
+}

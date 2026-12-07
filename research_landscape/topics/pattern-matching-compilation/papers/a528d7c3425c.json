@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2751671024",
+  "openalex_id": "W2751671024",
+  "title": "Inferring scope through syntactic sugar",
+  "authors": [
+    "Justin Lee Pombrio",
+    "Shriram Krishnamurthi",
+    "Mitchell Wand"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3110288",
+  "url": "https://doi.org/10.1145/3110288",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110288&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=3110288&type=pdf",
+    "https://doi.org/10.1145/3110288"
+  ],
+  "abstract": "Many languages use syntactic sugar to define parts of their surface language in terms of a smaller core. Thus some properties of the surface language, like its scoping rules, are not immediately evident. Nevertheless, IDEs, refactorers, and other tools that traffic in source code depend on these rules to present information to users and to soundly perform their operations. In this paper, we show how to lift scoping rules defined on a core language to rules on the surface, a process of scope inference. In the process we introduce a new representation of binding structure---scope as a preorder---and present a theoretical advance: proving that a desugaring system preserves α-equivalence even though scoping rules have been provided only for the core language. We have also implemented the system presented in this paper.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110288",
+  "paper_id": "a528d7c3425c",
+  "discovered_at": "2026-12-07T23:20:35.530962+00:00"
+}

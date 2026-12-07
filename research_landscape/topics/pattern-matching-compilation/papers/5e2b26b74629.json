@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4232768799",
+  "openalex_id": "W4232768799",
+  "title": "Finite-state code generation",
+  "authors": [
+    "Christopher W. Fraser",
+    "Todd A. Proebsting"
+  ],
+  "year": 1999,
+  "published_date": "1999-05-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/301631.301680",
+  "url": "https://doi.org/10.1145/301631.301680",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/301631.301680",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/301631.301680",
+    "https://doi.org/10.1145/301631.301680"
+  ],
+  "abstract": "This paper describes GBURG, which generates tiny, fast code generators based on finite-state machine pattern matching. The code generators translate postfix intermediate code into machine instructions in one pass (except, of course, for backpatching addresses). A stack-based virtual machine---known as the Lean Virtual Machine (LVM)---tuned for fast code generation is also described. GBURG translates the two-page LVM-to-x86 specification into a code generator that fits entirely in an 8 KB I-cache and that emits x86 code at 3.6 MB/set on a 266-MHz P6. Our just-in-time code generator translates and executes small benchmarks at speeds within a factor of two of executables derived from the conventional compile-time code generator on which it is based.",
+  "is_oa": true,
+  "key": "doi:10.1145/301631.301680",
+  "paper_id": "5e2b26b74629",
+  "discovered_at": "2026-12-07T23:20:35.410531+00:00"
+}

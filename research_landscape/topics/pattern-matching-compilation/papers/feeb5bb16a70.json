@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W1998956056",
+  "openalex_id": "W1998956056",
+  "title": "High-quality code generation via bottom-up tree pattern matching",
+  "authors": [
+    "Philip J. Hatcher",
+    "Thomas W. Christopher"
+  ],
+  "year": 1986,
+  "published_date": "1986-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/512644.512655",
+  "url": "https://doi.org/10.1145/512644.512655",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "High-quality local code generation is one of the most difficult tasks the compiler-writer faces. Even if register allocation decisions are postponed and common subexpressions are ignored, instruction selection on machines with complex addressing can be quite difficult. Efficient and general algorithms have been developed to do instruction selection, but these algorithms fail to always find optimal solutions. Instruction selection algorithms based on dynamic programming or complete enumeration always find optimal solutions, but seem to be too costly to be practical. This paper describes a new instruction selection algorithm, and its prototype implementation, based on bottom-up tree pattern-matching. This algorithm is both time and space efficient, and is capable of doing optimal instruction selection for the DEC VAX-11 with its rich set of addressing modes.",
+  "is_oa": false,
+  "key": "doi:10.1145/512644.512655",
+  "paper_id": "feeb5bb16a70",
+  "discovered_at": "2026-12-07T23:20:35.396548+00:00",
+  "arxiv_id": ""
+}

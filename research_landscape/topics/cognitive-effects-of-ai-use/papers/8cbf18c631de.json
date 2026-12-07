@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W7223670362",
+  "openalex_id": "W7223670362",
+  "title": "GenAI ‐based metacognitive prompting in collaborative inquiry: A comparison across diverse preconception groups",
+  "authors": [
+    "Mengke Wang",
+    "Joni Lämsä",
+    "Márta Sobocinski",
+    "Justin Edwards",
+    "Ridwan Whitehead",
+    "Sanna Järvelä"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-25",
+  "venue": "British Journal of Educational Technology",
+  "doi": "10.1111/bjet.70095",
+  "url": "https://doi.org/10.1111/bjet.70095",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.70095",
+  "source_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.70095",
+    "https://doi.org/10.1111/bjet.70095"
+  ],
+  "abstract": "Generative AI (GenAI) is increasingly integrated into collaborative inquiry to provide metacognitive prompting that scaffolds socially shared regulation of learning (SSRL). Understanding how such GenAI‐based metacognitive prompting is taken up through student–GenAI interactions is therefore critical. However, although learner–GenAI interaction processes have been widely examined, little is known about how learners' preconceptions shape their engagement with GenAI‐based metacognitive prompting. This study examined how groups with different or similar preconceptions about energy forms and conservation differed in their engagement with GenAI‐based metacognitive prompting during collaborative inquiry. Participants comprised 14 small groups, including eight groups with different preconceptions (D groups) and six groups with similar preconceptions (S groups). The distribution of learner‐generated inquiries directed to the written metacognitive AI (MAI) was largely comparable across groups. Lag sequential analysis revealed contrasting patterns in how groups evaluated the metacognitive prompts: D groups showed sustained positive or neutral evaluation of the prompts, whereas S groups showed sustained negative evaluation. Process mining further showed that AI query negotiation served as a hub in D groups' collaboration, connecting their conceptual discussions and task coordination. In S groups, by contrast, it formed part of a simpler, linear sequence of querying the AI and processing its responses. This study advances understanding of how preconception diversity shapes the processes and dynamics of human–AI collaboration. The findings show that AI‐mediated regulation varies depending on group‐level knowledge configurations. Practitioner notes What is already known about this topic Effective collaborative inquiry depends on learners' prior knowledge resources and their regulatory capacity. Preconceptions, as a core component of prior knowledge, shape how learners interpret problems and engage in conceptual discussion. GenAI‐based metacognitive prompting is designed to externalise metacognitive awareness and scaffold learners' regulatory processes. Regulation unfolds through temporally ordered interaction sequences that reveal underlying regulatory dynamics. What this paper adds This study compares how different preconception groups and similar preconception groups engage with GenAI‐based metacognitive prompting during collaborative scientific inquiry. GenAI‐based metacognitive prompting responded to similar types of learner inquiries across groups. GenAI query interaction in different preconception groups appeared more integrated with conceptual and task discussion, whereas in similar preconception groups it followed a more linear, output‐focused path. Implications for practice and/or policy GenAI‐based metacognitive prompting may benefit from incorporating a preliminary classification layer that distinguishes between metacognitive prompts and procedural or informational requests. Teachers may consider preconception diversity when forming groups, as different epistemic configurations appear to give rise to distinct patterns of GenAI‐learner collaboration. Policymakers and designers should recognise that GenAI functions as a co‐regulator within collaborative settings, and its impact depends on how it is interactionally integrated into group interactional trajectories.",
+  "is_oa": true,
+  "key": "doi:10.1111/bjet.70095",
+  "paper_id": "8cbf18c631de",
+  "discovered_at": "2026-12-07T07:10:23.276475+00:00",
+  "updated_at": "2026-12-07T07:29:47.618016+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

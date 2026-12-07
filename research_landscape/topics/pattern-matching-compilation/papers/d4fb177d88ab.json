@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W1978649602",
+  "openalex_id": "W1978649602",
+  "title": "Generalized regular expressions: a programming exercise in Haskell",
+  "authors": [
+    "E. P. Wentworth"
+  ],
+  "year": 1993,
+  "published_date": "1993-05-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/152819.152825",
+  "url": "https://doi.org/10.1145/152819.152825",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/152819.152825",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/152819.152825",
+    "https://doi.org/10.1145/152819.152825"
+  ],
+  "abstract": "article Free Access Share on Generalized regular expressions: a programming exercise in Haskell Author: E. P. Wentworth View Profile Authors Info & Claims ACM SIGPLAN NoticesVolume 28Issue 5May 1993 pp 49–54https://doi.org/10.1145/152819.152825Online:01 May 1993Publication History 1citation233DownloadsMetricsTotal Citations1Total Downloads233Last 12 Months5Last 6 weeks3 Get Citation AlertsNew Citation Alert added! This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited. To manage your alert preferences, click on the button below. Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteeReaderPDF",
+  "is_oa": true,
+  "key": "doi:10.1145/152819.152825",
+  "paper_id": "d4fb177d88ab",
+  "discovered_at": "2026-12-07T23:20:35.514988+00:00"
+}

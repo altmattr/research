@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2159591963",
+  "openalex_id": "W2159591963",
+  "title": "Type-directed partial evaluation",
+  "authors": [
+    "Olivier Danvy"
+  ],
+  "year": 1996,
+  "published_date": "1996-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/237721.237784",
+  "url": "https://doi.org/10.1145/237721.237784",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/237721.237784",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/237721.237784",
+    "https://doi.org/10.1145/237721.237784"
+  ],
+  "abstract": "We present a strikingly simple partial evaluator, that is type-directed and reifies a compiled program into the text of a residual, specialized program. Our partial evaluator is concise (a few lines) and it handles the flagship examples of offline monovariant partial evaluation. Its source programs are constrained in two ways: they must be closed and monomorphically typable. Thus dynamic free variables need to be factored out in a \"dynamic initial environment\". Type-directed partial evaluation uses no symbolic evaluation for specialization, and naturally processes static computational effects. Our partial evaluator is the part of an offline partial evaluator that residualizes static values in dynamic contexts. Its restriction to the simply typed lambda-calculus coincides with Berger and Schwichtenberg's \"inverse of the evaluation functional\" (LICS'91), which is an instance of normalization in a logical setting. As such, type-directed partial evaluation essentially achieves lambda-calculus normalization. We extend it to produce specialized programs that are recursive and that use disjoint sums and computational effects. We also analyze its limitations: foremost, it does not handle inductive types. This paper therefore bridges partial evaluation and λ-calculus normalization through higher-order abstract syntax, and touches upon parametricity, proof theory, and type theory (including subtyping and coercions), compiler optimization, and rut-time code generation (including decompilation). It also offers a simple solution to denotational semantics-based compilation and compiler generation.",
+  "is_oa": true,
+  "key": "doi:10.1145/237721.237784",
+  "paper_id": "939adee2423f",
+  "discovered_at": "2026-12-07T23:20:35.382990+00:00",
+  "arxiv_id": "1210.2094v4"
+}

@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W2912784218",
+  "openalex_id": "W2912784218",
+  "title": "The verified CakeML compiler backend",
+  "authors": [
+    "Yong Kiam Tan",
+    "Magnus O. Myreen",
+    "Ramana Kumar",
+    "Anthony C. J. Fox",
+    "Scott Owens",
+    "Michael Norrish"
+  ],
+  "year": 2019,
+  "published_date": "2019-02-04",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796818000229",
+  "url": "https://doi.org/10.1017/s0956796818000229",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E43ED3EA740D2DF970067F4E2BB9EF7D/S0956796818000229a.pdf/div-class-title-the-verified-cakeml-compiler-backend-div.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/71304/",
+    "http://hdl.handle.net/1885/309731",
+    "https://research.chalmers.se/en/publication/508594",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E43ED3EA740D2DF970067F4E2BB9EF7D/S0956796818000229a.pdf/div-class-title-the-verified-cakeml-compiler-backend-div.pdf",
+    "https://doi.org/10.1017/s0956796818000229"
+  ],
+  "abstract": "The CakeML compiler is, to the best of our knowledge, the most realistic verified compiler for a functional programming language to date. The architecture of the compiler, a sequence of intermediate languages through which high-level features are compiled away incrementally, enables verification of each compilation pass at an appropriate level of semantic detail. Parts of the compiler’s implementation resemble mainstream (unverified) compilers for strict functional languages, and it supports several important features and optimisations. These include efficient curried multi-argument functions, configurable data representations, efficient exceptions, register allocation, and more. The compiler produces machine code for five architectures: x86-64, ARMv6, ARMv8, MIPS-64, and RISC-V. The generated machine code contains the verified runtime system which includes a verified generational copying garbage collector and a verified arbitrary precision arithmetic (bignum) library. In this paper, we present the overall design of the compiler backend, including its 12 intermediate languages. We explain how the semantics and proofs fit together and provide detail on how the compiler has been bootstrapped inside the logic of a theorem prover. The entire development has been carried out within the HOL4 theorem prover.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796818000229",
+  "paper_id": "5901756e979e",
+  "discovered_at": "2026-12-07T23:20:35.401896+00:00"
+}

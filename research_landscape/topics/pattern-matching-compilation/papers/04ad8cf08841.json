@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2045155779",
+  "openalex_id": "W2045155779",
+  "title": "Names for free: polymorphic views of names and binders",
+  "authors": [
+    "Jean-Philippe Bernardy",
+    "Nicolas Pouillard"
+  ],
+  "year": 2013,
+  "published_date": "2013-09-23",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/2503778.2503780",
+  "url": "https://doi.org/10.1145/2503778.2503780",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/2503778.2503780?download=true",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/2503778.2503780?download=true",
+    "https://dl.acm.org/doi/epdf/10.1145/2503778.2503780",
+    "https://research.chalmers.se/en/publication/178606"
+  ],
+  "abstract": "We propose a novel technique to represent names and binders in Haskell. The dynamic (run-time) representation is based on de Bruijn indices, but it features an interface to write and manipulate variables conviently, using Haskell-level lambdas and variables. The key idea is to use rich types: a subterm with an additional free variable is viewed either as forallν.ν → Term(ɑ + ν) or ϶ν.ν x Term(ν.ν) depending on whether it is constructed or analysed. We demonstrate on a number of examples how this approach permits to express term construction and manipulation in a natural way, while retaining the good properties of representations based on de Bruijn indices.",
+  "is_oa": true,
+  "key": "doi:10.1145/2503778.2503780",
+  "paper_id": "04ad8cf08841",
+  "discovered_at": "2026-12-07T23:20:35.512774+00:00"
+}

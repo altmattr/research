@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2998145234",
+  "openalex_id": "W2998145234",
+  "title": "Lightweight modular staging: a pragmatic approach to runtime code generation and compiled DSLs",
+  "authors": [
+    "Tiark Rompf",
+    "Martin Odersky"
+  ],
+  "year": 2010,
+  "published_date": "2010-10-10",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/1942788.1868314",
+  "url": "https://doi.org/10.1145/1942788.1868314",
+  "pdf_url": "",
+  "source_urls": [
+    "http://infoscience.epfl.ch/record/149131",
+    "http://infoscience.epfl.ch/record/150347",
+    "https://infoscience.epfl.ch/handle/20.500.14299/50516"
+  ],
+  "abstract": "Software engineering demands generality and abstraction, performance demands specialization and concretization. Generative programming can provide both, but the effort required to develop high-quality program generators likely offsets their benefits, even if a multi-stage programming language is used. We present lightweight modular staging, a library-based multi-stage programming approach that breaks with the tradition of syntactic quasi-quotation and instead uses only types to distinguish between binding times. Through extensive use of component technology, lightweight modular staging makes an optimizing compiler framework available at the library level, allowing programmers to tightly integrate domain-specific abstractions and optimizations into the generation process. We argue that lightweight modular staging enables a form of language virtualization, i.e. allows to go from a pure-library embedded language to one that is practically equivalent to a stand-alone implementation with only modest effort.",
+  "is_oa": true,
+  "key": "doi:10.1145/1942788.1868314",
+  "paper_id": "91cf914bb3e3",
+  "discovered_at": "2026-12-07T23:20:35.478991+00:00"
+}

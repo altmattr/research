@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2045531281",
+  "openalex_id": "W2045531281",
+  "title": "Typed representation of objects by functions",
+  "authors": [
+    "Jørgen Steensgaard‐Madsen"
+  ],
+  "year": 1989,
+  "published_date": "1989-01-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/59287.77345",
+  "url": "https://doi.org/10.1145/59287.77345",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/59287.77345",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/59287.77345",
+    "https://doi.org/10.1145/59287.77345"
+  ],
+  "abstract": "A systematic representation of objects grouped into types by constructions similar to the composition of sets in mathematics is proposed. The representation is by lambda expressions, which supports the representation of objects from function spaces. The representation is related to a rather conventional language of type descriptions in a way that is believed to be new. Ordinary control-expressions (i.e.,case- and let-expressions) are derived from the proposed representation.",
+  "is_oa": true,
+  "key": "doi:10.1145/59287.77345",
+  "paper_id": "5ed6e285b771",
+  "discovered_at": "2026-12-07T23:20:35.516238+00:00"
+}

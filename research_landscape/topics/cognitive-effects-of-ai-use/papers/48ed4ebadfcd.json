@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7225272639",
+  "openalex_id": "W7225272639",
+  "title": "Mind the AI policy gap: a policy analysis across global funding bodies",
+  "authors": [
+    "Cecilia Ka Yuk Chan"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-05",
+  "venue": "International Journal of Educational Technology in Higher Education",
+  "doi": "10.1186/s41239-026-00637-2",
+  "url": "https://doi.org/10.1186/s41239-026-00637-2",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00637-2.pdf",
+  "source_urls": [
+    "https://doaj.org/article/de1d66c9a96e4c788e5f11ed19f88368",
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00637-2.pdf",
+    "https://doi.org/10.1186/s41239-026-00637-2"
+  ],
+  "abstract": "Research funding bodies have significant influence on what research is prioritised, how it is conducted, and what standards are enforced. While a number of global frameworks provide normative guidance on AI ethics, there is a clear gap in understanding how these principles are implemented at the funding-body level. This study aims to examine the current AI policies and guidelines of research funding bodies across different geographical regions. Inductive thematic analysis was adopted to analyse 56 AI-related policies from 46 funding agencies across the US, the UK, Europe, Australia, Singapore, Mainland China, and Hong Kong. The analysis revealed five common themes: human-centredness, safeguarding, embeddedness, governance, and AI readiness. It was also found that current funding-specific policies lack explicit guidelines on how broad principles and macro-level regulations can be interpreted and applied in AI-enabled research funding processes. The findings underscore the important role of funding agencies as key actors in defining responsible AI use in research processes. Finally, the practical implications of this study for regulators, funding bodies, and researchers are discussed, highlighting the value of policy document analysis in shaping ethical, transparent, and responsible AI frameworks.",
+  "is_oa": true,
+  "key": "doi:10.1186/s41239-026-00637-2",
+  "paper_id": "48ed4ebadfcd",
+  "discovered_at": "2026-12-07T07:10:23.274931+00:00",
+  "updated_at": "2026-12-07T07:29:39.985273+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

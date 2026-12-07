@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2108416936",
+  "openalex_id": "W2108416936",
+  "title": "Fully abstract compilation to JavaScript",
+  "authors": [
+    "Cédric Fournet",
+    "Nikhil Swamy",
+    "Juan Chen",
+    "Pierre-Évariste Dagand",
+    "Pierre-Yves Strub",
+    "Benjamin Livshits"
+  ],
+  "year": 2013,
+  "published_date": "2013-01-23",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/2429069.2429114",
+  "url": "https://doi.org/10.1145/2429069.2429114",
+  "pdf_url": "https://inria.hal.science/hal-00780803/document",
+  "source_urls": [
+    "https://inria.hal.science/hal-00780803/document",
+    "https://hal.science/hal-00780803v1"
+  ],
+  "abstract": "Many tools allow programmers to develop applications in high-level languages and deploy them in web browsers via compilation to JavaScript. While practical and widely used, these compilers are ad hoc: no guarantee is provided on their correctness for whole programs, nor their security for programs executed within arbitrary JavaScript contexts. This paper presents a compiler with such guarantees. We compile an ML-like language with higher-order functions and references to JavaScript, while preserving all source program properties. Relying on type-based invariants and applicative bisimilarity, we show full abstraction: two programs are equivalent in all source contexts if and only if their wrapped translations are equivalent in all JavaScript contexts. We evaluate our compiler on sample programs, including a series of secure libraries.",
+  "is_oa": true,
+  "key": "doi:10.1145/2429069.2429114",
+  "paper_id": "259652225090",
+  "discovered_at": "2026-12-07T23:20:35.494582+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4242827314",
+  "openalex_id": "W4242827314",
+  "title": "Programmable semantic fragments: the design and implementation of typy",
+  "authors": [
+    "Cyrus Omar",
+    "Jonathan Aldrich"
+  ],
+  "year": 2016,
+  "published_date": "2016-10-20",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/3093335.2993245",
+  "url": "https://doi.org/10.1145/3093335.2993245",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=2993245&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=2993245&type=pdf",
+    "https://doi.org/10.1145/3093335.2993245"
+  ],
+  "abstract": "This paper introduces typy, a statically typed programming language embedded by reflection into Python. typy features a fragmentary semantics, i.e. it delegates semantic control over each term, drawn from Python's fixed concrete and abstract syntax, to some contextually relevant user-defined semantic fragment. The delegated fragment programmatically 1) typechecks the term (following a bidirectional protocol); and 2) assigns dynamic meaning to the term by computing a translation to Python. We argue that this design is expressive with examples of fragments that express the static and dynamic semantics of 1) functional records; 2) labeled sums (with nested pattern matching a la ML); 3) a variation on JavaScript's prototypal object system; and 4) typed foreign interfaces to Python and OpenCL. These semantic structures are, or would need to be, defined primitively in conventionally structured languages. We further argue that this design is compositionally well-behaved. It avoids the expression problem and the problems of grammar composition because the syntax is fixed. Moreover, programs are semantically stable under fragment composition (i.e. defining a new fragment will not change the meaning of existing program components.)",
+  "is_oa": true,
+  "key": "doi:10.1145/3093335.2993245",
+  "paper_id": "5d86ea81b853",
+  "discovered_at": "2026-12-07T23:20:35.399705+00:00",
+  "arxiv_id": ""
+}

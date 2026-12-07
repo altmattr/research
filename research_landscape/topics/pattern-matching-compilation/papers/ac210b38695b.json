@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3011926417",
+  "openalex_id": "W3011926417",
+  "title": "Castor: Programming with extensible generative visitors",
+  "authors": [
+    "Weixin Zhang",
+    "Bruno C. d. S. Oliveira"
+  ],
+  "year": 2020,
+  "published_date": "2020-03-18",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2020.102449",
+  "url": "https://doi.org/10.1016/j.scico.2020.102449",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642320300599/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642320300599/pdf",
+    "https://doi.org/10.1016/j.scico.2020.102449"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2020.102449",
+  "paper_id": "ac210b38695b",
+  "discovered_at": "2026-12-07T23:20:35.397504+00:00",
+  "arxiv_id": ""
+}

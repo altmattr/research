@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2074096153",
+  "openalex_id": "W2074096153",
+  "title": "GADTs meet their match: pattern-matching warnings that account for GADTs, guards, and laziness",
+  "authors": [
+    "Georgios Karachalias",
+    "Tom Schrijvers",
+    "Dimitrios Vytiniotis",
+    "Simon Jones"
+  ],
+  "year": 2015,
+  "published_date": "2015-08-29",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2784731.2784748",
+  "url": "https://doi.org/10.1145/2784731.2784748",
+  "pdf_url": "https://lirias.kuleuven.be/retrieve/d94bda42-b488-4892-9aa4-5dc34dea182a",
+  "source_urls": [
+    "https://lirias.kuleuven.be/retrieve/d94bda42-b488-4892-9aa4-5dc34dea182a",
+    "https://lirias.kuleuven.be/handle/123456789/647999",
+    "http://hdl.handle.net/1854/LU-7060021",
+    "https://lirias.kuleuven.be/handle/123456789/512439"
+  ],
+  "abstract": "For ML and Haskell, accurate warnings when a function definition has redundant or missing patterns are mission critical. But today's compilers generate bogus warnings when the programmer uses guards (even simple ones), GADTs, pattern guards, or view patterns. We give the first algorithm that handles all these cases in a single, uniform framework, together with an implementation in GHC, and evidence of its utility in practice.",
+  "is_oa": true,
+  "key": "doi:10.1145/2784731.2784748",
+  "paper_id": "9d50fd24b6c3",
+  "discovered_at": "2026-12-07T23:20:35.359319+00:00"
+}

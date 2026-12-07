@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2415457035",
+  "openalex_id": "W2415457035",
+  "title": "Set-theoretic types for polymorphic variants",
+  "authors": [
+    "Giuseppe Castagna",
+    "Tommaso Petrucciani",
+    "Kim Ngoc Nguyen"
+  ],
+  "year": 2016,
+  "published_date": "2016-09-04",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2951913.2951928",
+  "url": "https://doi.org/10.1145/2951913.2951928",
+  "pdf_url": "https://arxiv.org/pdf/1606.01106",
+  "source_urls": [
+    "https://arxiv.org/pdf/1606.01106",
+    "https://hal.archives-ouvertes.fr/hal-01325644v2/document",
+    "http://arxiv.org/abs/1606.01106",
+    "https://hal.science/hal-01325644"
+  ],
+  "abstract": "Polymorphic variants are a useful feature of the OCaml language whose current definition and implementation rely on kinding constraints to simulate a subtyping relation via unification. This yields an awkward formalization and results in a type system whose behaviour is in some cases unintuitive and/or unduly restrictive. In this work, we present an alternative formalization of polymorphic variants, based on set-theoretic types and subtyping, that yields a cleaner and more streamlined system. Our formalization is more expressive than the current one (it types more programs while preserving type safety), it can internalize some meta-theoretic properties, and it removes some pathological cases of the current implementation resulting in a more intuitive and, thus, predictable type system. More generally, this work shows how to add full-fledged union types to functional languages of the ML family that usually rely on the Hindley-Milner type system. As an aside, our system also improves the theory of semantic subtyping, notably by proving completeness for the type reconstruction algorithm.",
+  "is_oa": true,
+  "key": "doi:10.1145/2951913.2951928",
+  "paper_id": "0d95f24bedec",
+  "discovered_at": "2026-12-07T23:20:35.471091+00:00"
+}

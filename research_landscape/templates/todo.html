@@ -7,79 +7,71 @@
     <header class="todo-header">
       <p class="breadcrumb"><a href="index.html">Research questions</a></p>
       <h1>Human tasks</h1>
-      <p class="lede">Work that needs a person before the landscape is fully trusted.</p>
-      <p class="meta">
-        {{ task_count }} open task(s) · generated {{ generated_at }}
-      </p>
+      <p class="lede">Papers to download and questions to answer.</p>
+      <p class="meta">{{ task_count }} open · generated {{ generated_at }}</p>
     </header>
 
-    {% if groups %}
-      <section class="todo-summary">
-        <h2>By category</h2>
-        <ul class="todo-summary-list">
-          {% for group in groups %}
-            <li>
-              <a href="#kind-{{ group.kind }}">
-                <span class="task-kind kind-{{ group.kind }}">{{ group.label }}</span>
-                <span class="count">{{ group.count }}</span>
-              </a>
-            </li>
-          {% endfor %}
-        </ul>
-      </section>
-
+    {% if topics %}
       <section class="todo-help">
-        <h2>How to resolve</h2>
-        <p>Use the command shown on each card. Some tasks close automatically after a successful review or rebuild; others need an explicit resolve.</p>
-        <pre><code>python3 scripts/todo.py list
-python3 scripts/todo.py resolve --id &lt;task-id&gt;</code></pre>
+        <h2>How</h2>
+        <p><strong>Downloads:</strong> open the link in your browser, save the PDF into
+          <code>inbox/</code> (the suggested name always matches; any name usually does),
+          then run <code>python3 scripts/sources.py inbox</code> or just carry on: discovery
+          and the review worklist file the inbox too.</p>
+        <p><strong>Questions:</strong> answer in the topic's <code>questions.md</code> with a
+          line starting <code>A:</code> under the question.</p>
       </section>
 
-      {% for group in groups %}
-        <section id="kind-{{ group.kind }}" class="todo-group">
-          <h2>{{ group.label }} <span class="count">{{ group.count }}</span></h2>
-          {% if group.description %}<p class="meta">{{ group.description }}</p>{% endif %}
-          <div class="todo-list">
-            {% for task in group.tasks %}
-              <article class="todo-card" id="task-{{ task.id }}">
-                <div class="todo-card-head">
-                  <span class="task-kind kind-{{ task.kind }}">{{ group.label }}</span>
-                  <code class="task-id">{{ task.id }}</code>
-                </div>
-                <h3>{{ task.message }}</h3>
-                {% if task.topic or task.paper %}
-                  <ul class="task-context">
-                    {% if task.topic %}
-                      <li>
-                        Topic:
-                        {% if task.topic_url %}<a href="{{ task.topic_url }}">{{ task.topic_title or task.topic }}</a>{% else %}{{ task.topic }}{% endif %}
-                      </li>
-                    {% endif %}
-                    {% if task.paper %}
-                      <li>
-                        Paper: {{ task.paper_title or task.paper }}
-                        {% if task.paper_pdf_url %} · <a class="pdf-link" href="{{ task.paper_pdf_url }}">PDF</a>{% elif task.paper_source_url %} · <a class="source-link" href="{{ task.paper_source_url }}">Source</a>{% endif %}
-                      </li>
-                    {% endif %}
-                  </ul>
-                {% endif %}
-                {% if task.action %}<p class="task-action"><strong>Action:</strong> {{ task.action }}</p>{% endif %}
-                <p class="task-resolve">Resolve: <code>{{ task.resolve_command }}</code></p>
-                {% if task.created_label %}
-                  <p class="meta">
-                    Created {{ task.created_label }}
-                    {% if task.updated_label and task.updated_label != task.created_label %} · updated {{ task.updated_label }}{% endif %}
-                  </p>
-                {% endif %}
-              </article>
-            {% endfor %}
+      {% for topic in topics %}
+        <section class="todo-group" id="topic-{{ topic.id }}">
+          <details class="section-disclosure">
+          <summary><h2>{{ topic.title }}
+            <span class="count">{{ topic.downloads|length }} download{{ "" if topic.downloads|length == 1 else "s" }} · {{ topic.questions|length }} question{{ "" if topic.questions|length == 1 else "s" }}</span></h2></summary>
+          <div class="section-body">
+          <p class="meta"><a href="topics/{{ topic.id }}.html">Open the topic page</a></p>
+
+          {% if topic.downloads %}
+            <h3>Download into inbox/ <span class="count">{{ topic.downloads|length }}</span></h3>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Paper</th><th>Year</th><th>Venue</th><th>Save as</th></tr></thead>
+                <tbody>
+                  {% for item in topic.downloads %}
+                    <tr>
+                      <td>
+                        {% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
+                        {% if item.pdf_url %} · <a class="pdf-link" href="{{ item.pdf_url }}">PDF</a>{% endif %}
+                      </td>
+                      <td>{{ item.year }}</td>
+                      <td>{% if item.venue %}<abbr title="{{ item.venue }}">{{ item.venue_short }}</abbr>{% endif %}</td>
+                      <td><code>{{ item.filename }}</code></td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          {% endif %}
+
+          {% if topic.questions %}
+            <h3>Questions <span class="count">{{ topic.questions|length }}</span></h3>
+            <p class="meta">Answer in <code>{{ topic.questions_file }}</code></p>
+            <div class="todo-list">
+              {% for item in topic.questions %}
+                <article class="todo-card">
+                  <h4>{{ item.question }}</h4>
+                  {% if item.details %}<div class="task-action">{{ item.details|markdown }}</div>{% endif %}
+                </article>
+              {% endfor %}
+            </div>
+          {% endif %}
           </div>
+          </details>
         </section>
       {% endfor %}
     {% else %}
       <section class="todo-empty">
-        <h2>No open tasks</h2>
-        <p>Everything generated so far has been reviewed or resolved.</p>
+        <h2>Nothing needs you</h2>
+        <p>No papers to download and no open questions.</p>
       </section>
     {% endif %}
   </article>

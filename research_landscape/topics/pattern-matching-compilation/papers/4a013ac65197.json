@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2166643856",
+  "openalex_id": "W2166643856",
+  "title": "First-class patterns",
+  "authors": [
+    "Barry Jay",
+    "Delia Kesner"
+  ],
+  "year": 2009,
+  "published_date": "2009-03-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796808007144",
+  "url": "https://doi.org/10.1017/s0956796808007144",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/968C982CA9B727A2C04D216EEF4E6CFC/S0956796808007144a.pdf/div-class-title-first-class-patterns-div.pdf",
+  "source_urls": [
+    "https://hal.science/hal-00524750",
+    "http://hdl.handle.net/10453/11805",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/968C982CA9B727A2C04D216EEF4E6CFC/S0956796808007144a.pdf/div-class-title-first-class-patterns-div.pdf",
+    "https://doi.org/10.1017/s0956796808007144"
+  ],
+  "abstract": "Pure pattern calculus supports pattern-matching functions in which patterns are first-class citizens that can be passed as parameters, evaluated and returned as results. This new expressive power supports two new forms of polymorphism. Path polymorphism allows recursive functions to traverse arbitrary data structures. Pattern polymorphism allows patterns to be treated as parameters which may be collected from various sources or generated from training data. A general framework for pattern calculi is developed. It supports a proof of confluence that is parameterised by the nature of the matching algorithm, suitable for the pure pattern calculus and all other known pattern calculi.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796808007144",
+  "paper_id": "4a013ac65197",
+  "discovered_at": "2026-12-07T23:20:35.450261+00:00"
+}

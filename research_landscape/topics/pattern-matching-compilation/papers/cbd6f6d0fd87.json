@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2142928318",
+  "openalex_id": "W2142928318",
+  "title": "Extending the scope of syntactic abstraction",
+  "authors": [
+    "Oscar Waddell",
+    "R. Kent Dybvig"
+  ],
+  "year": 1999,
+  "published_date": "1999-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/292540.292559",
+  "url": "https://doi.org/10.1145/292540.292559",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/292540.292559",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/292540.292559",
+    "https://doi.org/10.1145/292540.292559"
+  ],
+  "abstract": "The benefits of module systems and lexically scoped syntactic abstraction (macro) facilities are well-established in the literature. This paper presents a system that seamlessly integrates modules and lexically scoped macros. The system is fully static, permits mutually recursive modules, and supports separate compilation. We show that more dynamic module facilities are easily implemented at the source level in the extended language supported by the system.",
+  "is_oa": true,
+  "key": "doi:10.1145/292540.292559",
+  "paper_id": "cbd6f6d0fd87",
+  "discovered_at": "2026-12-07T23:20:35.505730+00:00"
+}

@@ -12,11 +12,17 @@
   "doi": "10.1186/s41239-026-00635-4",
   "url": "https://doi.org/10.1186/s41239-026-00635-4",
   "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00635-4.pdf",
+  "source_urls": [
+    "https://doi.org/10.2139/ssrn.5716282",
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00635-4.pdf",
+    "https://doi.org/10.1186/s41239-026-00635-4"
+  ],
   "abstract": "This article presents an exploratory design-based action-research case study of a generative AI-powered simulated client in a university constitutional law course. A legal academic without prior programming experience used AI coding tools to develop a web interface through which students conducted spoken client interviews. A subsequent iteration introduced automated, rubric-based feedback on written legal memoranda. The design draws on experiential learning, authentic learning, and reflective practice, while assigning factual role-play to the simulated client and retaining responsibility for legal analysis with students. A qualitative review of transcripts identifies opportunities for critical questioning, attention to client priorities, and reflective discussion, alongside uneven participation and departures from the intended division of legal work. These findings and descriptive student surveys support a preliminary account of feasibility and perceived usefulness, but do not establish improved learning or comparative effectiveness. The article contributes a documented development process, an account of design constraints and revisions, and priorities for further evaluation of AI-supported experiential legal education.",
   "is_oa": true,
   "key": "doi:10.1186/s41239-026-00635-4",
-  "discovered_at": "2026-12-05T03:29:11.891534+00:00",
-  "updated_at": "2026-12-05T03:29:11.891536+00:00",
+  "paper_id": "14db0d0a62e1",
+  "discovered_at": "2026-12-07T07:08:23.411612+00:00",
+  "updated_at": "2026-12-07T07:28:16.260639+00:00",
   "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
-  "paper_id": "14db0d0a62e1"
+  "arxiv_id": ""
 }

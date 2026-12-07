@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2753372626",
+  "openalex_id": "W2753372626",
+  "title": "Automating sized-type inference for complexity analysis",
+  "authors": [
+    "Martin Avanzini",
+    "Ugo Dal Lago"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3110287",
+  "url": "https://doi.org/10.1145/3110287",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110287&type=pdf",
+  "source_urls": [
+    "https://inria.hal.science/hal-01639200/document",
+    "https://inria.hal.science/hal-01639200v1/document",
+    "http://hdl.handle.net/11585/619617",
+    "https://dl.acm.org/ft_gateway.cfm?id=3110287&type=pdf",
+    "https://doi.org/10.1145/3110287"
+  ],
+  "abstract": "This paper introduces a new methodology for the complexity analysis of higher-order functional programs, which is based on three ingredients: a powerful type system for size analysis and a sound type inference procedure for it, a ticking monadic transformation and constraint solving. Noticeably, the presented methodology can be fully automated, and is able to analyse a series of examples which cannot be handled by most competitor methodologies. This is possible due to various key ingredients, and in particular an abstract index language and index polymorphism at higher ranks. A prototype implementation is available.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110287",
+  "paper_id": "ea5d5fb3106e",
+  "discovered_at": "2026-12-07T23:20:35.482302+00:00"
+}

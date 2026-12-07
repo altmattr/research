@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2964437282",
+  "openalex_id": "W2964437282",
+  "title": "Bidirectional type class instances",
+  "authors": [
+    "Koen Pauwels",
+    "Georgios Karachalias",
+    "Michiel Derhaeg",
+    "Tom Schrijvers"
+  ],
+  "year": 2019,
+  "published_date": "2019-08-08",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/3331545.3342596",
+  "url": "https://doi.org/10.1145/3331545.3342596",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/1906.12242",
+    "https://lirias.kuleuven.be/handle/123456789/639312",
+    "http://arxiv.org/abs/1906.12242"
+  ],
+  "abstract": "GADTs were introduced in Haskell’s eco-system more than a decade ago, but their interaction with several mainstream features such as type classes and functional dependencies has a lot of room for improvement. More specifically, for some GADTs it can be surprisingly difficult to provide an instance for even the simplest of type classes. In this paper we identify the source of this shortcoming and address it by introducing a conservative extension to Haskell’s type classes: Bidirectional Type Class Instances. In essence, under our interpretation class instances correspond to logical bi-implications, in contrast to their traditional unidirectional interpretation. We present a fully-fledged design of bidirectional instances, covering the specification of typing and elaboration into System FC, as well as an algorithm for type inference and elaboration. We provide a proof-of-concept implementation of our algorithm, and revisit the meta-theory of type classes in the presence of our extension.",
+  "is_oa": true,
+  "key": "doi:10.1145/3331545.3342596",
+  "paper_id": "8aeae5346024",
+  "discovered_at": "2026-12-07T23:20:35.482708+00:00"
+}

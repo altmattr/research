@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2051328776",
+  "openalex_id": "W2051328776",
+  "title": "Type inference with simple subtypes",
+  "authors": [
+    "John C. Mitchell"
+  ],
+  "year": 1991,
+  "published_date": "1991-07-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796800000113",
+  "url": "https://doi.org/10.1017/s0956796800000113",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4A68C2794A117954C960CFA777815573/S0956796800000113a.pdf/div-class-title-type-inference-with-simple-subtypes-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4A68C2794A117954C960CFA777815573/S0956796800000113a.pdf/div-class-title-type-inference-with-simple-subtypes-div.pdf",
+    "https://doi.org/10.1017/s0956796800000113"
+  ],
+  "abstract": "Subtyping appears in a variety of programming languages, in the form of the ‘automatic coercion’ of integers to reals, Pascal subranges, and subtypes arising from class hierarchies in languages with inheritance. A general framework based on untyped lambda calculus provides a simple semantic model of subtyping and is used to demonstrate that an extension of Curry's type inference rules are semantically complete. An algorithm G for computing the most general typing associated with any given expression, and a restricted, optimized algorithm GA using only atomic subtyping hypotheses are developed. Both algorithms may be extended to insert type conversion functions at compile time or allow polymorphic function declarations as in ML.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800000113",
+  "paper_id": "e86ce619b2be",
+  "discovered_at": "2026-12-07T23:20:35.418643+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3005617910",
+  "openalex_id": "W3005617910",
+  "title": "Implementing typed intermediate languages",
+  "authors": [
+    "Zhong Shao",
+    "Christopher League",
+    "Stefan Monnier"
+  ],
+  "year": 1998,
+  "published_date": "1998-09-29",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/291251.289460",
+  "url": "https://doi.org/10.1145/291251.289460",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/291251.289460",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/291251.289460",
+    "https://doi.org/10.1145/291251.289460"
+  ],
+  "abstract": "Recent advances in compiler technology have demonstrated the benefits of using strongly typed intermediate languages to compile richly typed source languages (e.g., ML). A type-preserving compiler can use types to guide advanced optimizations and to help generate provably secure mobile code. Types, unfortunately, are very hard to represent and manipulate efficiently; a naive implementation can easily add exponential overhead to the compilation and execution of a program. This paper describes our experience with implementing the FLINT typed intermediate language in the SML/NJ production compiler. We observe that a type-preserving compiler will not scale to handle large types unless all of its type-preserving stages preserve the asymptotic time and space usage in representing and manipulating types. We present a series of novel techniques for achieving this property and give empirical evidence of their effectiveness.",
+  "is_oa": true,
+  "key": "doi:10.1145/291251.289460",
+  "paper_id": "d1bfb7ae5b11",
+  "discovered_at": "2026-12-07T23:20:35.515614+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2039018550",
+  "openalex_id": "W2039018550",
+  "title": "Parametric polymorphism for XML",
+  "authors": [
+    "Haruo Hosoya",
+    "Alain Frisch",
+    "Giuseppe Castagna"
+  ],
+  "year": 2009,
+  "published_date": "2009-10-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1596527.1596529",
+  "url": "https://doi.org/10.1145/1596527.1596529",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1596527.1596529",
+  "source_urls": [
+    "https://hal.science/hal-00435377",
+    "https://dl.acm.org/doi/pdf/10.1145/1596527.1596529",
+    "https://doi.org/10.1145/1596527.1596529"
+  ],
+  "abstract": "Despite the extensiveness of recent investigations on static typing for XML, parametric polymorphism has rarely been treated. This well-established typing discipline can also be useful in XML processing in particular for programs involving “parametric schemas,” that is, schemas parameterized over other schemas (e.g., SOAP). The difficulty in treating polymorphism for XML lies in how to extend the “semantic” approach used in the mainstream (monomorphic) XML type systems. A naive extension would be “semantic” quantification over all substitutions for type variables. However, this approach reduces to an NEXPTIME-complete problem for which no practical algorithm is known and induces a subtyping relation that may not always match the programmer's intuition. In this article, we propose a different method that smoothly extends the semantic approach yet is algorithmically easier. The key idea here is to devise a novel and simple marking technique, where we interpret a polymorphic type as a set of values with annotations of which subparts are parameterized. We exploit this interpretation in every ingredient of our polymorphic type system such as subtyping, inference of type arguments, etc. As a result, we achieve a sensible system that directly represents a usual expected behavior of polymorphic type systems—“values of abstract types are never reconstructed”—in a reminiscence of Reynold's parametricity theory. Also, we obtain a set of practical algorithms for typechecking by local modifications to existing ones for a monomorphic system.",
+  "is_oa": true,
+  "key": "doi:10.1145/1596527.1596529",
+  "paper_id": "19cff6a8b35b",
+  "discovered_at": "2026-12-07T23:20:35.444147+00:00"
+}

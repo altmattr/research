@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W3109017117",
+  "openalex_id": "W3109017117",
+  "title": "Digging for fold: synthesis-aided API discovery for Haskell",
+  "authors": [
+    "Michael B. James",
+    "Zheng Kui Guo",
+    "Ziteng Wang",
+    "Shivani Doshi",
+    "Hila Peleg",
+    "Ranjit Jhala",
+    "Nadia Polikarpova"
+  ],
+  "year": 2020,
+  "published_date": "2020-11-13",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3428273",
+  "url": "https://doi.org/10.1145/3428273",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3428273",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3428273",
+    "https://doi.org/10.1145/3428273"
+  ],
+  "abstract": "We present Hoogle+, a web-based API discovery tool for Haskell. A Hoogle+ user can specify a programming task using either a type, a set of input-output tests, or both. Given a specification, the tool returns a list of matching programs composed from functions in popular Haskell libraries, and annotated with automatically-generated examples of their behavior. These features of Hoogle+ are powered by three novel techniques. First, to enable efficient type-directed synthesis from tests only, we develop an algorithm that infers likely type specifications from tests. Second, to return high-quality programs even with ambiguous specifications, we develop a technique that automatically eliminates meaningless and repetitive synthesis results. Finally, we show how to extend this elimination technique to automatically generate informative inputs that can be used to demonstrate program behavior to the user. To evaluate the effectiveness of Hoogle+ compared with traditional API search techniques, we perform a user study with 30 participants of varying Haskell proficiency. The study shows that programmers equipped with Hoogle+ generally solve tasks faster and were able to solve 50% more tasks overall.",
+  "is_oa": true,
+  "key": "doi:10.1145/3428273",
+  "paper_id": "ab74da0c0da4",
+  "discovered_at": "2026-12-07T23:20:35.481689+00:00"
+}

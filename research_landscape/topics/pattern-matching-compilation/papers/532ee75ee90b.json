@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4246819724",
+  "openalex_id": "W4246819724",
+  "title": "TCOL Ada and the \"middle end\" of the PQCC Ada compiler",
+  "authors": [
+    "Benjamin M. Brosgol"
+  ],
+  "year": 1980,
+  "published_date": "1980-11-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/947783.948646",
+  "url": "https://doi.org/10.1145/947783.948646",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/947783.948646",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/947783.948646",
+    "https://doi.org/10.1145/947783.948646"
+  ],
+  "abstract": "A compiler is traditionally partitioned into a (mostly) machine independent Front End which performs lexical, syntactic, and semantic analysis, and a machine dependent Back End which performs optimization and code generation. In the Ada compiler being implemented at Carnegie-Mellon University in the PQCC project, it is useful to identify a set of phases occurring at the start of the Back End - i.e., \"Middle End\" - after semantic analysis but before optimization. These phases, known collectively as \"CWVM\" (an abbreviation for \"Compiler Writer's Virtual Machine\") make basic representational choices and reflect these in an expanded program tree. This paper describes both TCOL Ada - the intermediate language interface produced by the Front End - and the phases comprising CWVM. TCOL Ada is a graph structured high level representation of the source program which includes both the symbol table and the program tree. The CWVM phases perform transformations of the TCOL Ada graph which fall into three categories: language oriented (e.g., expansion of checking for constructs such as array indexing), virtual machine oriented (e.g., translation of up-level addressing into \"display\" vector accesses), and actual machine oriented (e.g., expansion of component selection into address arithmetic).",
+  "is_oa": true,
+  "key": "doi:10.1145/947783.948646",
+  "paper_id": "532ee75ee90b",
+  "discovered_at": "2026-12-07T23:20:35.403232+00:00",
+  "arxiv_id": ""
+}

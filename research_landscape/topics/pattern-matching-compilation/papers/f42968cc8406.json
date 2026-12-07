@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4405080277",
+  "openalex_id": "W4405080277",
+  "title": "A Layered Approach to Intensional Analysis in Type Theory",
+  "authors": [
+    "Jason Z. S. Hu",
+    "Brigitte Pientka"
+  ],
+  "year": 2024,
+  "published_date": "2024-12-31",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/3707203",
+  "url": "https://doi.org/10.1145/3707203",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3707203",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3707203",
+    "https://doi.org/10.1145/3707203"
+  ],
+  "abstract": "We introduce layering to modal type theory to support meta-programming and intensional analysis coherently. In particular, we demonstrate this idea by developing a 2-layered modal type theory. At the core of this type theory (layer 0) is a simply typed λ -calculus with no modality. Layer 1 is obtained by extending the core language with one layer of contextual ◻ types to support pattern matching on potentially open code from layer 0 while retaining normalization. Although both layers fundamentally share a uniform syntax and the same typing judgment, we only allow computation at layer 1. As a consequence, layer 0 accurately captures the syntactic representation of code in contrast to the computational behaviors at layer 1. Moreover, the uniform syntax at both layers enables quotation and code running. The system is justified by normalization by evaluation (NbE) using a presheaf model. The normalization algorithm extracted from the model is sound and complete and is implemented in Agda. Layered modal type theory provides a uniform foundation for meta-programming with intensional analysis. We see this work as an important step towards a foundational way to support meta-programming in proof assistants.",
+  "is_oa": true,
+  "key": "doi:10.1145/3707203",
+  "paper_id": "f42968cc8406",
+  "discovered_at": "2026-12-07T23:20:35.464352+00:00"
+}

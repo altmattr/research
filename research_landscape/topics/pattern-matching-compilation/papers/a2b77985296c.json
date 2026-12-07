@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2131334283",
+  "openalex_id": "W2131334283",
+  "title": "Regular expression filters for XML",
+  "authors": [
+    "HARUO HOSAYA"
+  ],
+  "year": 2006,
+  "published_date": "2006-06-09",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796806005909",
+  "url": "https://doi.org/10.1017/s0956796806005909",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F27B4BABC2160A54AF14D9B76D6CC999/S0956796806005909a.pdf/div-class-title-regular-expression-filters-for-xml-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F27B4BABC2160A54AF14D9B76D6CC999/S0956796806005909a.pdf/div-class-title-regular-expression-filters-for-xml-div.pdf",
+    "https://doi.org/10.1017/s0956796806005909"
+  ],
+  "abstract": "XML data are described by types involving regular expressions. This raises the question of what language feature is convenient for manipulating such data. Previously, we have given an answer to this question by proposing regular expression pattern matching. However, since this construct is derived from ML pattern matching, it does not have an iteration functionality in itself, which makes it cumbersome to process data typed by Kleene stars. In this paper, we propose a novel programming feature regular expression filters. This construct extends the previous proposal by permitting pattern clauses to be closed under arbitrary regular expression operators. This yields many convenient programming idioms such as non-uniform processing of sequences and almost-copying of trees. We further develop a type inference mechanism that obtains (1) types for pattern variables that are locally precise with respect to the type of input values and (2) a type for the result of the whole filter expression that is also locally precise with respect to the types of the body expressions. We discuss how our construct is useful in the practice of XML processing and, in particular, how our type inference is crucial for avoiding changes of programs when types of data to be processed evolve frequently.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796806005909",
+  "paper_id": "a2b77985296c",
+  "discovered_at": "2026-12-07T23:20:35.521239+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2966631854",
+  "openalex_id": "W2966631854",
+  "title": "A role for dependent types in Haskell",
+  "authors": [
+    "Stephanie Weirich",
+    "Pritam Choudhury",
+    "Antoine Voizard",
+    "Richard A. Eisenberg"
+  ],
+  "year": 2019,
+  "published_date": "2019-07-26",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3341705",
+  "url": "https://doi.org/10.1145/3341705",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3341705",
+  "source_urls": [
+    "https://arxiv.org/pdf/1905.13706",
+    "http://arxiv.org/abs/1905.13706",
+    "https://dl.acm.org/doi/pdf/10.1145/3341705",
+    "https://doi.org/10.1145/3341705"
+  ],
+  "abstract": "Modern Haskell supports zero-cost coercions, a mechanism where types that share the same run-time representation may be freely converted between. To make sure such conversions are safe and desirable, this feature relies on a mechanism of roles to prohibit invalid coercions. In this work, we show how to incorporate roles into dependent types systems and prove, using the Coq proof assistant, that the resulting system is sound. We have designed this work as a foundation for the addition of dependent types to the Glasgow Haskell Compiler, but we also expect that it will be of use to designers of other dependently-typed languages who might want to adopt Haskell’s safe coercions feature.",
+  "is_oa": true,
+  "key": "doi:10.1145/3341705",
+  "paper_id": "b81c7c92afc6",
+  "discovered_at": "2026-12-07T23:20:35.475767+00:00"
+}

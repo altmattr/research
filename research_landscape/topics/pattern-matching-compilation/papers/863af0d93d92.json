@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2612586197",
+  "openalex_id": "W2612586197",
+  "title": "Type generic observation of intermediate data structures for debugging lazy functional programs",
+  "authors": [
+    "Maarten Faddegon",
+    "Olaf Chitil"
+  ],
+  "year": 2017,
+  "published_date": "2017-05-10",
+  "venue": "Computer Languages",
+  "venue_id": "S181974911",
+  "doi": "10.1016/j.cl.2017.05.001",
+  "url": "https://doi.org/10.1016/j.cl.2017.05.001",
+  "pdf_url": "https://kar.kent.ac.uk/62530/1/typeGenericDefDebugging.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/62530/1/typeGenericDefDebugging.pdf",
+    "https://kar.kent.ac.uk/62530/"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.cl.2017.05.001",
+  "paper_id": "863af0d93d92",
+  "discovered_at": "2026-12-07T23:20:35.517838+00:00"
+}

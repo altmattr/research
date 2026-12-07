@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2681883877",
+  "openalex_id": "W2681883877",
+  "title": "Purely functional lazy nondeterministic programming",
+  "authors": [
+    "Sebastian Fischer",
+    "Oleg Kiselyov",
+    "Chung-chieh Shan"
+  ],
+  "year": 2011,
+  "published_date": "2011-08-16",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796811000189",
+  "url": "https://doi.org/10.1017/s0956796811000189",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E8BA117E549A9612BC4AF9804E5507A/S0956796811000189a.pdf/div-class-title-purely-functional-lazy-nondeterministic-programming-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E8BA117E549A9612BC4AF9804E5507A/S0956796811000189a.pdf/div-class-title-purely-functional-lazy-nondeterministic-programming-div.pdf",
+    "https://doi.org/10.1017/s0956796811000189"
+  ],
+  "abstract": "Functional logic programming and probabilistic programming have demonstrated the broad benefits of combining laziness (nonstrict evaluation with sharing of the results) with nondeterminism. Yet these benefits are seldom enjoyed in functional programming because the existing features for nonstrictness, sharing, and nondeterminism in functional languages are tricky to combine. We present a practical way to write purely functional lazy nondeterministic programs that are efficient and perspicuous. We achieve this goal by embedding the programs into existing languages (such as Haskell, SML, and OCaml) with high-quality implementations, by making choices lazily and representing data with nondeterministic components, by working with custom monadic data types and search strategies, and by providing equational laws for the programmer to reason about their code.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796811000189",
+  "paper_id": "6aff0b6f8950",
+  "discovered_at": "2026-12-07T23:20:35.473379+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2046900440",
+  "openalex_id": "W2046900440",
+  "title": "Implementing theorem provers in a purely functional style",
+  "authors": [
+    "Keith J. Hanna"
+  ],
+  "year": 1999,
+  "published_date": "1999-03-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s095679689900338x",
+  "url": "https://doi.org/10.1017/s095679689900338x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F6C9B0FB71F479BF44B513495DB820D/S095679689900338Xa.pdf/div-class-title-implementing-theorem-provers-in-a-purely-functional-style-div.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/21857/",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F6C9B0FB71F479BF44B513495DB820D/S095679689900338Xa.pdf/div-class-title-implementing-theorem-provers-in-a-purely-functional-style-div.pdf",
+    "https://doi.org/10.1017/s095679689900338x"
+  ],
+  "abstract": "This paper discusses the principles of implementing an LCF-style proof assistant using a purely functional metalanguage. Two approaches are described; in both, signatures are treated as ordinary values, rather than as mutable components within an abstract datatype. The first approach treats the object logic as a partial algebra and represents it as a partial datatype, that is, a datatype in which the domains of the constructors are restricted by predicate functions. This results in a compact, executable specification of the logic. The second approach uses an abstract type to allow an efficient representation of the logic, whilst keeping the same interface. A case study describes how these principles were put into practice in implementing a fairly complex dependently-sorted logic.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679689900338x",
+  "paper_id": "21673dbf35f7",
+  "discovered_at": "2026-12-07T23:20:35.527982+00:00"
+}

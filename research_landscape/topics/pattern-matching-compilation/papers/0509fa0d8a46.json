@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2098037505",
+  "openalex_id": "W2098037505",
+  "title": "Finger trees: a simple general-purpose data structure",
+  "authors": [
+    "Ralf Thomas Walter Hinze",
+    "Ross Paterson"
+  ],
+  "year": 2005,
+  "published_date": "2005-11-16",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796805005769",
+  "url": "https://doi.org/10.1017/s0956796805005769",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BF419BCA07292DCAAF2A946E6BDF573B/S0956796805005769a.pdf/div-class-title-finger-trees-a-simple-general-purpose-data-structure-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BF419BCA07292DCAAF2A946E6BDF573B/S0956796805005769a.pdf/div-class-title-finger-trees-a-simple-general-purpose-data-structure-div.pdf",
+    "https://doi.org/10.1017/s0956796805005769"
+  ],
+  "abstract": "We introduce 2-3 finger trees, a functional representation of persistent sequences supporting access to the ends in amortized constant time, and concatenation and splitting in time logarithmic in the size of the smaller piece. Representations achieving these bounds have appeared previously, but 2-3 finger trees are much simpler, as are the operations on them. Further, by defining the split operation in a general form, we obtain a general purpose data structure that can serve as a sequence, priority queue, search tree, priority search queue and more.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796805005769",
+  "paper_id": "0509fa0d8a46",
+  "discovered_at": "2026-12-07T23:20:35.524065+00:00"
+}

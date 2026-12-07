@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4296058499",
+  "openalex_id": "W4296058499",
+  "title": "ANF preserves dependent types up to extensional equality",
+  "authors": [
+    "Paulette Koronkevich",
+    "RAMON RAKOW",
+    "Amal J. Ahmed",
+    "William J. Bowman"
+  ],
+  "year": 2022,
+  "published_date": "2022-09-16",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796822000090",
+  "url": "https://doi.org/10.1017/s0956796822000090",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/73FC888A23E5E87BAE16B158ABE349C8/S0956796822000090a.pdf/div-class-title-anf-preserves-dependent-types-up-to-extensional-equality-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/73FC888A23E5E87BAE16B158ABE349C8/S0956796822000090a.pdf/div-class-title-anf-preserves-dependent-types-up-to-extensional-equality-div.pdf",
+    "https://doi.org/10.1017/s0956796822000090"
+  ],
+  "abstract": "Many programmers use dependently typed languages such as Coq to machine-verify high-assurance software. However, existing compilers for these languages provide no guarantees after compiling, nor when linking after compilation. Type-preserving compilers preserve guarantees encoded in types and then use type checking to verify compiled code and ensure safe linking with external code. Unfortunately, standard compiler passes do not preserve the dependent typing of commonly used (intensional) type theories. This is because assumptions valid in simpler type systems no longer hold, and intensional dependent type systems are highly sensitive to syntactic changes, including compilation. We develop an A-normal form (ANF) translation with join-point optimization—a standard translation for making control flow explicit in functional languages—from the Extended Calculus of Constructions (ECC) with dependent elimination of booleans and natural numbers (a representative subset of Coq). Our dependently typed target language has equality reflection, allowing the type system to encode semantic equality of terms. This is key to proving type preservation and correctness of separate compilation for this translation. This is the first ANF translation for dependent types. Unlike related translations, it supports the universe hierarchy, and does not rely on parametricity or impredicativity.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796822000090",
+  "paper_id": "9d44988bdf43",
+  "discovered_at": "2026-12-07T23:20:35.506003+00:00"
+}

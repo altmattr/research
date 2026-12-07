@@ -10,7 +10,7 @@ search_terms:
   - '"pattern matching" decision tree compiler'
   - '"pattern matching" backtracking automaton'
   - '"pattern matching" exhaustiveness checking'
-  - '"or-patterns" compilation'
+  - '("or patterns" OR "disjunctive patterns") AND "pattern matching" AND compilation'
   - '"view patterns" compilation'
   - '"pattern matching" intermediate representation'
 
@@ -18,34 +18,90 @@ year_from: 1960
 year_to: null
 
 preferred_venues:
-  - Symposium on Principles of Programming Languages
-  - Conference on Programming Language Design and Implementation
-  - International Conference on Functional Programming
-  - Conference on Object-Oriented Programming Systems, Languages, and Applications
-  - European Conference on Object-Oriented Programming
-  - European Symposium on Programming
-  - International Conference on Compiler Construction
-  - International Symposium on Code Generation and Optimization
-  - Workshop on Partial Evaluation and Program Manipulation
-  - ACM SIGPLAN Haskell Symposium
-  - ACM SIGPLAN Workshop on ML
-  - ACM SIGPLAN Scala Symposium
-  - Practical Aspects of Declarative Languages
-  - International Symposium on Principles and Practice of Declarative Programming
-  - Implementation and Application of Functional Languages
-  - Symposium on Trends in Functional Programming
-  - Proceedings of the ACM on Programming Languages
-  - ACM Transactions on Programming Languages and Systems
-  - Journal of Functional Programming
-  - Science of Computer Programming
-  - Higher-Order and Symbolic Computation
-  - Lisp and Symbolic Computation
-  - Computer Languages, Systems & Structures
-  - "Software: Practice and Experience"
-  - ACM SIGPLAN Notices
-  - ACM Letters on Programming Languages and Systems
-  - Functional Programming Languages and Computer Architecture
-  - Conference on Lisp and Functional Programming
+  - name: "Symposium on Principles of Programming Languages"
+    short: "POPL"
+    openalex_ids: [S7407088133, S4306420994]
+  - name: "Conference on Programming Language Design and Implementation"
+    short: "PLDI"
+    openalex_ids: [S4393917474]
+  - name: "International Conference on Functional Programming"
+    short: "ICFP"
+    openalex_ids: [S7407086784, S4306419468]
+  - name: "Conference on Object-Oriented Programming Systems, Languages, and Applications"
+    short: "OOPSLA"
+    openalex_ids: [S4306418083]
+  - name: "European Conference on Object-Oriented Programming"
+    short: "ECOOP"
+    openalex_ids: [S4306418338]
+  - name: "European Symposium on Programming"
+    short: "ESOP"
+    openalex_ids: [S4306418383]
+  - name: "International Conference on Compiler Construction"
+    short: "CC"
+    openalex_ids: [S7407086238]
+  - name: "International Symposium on Code Generation and Optimization"
+    short: "CGO"
+    openalex_ids: [S4393918247]
+  - name: "Workshop on Partial Evaluation and Program Manipulation"
+    short: "PEPM"
+    openalex_ids: [S7407087554]
+  - name: "ACM SIGPLAN Haskell Symposium"
+    short: "Haskell"
+    openalex_ids: [S4306420149]
+  - name: "ACM SIGPLAN Workshop on ML"
+    short: "ML"
+    openalex_ids: [S7407121514]
+  - name: "ACM SIGPLAN Scala Symposium"
+    short: "Scala"
+    openalex_ids: [S4306420996]
+  - name: "Practical Aspects of Declarative Languages"
+    short: "PADL"
+    openalex_ids: [S4306420721]
+  - name: "International Symposium on Principles and Practice of Declarative Programming"
+    short: "PPDP"
+    openalex_ids: [S7407088704]
+  - name: "Implementation and Application of Functional Languages"
+    short: "IFL"
+    openalex_ids: [S4306418865]
+  - name: "Symposium on Trends in Functional Programming"
+    short: "TFP"
+    openalex_ids: [S4306421085]
+  - name: "Proceedings of the ACM on Programming Languages"
+    short: "PACMPL"
+    openalex_ids: [S4210216081]
+  - name: "ACM Transactions on Programming Languages and Systems"
+    short: "TOPLAS"
+    openalex_ids: [S41449414]
+  - name: "Journal of Functional Programming"
+    short: "JFP"
+    openalex_ids: [S12266929]
+  - name: "Science of Computer Programming"
+    short: "SCP"
+    openalex_ids: [S21029587]
+  - name: "Higher-Order and Symbolic Computation"
+    short: "HOSC"
+    openalex_ids: [S4210185928]
+  - name: "Lisp and Symbolic Computation"
+    short: "LSC"
+    openalex_ids: [S4210228303]
+  - name: "Computer Languages, Systems & Structures"
+    short: "COMLAN"
+    openalex_ids: [S181974911]
+  - name: "Software: Practice and Experience"
+    short: "SPE"
+    openalex_ids: [S122199241]
+  - name: "ACM SIGPLAN Notices"
+    short: "SIGPLAN Not."
+    openalex_ids: [S148324379]
+  - name: "ACM Letters on Programming Languages and Systems"
+    short: "LOPLAS"
+    openalex_ids: [S4210181909]
+  - name: "Functional Programming Languages and Computer Architecture"
+    short: "FPCA"
+    openalex_ids: [S7407105690]
+  - name: "Conference on Lisp and Functional Programming"
+    short: "LFP"
+    openalex_ids: [S7407104572]
 
 subquestions:
   - Which algorithms are used to compile nested, guarded, or-, view, active, and dependent patterns?
@@ -66,9 +122,12 @@ topic_filters:
   - id: compilation_or_implementation
     question: Does the paper describe how pattern matching is compiled or implemented?
     instruction: >-
-      Include compilation algorithms, IR design, code generation, exhaustiveness
-      or redundancy analysis used by compilers, and implementation reports.
-      Exclude papers that only use pattern matching as a language feature.
+      Include compilation algorithms, IR design, code generation, and
+      implementation reports. Include any algorithm that operates over every
+      pattern in the language, such as exhaustiveness or redundancy checking,
+      even when it is a type-system check rather than part of code generation
+      (researcher's ruling, questions.md). Exclude papers that only use pattern
+      matching as a language feature.
   - id: general_purpose_language
     question: Is the work about a general-purpose programming language or compiler?
     instruction: >-
@@ -82,14 +141,28 @@ topic_filters:
       empirical evaluation. Exclude tutorials, user guides, and opinion pieces
       unless they document compiler internals.
 
-display_fields:
-  - year
-  - venue
-  - title
-  - authors
-  - research_question
-  - key_findings
-  - limitations
-  - evidence_strength
-  - doi
-  - url
+topic_fields:
+  - id: languages
+    label: Languages
+    instruction: Source language(s) the technique targets or was implemented in, and whether lazy or strict.
+  - id: compiler_or_ir
+    label: Compiler or IR
+    instruction: Compiler, interpreter, or intermediate representation where the technique lives (e.g. GHC Core, OCaml Lambda, STG), or "none".
+  - id: evaluation_method
+    label: Evaluation method
+    instruction: How the claims are supported (proofs, mechanised proofs, benchmarks, case studies, examples) and on what.
+  - id: claim_kind
+    label: Kind of claims
+    instruction: One or more of formal, implementation-based, empirical.
+
+# Indexes map labels to papers across the topic. Each review fills them in;
+# `review.py sync` rebuilds the files from accepted reviews.
+indexes:
+  - id: patterns
+    file: patterns.yaml
+    question: Which kinds of pattern does the paper say how to compile or implement?
+    values: [covered, partial, mentioned]
+  - id: schemes
+    file: schemes.yaml
+    question: Which compilation or implementation schemes does the paper use, propose, or compare?
+    values: [primary, compared, mentioned]

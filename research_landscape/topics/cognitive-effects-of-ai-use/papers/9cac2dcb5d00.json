@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W7238729366",
+  "openalex_id": "W7238729366",
+  "title": "Enhancing Students’ AI Prompt-Engineering Skills and Learning Effectiveness: An Integrated Perspective of AI Readiness and ARCS-Based Learning Motivation",
+  "authors": [
+    "Ying‐Lien Lin",
+    "Wei‐Tsong Wang",
+    "Chieh Chen"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-23",
+  "venue": "Journal of Educational Computing Research",
+  "doi": "10.1177/07356331261508423",
+  "url": "https://doi.org/10.1177/07356331261508423",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/07356331261508423?download=true",
+  "source_urls": [
+    "https://journals.sagepub.com/doi/pdf/10.1177/07356331261508423?download=true",
+    "https://doi.org/10.1177/07356331261508423"
+  ],
+  "abstract": "The use of generative artificial intelligence (AI) and its impact on management education in terms of transforming the development of both pedagogical theories and instructional design has drawn significant attention from educators. Prompt engineering has emerged as a critical skill in the era of applying generative AI (GAI) to educational settings. However, this issue is seldom specifically investigated in management education contexts. By taking the use of ChatGPT as a learning support tool in brand management courses as an example, this study investigates how students’ ARCS-based learning motivation and AI readiness may shape their AI prompt-engineering skills and overall learning effectiveness. A total of 196 validated responses acquired via a randomized experimental design utilizing a convenient sampling procedure were used for analysis by using the partial least squares technique. The findings indicate that students’ ARCS-based learning motivation significantly enhances their AI readiness and prompt-engineering skills, thereby increasing their learning effectiveness through interactive GAI-supported learning activities. The implications for both theory and practice are subsequently presented.",
+  "is_oa": true,
+  "key": "doi:10.1177/07356331261508423",
+  "paper_id": "9cac2dcb5d00",
+  "discovered_at": "2026-12-07T07:08:23.415224+00:00",
+  "updated_at": "2026-12-07T07:28:21.929912+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

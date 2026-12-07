@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2162919535",
+  "openalex_id": "W2162919535",
+  "title": "A predicative analysis of structural recursion",
+  "authors": [
+    "Andreas M. Abel",
+    "Thorsten Altenkirch"
+  ],
+  "year": 2002,
+  "published_date": "2002-01-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796801004191",
+  "url": "https://doi.org/10.1017/s0956796801004191",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D587A7DC2E95DFA4C8E1F977C73B92FE/S0956796801004191a.pdf/div-class-title-a-predicative-analysis-of-structural-recursion-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D587A7DC2E95DFA4C8E1F977C73B92FE/S0956796801004191a.pdf/div-class-title-a-predicative-analysis-of-structural-recursion-div.pdf",
+    "https://doi.org/10.1017/s0956796801004191"
+  ],
+  "abstract": "We introduce a language based upon lambda calculus with products, coproducts and strictly positive inductive types that allows the definition of recursive terms. We present the implementation (foetus) of a syntactical check that ensures that all such terms are structurally recursive, i.e. recursive calls appear only with arguments structurally smaller than the input parameters of terms considered. To ensure the correctness of the termination checker, we show that all structurally recursive terms are normalizing with respect to a given operational semantics. To this end, we define a semantics on all types and a structural ordering on the values in this semantics and prove that all values are accessible with regard to this ordering. Finally, we point out how to do this proof predicatively using set based operators.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796801004191",
+  "paper_id": "6ea0af309976",
+  "discovered_at": "2026-12-07T23:20:35.462978+00:00"
+}

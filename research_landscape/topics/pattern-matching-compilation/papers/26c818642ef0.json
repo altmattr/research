@@ -17,6 +17,11 @@
   "key": "doi:10.1017/s095679681300018x",
   "paper_id": "26c818642ef0",
   "discovered_at": "2026-12-07T01:41:12.526458+00:00",
-  "updated_at": "2026-12-07T01:41:12.526466+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:17.009523+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/418409138B4452969AC0736DB0A2C238/S095679681300018Xa.pdf/div-class-title-idris-a-general-purpose-dependently-typed-programming-language-design-and-implementation-div.pdf",
+    "https://doi.org/10.1017/s095679681300018x"
+  ],
+  "venue_id": "S12266929"
 }

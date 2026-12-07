@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7223039105",
+  "openalex_id": "W7223039105",
+  "title": "Harnessing linguistics to transform student satisfaction with assessment feedback",
+  "authors": [
+    "Omar Alanazi",
+    "Gráinne McLoughlin",
+    "Eamonn Walsh"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-20",
+  "venue": "Innovations in Education and Teaching International",
+  "doi": "10.1080/14703297.2026.2741662",
+  "url": "https://doi.org/10.1080/14703297.2026.2741662",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/14703297.2026.2741662?needAccess=true",
+  "source_urls": [
+    "https://kclpure.kcl.ac.uk/portal/en/publications/8bcc1cd3-5a20-4e8d-a64c-0a2c7fef530f",
+    "https://www.tandfonline.com/doi/pdf/10.1080/14703297.2026.2741662?needAccess=true",
+    "https://doi.org/10.1080/14703297.2026.2741662"
+  ],
+  "abstract": "Assessment feedback is crucial for student learning and satisfaction in higher education. However, many students find it vague or unhelpful, leading to dissatisfaction. Workload pressures on educators limit opportunities to provide detailed, personalised feedback. The present study explores a data-driven approach that integrates linguistic analysis into assessment feedback, aiming to enhance its clarity and increase student satisfaction. Using computational methods, we analysed a 235,118-word corpus from 115 postgraduate essays, examining lexical diversity, readability, and word frequency. Individualised Linguistic Feedback Reports (LFRs) were created and shared alongside traditional feedback. Survey responses (N = 59) showed students found LFRs clearer and more satisfying. Although perceived usefulness and actionability were not significantly different, qualitative feedback highlighted the value of objective, specific writing insights. These findings suggest that linguistically informed feedback can improve clarity and satisfaction without increasing staff workload, offering a promising step towards more engaging and effective feedback models.",
+  "is_oa": true,
+  "key": "doi:10.1080/14703297.2026.2741662",
+  "paper_id": "36099ab1f677",
+  "discovered_at": "2026-12-07T07:10:23.278357+00:00",
+  "updated_at": "2026-12-07T07:29:58.746262+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

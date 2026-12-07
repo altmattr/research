@@ -1,0 +1,37 @@
+{
+  "source": "openalex",
+  "source_id": "W1541343720",
+  "openalex_id": "W1541343720",
+  "title": "Fast in‐memory XPath search using compressed indexes",
+  "authors": [
+    "Diego Arroyuelo",
+    "Francisco Claude",
+    "Sebastian Maneth",
+    "Veli Mäkinen",
+    "Gonzalo Navarro",
+    "Kim Ngoc Nguyen",
+    "Jouni Sirén",
+    "Niko Välimäki"
+  ],
+  "year": 2013,
+  "published_date": "2013-10-03",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.2227",
+  "url": "https://doi.org/10.1002/spe.2227",
+  "pdf_url": "https://www.research.ed.ac.uk/portal/en/publications/fast-inmemory-xpath-search-using-compressed-indexes(f0e1aabf-9160-45b2-9e84-79272e26f393).html",
+  "source_urls": [
+    "https://www.research.ed.ac.uk/portal/en/publications/fast-inmemory-xpath-search-using-compressed-indexes(f0e1aabf-9160-45b2-9e84-79272e26f393).html",
+    "http://hdl.handle.net/20.500.11820/f0e1aabf-9160-45b2-9e84-79272e26f393",
+    "https://hdl.handle.net/10533/147717",
+    "https://hal.science/hal-00947659",
+    "http://americanae.aecid.es/americanae/es/registros/registro.do?tipoRegistro=MTD&idBib=3239781",
+    "http://hdl.handle.net/10533/147717",
+    "https://repositorio.uchile.cl/handle/2250/133086"
+  ],
+  "abstract": "Summary Extensible Markup Language (XML) documents consist of text data plus structured data (markup). XPath allows to query both text and structure. Evaluating such hybrid queries is challenging. We present a system for in‐memory evaluation of XPath search queries, that is, queries with text and structure predicates, yet without advanced features such as backward axes, arithmetics, and joins. We show that for this query fragment, which contains Forward Core XPath, our system, dubbed Succinct XML Self‐Index (‘SXSI’), outperforms existing systems by 1–3 orders of magnitude. SXSI is based on state‐of‐the‐art indexes for text and structure data. It combines two novelties. On one hand, it represents the XML data in a compact indexed form, which allows it to handle larger collections in main memory while supporting powerful search and navigation operations over the text and the structure. On the other hand, it features an execution engine that uses tree automata and cleverly chooses evaluation orders that leverage the speeds of the respective indexes. SXSI is modular and allows seamless replacement of its indexes. This is demonstrated through experiments with (1) a text index specialized for search of bio sequences, and (2) a word‐based text index specialized for natural language search. Copyright © 2013 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.2227",
+  "paper_id": "1557c0879108",
+  "discovered_at": "2026-12-07T23:20:35.445731+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2061065640",
+  "openalex_id": "W2061065640",
+  "title": "Parallel context‐sensitive compilation",
+  "authors": [
+    "Chandra R. Asthagiri",
+    "Jerry L. Potter"
+  ],
+  "year": 1994,
+  "published_date": "1994-09-01",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.4380240903",
+  "url": "https://doi.org/10.1002/spe.4380240903",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "The searching power of massively parallel associative computers is an under used and under investigated capability that can be used to facilitate software development. This paper describes the development of a context sensitive compiler for pattern‐matching languages using that searching power. The described compiler was implemented on the STARAN parallel computer and the compiled OPS5 programs were also executed on the STARAN obtaining an estimated throughput of 6000 rules per second. The described compilation of production rules into equivalent procedural rules is completely data parallel, with the degree of parallelism depending on the number of tokens in the program being compiled. During any one step of the context‐sensitive analysis, the entire program is processed in constant time.",
+  "is_oa": false,
+  "key": "doi:10.1002/spe.4380240903",
+  "paper_id": "044eecb90ae1",
+  "discovered_at": "2026-12-07T23:20:35.494123+00:00"
+}

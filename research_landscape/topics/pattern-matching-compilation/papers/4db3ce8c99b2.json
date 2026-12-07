@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2920740222",
+  "openalex_id": "W2920740222",
+  "title": "Rethinking Incremental and Parallel Pointer Analysis",
+  "authors": [
+    "Bozhen Liu",
+    "Jeff Huang",
+    "Lawrence Rauchwerger"
+  ],
+  "year": 2019,
+  "published_date": "2019-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/3293606",
+  "url": "https://doi.org/10.1145/3293606",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Pointer analysis is at the heart of most interprocedural program analyses. However, scaling pointer analysis to large programs is extremely challenging. In this article, we study incremental pointer analysis and present a new algorithm for computing the points-to information incrementally (i.e., upon code insertion, deletion, and modification). Underpinned by new observations of incremental pointer analysis, our algorithm significantly advances the state of the art in that it avoids redundant computations and the expensive graph reachability analysis, and preserves precision as the corresponding whole program exhaustive analysis. Moreover, it is parallel within each iteration of fixed-point computation. We have implemented our algorithm, IPA, for Java based on the WALA framework and evaluated its performance extensively on real-world large, complex applications. Experimental results show that IPA achieves more than 200X speedups over existing incremental algorithms, two to five orders of magnitude faster than whole program pointer analysis, and also improves the performance of an incremental data race detector by orders of magnitude. Our IPA implementation is open source and has been adopted by WALA.",
+  "is_oa": false,
+  "key": "doi:10.1145/3293606",
+  "paper_id": "4db3ce8c99b2",
+  "discovered_at": "2026-12-07T23:20:35.462270+00:00"
+}

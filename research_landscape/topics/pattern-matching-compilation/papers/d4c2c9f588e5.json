@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2158718278",
+  "openalex_id": "W2158718278",
+  "title": "Simple algebraic data types for C",
+  "authors": [
+    "Pieter Hartel",
+    "Henk L Muller"
+  ],
+  "year": 2011,
+  "published_date": "2011-02-11",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.1058",
+  "url": "https://doi.org/10.1002/spe.1058",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.1058",
+  "source_urls": [
+    "https://research.utwente.nl/en/publications/7f3caf17-d8f8-4d9d-b642-569bab98589a",
+    "https://research.utwente.nl/en/publications/cb1036e7-67fe-4b85-8f65-9d80fc54850c",
+    "https://research.utwente.nl/en/publications/simple-algebraic-data-types-for-c(fea50411-0525-40c6-b1a1-5f17cd295e39).html",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.1058",
+    "https://doi.org/10.1002/spe.1058"
+  ],
+  "abstract": "SUMMARY Adt is a simple tool in the spirit of Lex and Yacc that makes monomorphic algebraic data types, polymorphic built‐in types like the list and an efficient form of pattern matching available in C programs. C programs built with ADTs typically use NULL pointers only to indicate don't care values, and not as sentinels. This reduces the scope for errors involving NULL pointers. The Adt tool generates runtime checks, which catch many of the remaining NULL pointer dereferences. The runtime checks may consume a significant amount of CPU time; hence they can be switched off once the program is suitably debugged. Copyright © 2011 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.1058",
+  "paper_id": "d4c2c9f588e5",
+  "discovered_at": "2026-12-07T23:20:35.399267+00:00",
+  "arxiv_id": ""
+}

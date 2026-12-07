@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W1997147920",
+  "openalex_id": "W1997147920",
+  "title": "Compile‐time copy elimination",
+  "authors": [
+    "Peter Schnorf",
+    "Mahadevan Ganapathi",
+    "John LeRoy Hennessy"
+  ],
+  "year": 1993,
+  "published_date": "1993-11-01",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.4380231102",
+  "url": "https://doi.org/10.1002/spe.4380231102",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Single‐assignment and functional languages have value semantics that do not permit side‐effects. This lack of side‐effects makes automatic detection of parallelism and optimization for data locality in programs much easier. However, the same property poses a challenge in implementing these languages efficiently. This paper describes an optimizing compiler system that solves the key problem of aggregate copy elimination. The methods developed rely exclusively on compile‐time algorithms, including interprocedural analysis, that are applied to an intermediate data flow representation. By dividing the problem into update‐in‐place and build‐in‐place analysis, a small set of relatively simple techniques—edge substitution, graph pattern matching, substructure sharing and substructure targeting—was found to be very powerful. If combined properly and implemented carefully, the algorithms eliminate unnecessary copy operations to a very high degree. No run‐time overhead is imposed on the compiled programs.",
+  "is_oa": false,
+  "key": "doi:10.1002/spe.4380231102",
+  "paper_id": "9f88bb0db91b",
+  "discovered_at": "2026-12-07T23:20:35.516439+00:00"
+}

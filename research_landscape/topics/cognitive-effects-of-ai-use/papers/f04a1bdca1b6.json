@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7224346926",
+  "openalex_id": "W7224346926",
+  "title": "Artificial intelligence (AI) proposals to counter AI cheating by students in non-invigilated assessment",
+  "authors": [
+    "Scott N. Lieske",
+    "David Wadley"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-29",
+  "venue": "Assessment & Evaluation in Higher Education",
+  "doi": "10.1080/02602938.2026.2751526",
+  "url": "https://doi.org/10.1080/02602938.2026.2751526",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2026.2751526?needAccess=true",
+  "source_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2026.2751526?needAccess=true",
+    "https://doi.org/10.1080/02602938.2026.2751526"
+  ],
+  "abstract": "Since ChatGPT3′s chatbot interface appeared in November 2022, AI cheating has re-incarnated a challenge for academia. It is accentuated in non-invigilated contexts during term as projects, essays and other documents are submitted (possibly) prior to proctored examinations. Cheating can be interpreted strategically as the institutional level, whereas its tactical expression examined in this article applies at the student-instructor interface. Here, we turn AI upon itself to see if it can address the dilemma it has created. A literature review regarding AI-facilitated cheating precedes a record of public and initial academic reactions. Having calibrated the problem, a method for addressing it is advanced. It enlists a set of AI large language models (LLMs) and search engines to rank six techniques by effectiveness in countering AI cheating. Analysis includes: descriptive assessment of model outputs; frequency counting, ranking and determination of unique and common techniques; and qualitative comparison of the suggestions tendered. The discussion relates the characteristics of the composite approaches to traditional assessment and evaluation. Ideas for ongoing research, and key recommendations form the conclusions.",
+  "is_oa": true,
+  "key": "doi:10.1080/02602938.2026.2751526",
+  "paper_id": "f04a1bdca1b6",
+  "discovered_at": "2026-12-07T07:10:23.275671+00:00",
+  "updated_at": "2026-12-07T07:29:43.320315+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

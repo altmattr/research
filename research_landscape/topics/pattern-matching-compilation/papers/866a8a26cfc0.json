@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2018854027",
+  "openalex_id": "W2018854027",
+  "title": "Pure patterns type systems",
+  "authors": [
+    "Gilles Barthe",
+    "Horatiu Cirstea",
+    "Claude Kirchner",
+    "Luigi Liquori"
+  ],
+  "year": 2003,
+  "published_date": "2003-01-15",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/604131.604152",
+  "url": "https://doi.org/10.1145/604131.604152",
+  "pdf_url": "https://inria.hal.science/inria-00099463/document",
+  "source_urls": [
+    "https://inria.hal.science/inria-00099463/document",
+    "https://inria.hal.science/inria-00099463"
+  ],
+  "abstract": "We introduce a new framework of algebraic pure type systems in which we consider rewrite rules as lambda terms with patterns and rewrite rule application as abstraction application with built-in matching facilities. This framework, that we call \"Pure Pattern Type Systems'', is particularly well-suited for the foundations of programming (meta)languages and proof assistants since it provides in a fully unified setting higher-order capabilities and pattern matching ability together with powerful type systems. We prove some standard properties like confluence and subject reduction for the case of a syntactic theory and under a classical (syntactical) restriction over the shape of patterns. We also conjecture the strong normalization of typable terms. This work should be seen as a contribution to a formal connection between logics and rewriting, and a step towards new proof engines based on the Curry-Howard isomorphism.",
+  "is_oa": true,
+  "key": "doi:10.1145/604131.604152",
+  "paper_id": "866a8a26cfc0",
+  "discovered_at": "2026-12-07T23:20:35.488355+00:00"
+}

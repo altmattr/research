@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2167798150",
+  "openalex_id": "W2167798150",
+  "title": "Implementing aspect-oriented programming constructs as modular language extensions",
+  "authors": [
+    "Eric Van Wyk"
+  ],
+  "year": 2007,
+  "published_date": "2007-04-30",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2005.06.006",
+  "url": "https://doi.org/10.1016/j.scico.2005.06.006",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642307000755/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642307000755/pdf",
+    "https://doi.org/10.1016/j.scico.2005.06.006"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2005.06.006",
+  "paper_id": "49780cdef1af",
+  "discovered_at": "2026-12-07T23:20:35.423400+00:00"
+}

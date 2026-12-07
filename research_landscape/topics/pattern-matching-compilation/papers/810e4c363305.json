@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2158848314",
+  "openalex_id": "W2158848314",
+  "title": "Calculating correct compilers",
+  "authors": [
+    "Patrick Bahr",
+    "Graham Hutton"
+  ],
+  "year": 2015,
+  "published_date": "2015-09-16",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796815000180",
+  "url": "https://doi.org/10.1017/s0956796815000180",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/70AA17724EBCA4182B1B2B522362A9AF/S0956796815000180a.pdf/div-class-title-calculating-correct-compilers-div.pdf",
+  "source_urls": [
+    "https://nottingham-repository.worktribe.com/preview/761120/ccc.pdf",
+    "https://researchprofiles.ku.dk/da/publications/90161e71-2cb6-4451-9801-ad6fc45805da",
+    "https://nottingham-repository.worktribe.com/output/761112",
+    "http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9961488&fileId=S0956796815000180",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/70AA17724EBCA4182B1B2B522362A9AF/S0956796815000180a.pdf/div-class-title-calculating-correct-compilers-div.pdf",
+    "https://doi.org/10.1017/s0956796815000180"
+  ],
+  "abstract": "In this article, we present a new approach to the problem of calculating compilers. In particular, we develop a simple but general technique that allows us to derive correct compilers from high-level semantics by systematic calculation, with all details of the implementation of the compilers falling naturally out of the calculation process. Our approach is based upon the use of standard equational reasoning techniques, and has been applied to calculate compilers for a wide range of language features and their combination, including arithmetic expressions, exceptions, state, various forms of lambda calculi, bounded and unbounded loops, non-determinism and interrupts. All the calculations in the article have been formalised using the Coq proof assistant, which serves as a convenient interactive tool for developing and verifying the calculations.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796815000180",
+  "paper_id": "810e4c363305",
+  "discovered_at": "2026-12-07T23:20:35.402568+00:00"
+}

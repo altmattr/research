@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2122408999",
+  "openalex_id": "W2122408999",
+  "title": "Deciding validity in a spatial logic for trees",
+  "authors": [
+    "Cristiano Calcagno",
+    "Luca Cardelli",
+    "Andrew D. Gordon"
+  ],
+  "year": 2005,
+  "published_date": "2005-01-05",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796804005404",
+  "url": "https://doi.org/10.1017/s0956796804005404",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A651D556570DF9C23054A6CB74C69CD2/S0956796804005404a.pdf/div-class-title-deciding-validity-in-a-spatial-logic-for-trees-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A651D556570DF9C23054A6CB74C69CD2/S0956796804005404a.pdf/div-class-title-deciding-validity-in-a-spatial-logic-for-trees-div.pdf",
+    "https://doi.org/10.1017/s0956796804005404"
+  ],
+  "abstract": "We consider a propositional spatial logic for finite trees. The logic includes $\\A \\Par \\B$ (tree composition), $\\A \\,{\\Guarantee}\\, \\B$ (the implication induced by composition), and $\\Zero$ (the unit of composition). We show that the satisfaction and validity problems are equivalent, and decidable. The crux of the argument is devising a finite enumeration of trees to consider when deciding whether a spatial implication is satisfied. We introduce a sequent calculus for the logic, and show it to be sound and complete with respect to an interpretation in terms of satisfaction. Finally, we describe a complete proof procedure for the sequent calculus. We envisage applications in the area of logic-based type systems for semistructured data. We describe a small programming language based on this idea.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796804005404",
+  "paper_id": "10e73023615d",
+  "discovered_at": "2026-12-07T23:20:35.409354+00:00"
+}

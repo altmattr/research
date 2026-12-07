@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7240536130",
+  "openalex_id": "W7240536130",
+  "title": "Analysing cognitive and social presences in a 3D immersive learning environment: An intelligent multimodal learning analytics approach",
+  "authors": [
+    "Ying Peng Que",
+    "Lei Tao",
+    "Mutlu Cukurova",
+    "Yanjie Song"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-27",
+  "venue": "British Journal of Educational Technology",
+  "doi": "10.1111/bjet.70102",
+  "url": "https://doi.org/10.1111/bjet.70102",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Community of Inquiry (CoI) framework has been widely used to examine cognitive and social presences in online and collaborative learning, yet its manual coding and interpretation remain labour‐intensive, subjective and difficult to scale, particularly across multimodal environments. Recent advances in Generative AI (GenAI) provide new possibilities for automating and scaling the analytics of complex constructs. This study investigates how a GenAI‐powered intelligent multimodal learning analytics (iMMLA) approach can be adopted to analyse cognitive and social presences within a 3D collaborative, immersive and interactive learning platform. A collaborative project‐based science learning activity on ‘Rocket Launch Principles’ was conducted involving 136 university students. Data collection included multimodal chat, clickstream and whiteboard data. A multimodal CoI prompting design procedure was developed following an iterative writing, reviewing, validation, revision and testing workflow. Within the testing stage of the procedure, we implemented eight modality‐sensitive prompting strategies by systematically varying the inclusion of contextual information, few‐shot exemplars and explicit Chain‐of‐Thought (CoT) reasoning prompts. Results showed modality‐dependent patterns in GenAI‐supported coding performance. Agreement between GenAI and human coding was high for clickstream and whiteboard data with well‐defined CoI indicators but more variable for chat data. Few‐shot prompting improved reliability across modalities, whereas CoT mainly contributed to the visibility of GenAI‐generated reasoning. Findings suggest that the reliability of the iMMLA approach depends on modality and prompting strategies. This study extends CoI analytics into GenAI‐supported multimodal contexts and provides a scalable human‐in‐the‐loop methodological pipeline that supports coding efficiency and transparency. Practitioner notes What is already known about this topic The Community of Inquiry framework has been widely used to guide the analysis of collaborative learning processes, but manual coding is labour‐intensive and difficult to scale. Generative AI has demonstrated potential in automated analysis of dialogue data in educational contexts with substantial agreement to human coders. Multimodal learning analytics (MMLA) offers rich insights into collaborative learning processes, yet integrating heterogeneous data in collaborative environments introduces considerable analytic complexity and methodological challenges. What this paper adds This study developed a GenAI‐powered intelligent MMLA (iMMLA) approach as a human‐in‐the‐loop support tool for analysing cognitive and social presences through modality‐sensitive prompting strategies. Coding reliability varied by data modality, with clickstream and whiteboard data achieving more stable human–AI agreement than dialogue data. Few‐shot prompting improved reliability, contextual effects varied across modalities and Chain‐of‐Thought provided explicit reasoning steps for human inspection. Implications for practice and/or policy The iMMLA approach has the potential to enable scalable and timely detection of cognitive and social presences through multimodal data in collaborative learning environments. Educators should use the iMMLA approach as a human‐in‐the‐loop support tool rather than relying on fully automated coding, particularly for dialogue data where agreement with human coding is relatively low. High‐reliability modalities with well‐defined indicators, such as clickstream and whiteboard data, are more suitable for scalable analysis using the iMMLA approach. Coding strategies are recommended to adopt modality‐sensitive prompt design tailored to the characteristics of different data types. Educators should attend to transparency alongside accuracy when implementing Generative AI to analyse complex learning constructs in immersive collaborative learning environments.",
+  "is_oa": false,
+  "key": "doi:10.1111/bjet.70102",
+  "paper_id": "3801c85c1478",
+  "discovered_at": "2026-12-07T07:08:23.412132+00:00",
+  "updated_at": "2026-12-07T07:28:17.169843+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

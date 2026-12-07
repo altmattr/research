@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1978718408",
+  "openalex_id": "W1978718408",
+  "title": "The spineless tagless G-machine",
+  "authors": [
+    "Simon Jones",
+    "Jon Salkild"
+  ],
+  "year": 1989,
+  "published_date": "1989-01-01",
+  "venue": "International Conference on Functional Programming Languages and Computer Architecture (FPCA)",
+  "venue_id": "S7407105690",
+  "doi": "10.1145/99370.99385",
+  "url": "https://doi.org/10.1145/99370.99385",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/99370.99385",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/99370.99385",
+    "https://doi.org/10.1145/99370.99385"
+  ],
+  "abstract": "The Spineless Tagless G-machine is an abstract machine based on graph reduction, designed as a target for compilers for non-strict functional languages. As its name implies, it is a development of earlier work, especially the G-machine and TIM.It has a number of unusual features: the abstract machine code is rather higher-level than is common, allowing better code generation; the representation of the graph eliminates most interpretive overheads; vectored returns from data structures give fast case-analysis; and the machine is readily extended for a parallel implementation.",
+  "is_oa": true,
+  "key": "doi:10.1145/99370.99385",
+  "paper_id": "f5aba089ada1",
+  "discovered_at": "2026-12-07T23:20:35.417784+00:00"
+}

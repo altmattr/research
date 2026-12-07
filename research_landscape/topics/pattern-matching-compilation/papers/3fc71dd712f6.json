@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4293813091",
+  "openalex_id": "W4293813091",
+  "title": "Staged compilation with two-level type theory",
+  "authors": [
+    "András Kovács"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3547641",
+  "url": "https://doi.org/10.1145/3547641",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3547641",
+  "source_urls": [
+    "https://arxiv.org/pdf/2209.09729",
+    "http://arxiv.org/abs/2209.09729",
+    "http://hdl.handle.net/10831/112769",
+    "https://dl.acm.org/doi/pdf/10.1145/3547641",
+    "https://doi.org/10.1145/3547641"
+  ],
+  "abstract": "The aim of staged compilation is to enable metaprogramming in a way such that we have guarantees about the well-formedness of code output, and we can also mix together object-level and meta-level code in a concise and convenient manner. In this work, we observe that two-level type theory (2LTT), a system originally devised for the purpose of developing synthetic homotopy theory, also serves as a system for staged compilation with dependent types. 2LTT has numerous good properties for this use case: it has a concise specification, well-behaved model theory, and it supports a wide range of language features both at the object and the meta level. First, we give an overview of 2LTT's features and applications in staging. Then, we present a staging algorithm and prove its correctness. Our algorithm is \"staging-by-evaluation\", analogously to the technique of normalization-by-evaluation, in that staging is given by the evaluation of 2LTT syntax in a semantic domain. The staging algorithm together with its correctness constitutes a proof of strong conservativity of 2LLT over the object theory. To our knowledge, this is the first description of staged compilation which supports full dependent types and unrestricted staging for types.",
+  "is_oa": true,
+  "key": "doi:10.1145/3547641",
+  "paper_id": "3fc71dd712f6",
+  "discovered_at": "2026-12-07T23:20:35.495344+00:00"
+}

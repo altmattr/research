@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2099305192",
+  "openalex_id": "W2099305192",
+  "title": "Modules for standard ML",
+  "authors": [
+    "David B. MacQueen"
+  ],
+  "year": 1984,
+  "published_date": "1984-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "venue_id": "S7407104572",
+  "doi": "10.1145/800055.802036",
+  "url": "https://doi.org/10.1145/800055.802036",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/800055.802036",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/800055.802036",
+    "https://doi.org/10.1145/800055.802036"
+  ],
+  "abstract": "The functional programming language ML has been undergoing a thorough redesign during the past year, and the module facility described here has been proposed as part of the revised language, now called Standard ML. The design has three main goals: (1) to facilitate the structuring of large ML programs; (2) to support separate compilation and generic library units; and (3) to employ new ideas in the semantics of data types to extend the power of ML's polymorphic type system. It is based on concepts inherent in the structure of ML, primarily the notions of a declaration, its type signature, and the environment that it denotes.",
+  "is_oa": true,
+  "key": "doi:10.1145/800055.802036",
+  "paper_id": "9cad6c21fe8d",
+  "discovered_at": "2026-12-07T23:20:35.504723+00:00"
+}

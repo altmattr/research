@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2911225697",
+  "openalex_id": "W2911225697",
+  "title": "Smartest recompilation",
+  "authors": [
+    "Zhong Shao",
+    "Andrew W. Appel"
+  ],
+  "year": 1993,
+  "published_date": "1993-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/158511.158702",
+  "url": "https://doi.org/10.1145/158511.158702",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/158511.158702",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/158511.158702",
+    "https://doi.org/10.1145/158511.158702"
+  ],
+  "abstract": "To separately compile a program module in traditional statically-typed languages, one has to manually write down an import interface which explicitly specifies all the external symbols referenced in the module. Whenever the definitions of these external symbols are changed, the module has to be recompiled. In this paper, we present an algorithm which can automatically infer the “minimum” import interface for any module in languages based on the Damas-Milner type discipline (e.g., ML). By “minimum”, we mean that the interface specifies a set of assumptions (for external symbols) that are just enough to make the module type-check and compile. By compiling each module using its “minimum” import interface, we get a separate compilation method that can achieve the following optimal property: A compilation unit never needs to be recompiled unless its own implementation changes.",
+  "is_oa": true,
+  "key": "doi:10.1145/158511.158702",
+  "paper_id": "f31182295ec2",
+  "discovered_at": "2026-12-07T23:20:35.504245+00:00"
+}

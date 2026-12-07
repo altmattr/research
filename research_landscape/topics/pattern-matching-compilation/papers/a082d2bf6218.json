@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2045663419",
+  "openalex_id": "W2045663419",
+  "title": "Simple objects for Standard ML",
+  "authors": [
+    "John H. Reppy",
+    "Jon G. Riecke"
+  ],
+  "year": 1996,
+  "published_date": "1996-05-01",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/231379.231412",
+  "url": "https://doi.org/10.1145/231379.231412",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/231379.231412",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/231379.231412",
+    "https://doi.org/10.1145/231379.231412"
+  ],
+  "abstract": "We propose a new approach to adding objects to Standard ML (SML) based on explicit declarations of object types, object constructors, and subtyping relationships, with a generalization of the SML case statement to a \"typecase\" on object types. The language, called Object ML (OML), has a type system that conservatively extends the SML type system, preserves sound static typing, and permits type inference. The type system sacrifices some of the expressiveness found in recently proposed schemes, but has the virtue of simplicity. We give examples of how features found in other object-oriented languages can be emulated in OML, discuss the formal properties of OML, and describe some implementation issues.",
+  "is_oa": true,
+  "key": "doi:10.1145/231379.231412",
+  "paper_id": "a082d2bf6218",
+  "discovered_at": "2026-12-07T23:20:35.471580+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W4401597454",
+  "openalex_id": "W4401597454",
+  "title": "Call-by-Unboxed-Value",
+  "authors": [
+    "Paul Downen"
+  ],
+  "year": 2024,
+  "published_date": "2024-08-15",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3674654",
+  "url": "https://doi.org/10.1145/3674654",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doi.org/10.1145/3674654"
+  ],
+  "abstract": "Call-By-Push-Value has famously subsumed both call-by-name and call-by-value by decomposing programs along the axis of “values” versus “computations.” Here, we introduce Call-By-Unboxed-Value which further decomposes programs along an orthogonal axis separating “atomic” versus “complex.” As the name suggests, these two dimensions make it possible to express the representations of values as boxed or unboxed, so that functions pass unboxed values as inputs and outputs. More importantly, Call-By-Unboxed-Value allows for an unrestricted mixture of polymorphism and unboxed types, giving a foundation for studying compilation techniques for polymorphism based on representation irrelevance. In this regard, we use Call-By-UnboxedValue to formalize representation polymorphism independently of types; for the first time compiling untyped representation-polymorphic code, while nonetheless preserving types all the way to the machine.",
+  "is_oa": true,
+  "key": "doi:10.1145/3674654",
+  "paper_id": "a1d8690e9ee5",
+  "discovered_at": "2026-12-07T23:20:35.522562+00:00"
+}

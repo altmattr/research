@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3006590528",
+  "openalex_id": "W3006590528",
+  "title": "Fully reflexive intensional type analysis",
+  "authors": [
+    "Valery Trifonov",
+    "Bratin Saha",
+    "Zhong Shao"
+  ],
+  "year": 2000,
+  "published_date": "2000-09-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/357766.351248",
+  "url": "https://doi.org/10.1145/357766.351248",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/357766.351248",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/357766.351248",
+    "https://doi.org/10.1145/357766.351248"
+  ],
+  "abstract": "Compilers for polymorphic languages can use runtime type inspection to support advanced implementation techniques such as tagless garbage collection, polymorphic marshalling, and flattened data structures. Intensional type analysis is a type-theoretic framework for expressing and certifying such type-analyzing computations. Unfortunately, existing approaches to intensional analysis do not work well on types with universal, existential, or fixpoint quantifiers. This makes it impossible to code applications such as garbage collection, persistence, or marshalling which must be able to examine the type of any runtime value. We present a typed intermediate language that supports fully reflexive intensional type analysis. By fully reflexive, we mean that type-analyzing operations are applicable to the type of any runtime value in the language. In particular, we provide both type-level and term-level constructs for analyzing quantified types. Our system supports structural induction on quantified types yet type checking remains decidable. We show how to use reflexive type analysis to support type-safe marshalling and how to generate certified type-analyzing object code.",
+  "is_oa": true,
+  "key": "doi:10.1145/357766.351248",
+  "paper_id": "7052860b2faa",
+  "discovered_at": "2026-12-07T23:20:35.435485+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W3046945753",
+  "openalex_id": "W3046945753",
+  "title": "Intensional datatype refinement: with application to scalable verification of pattern-match safety",
+  "authors": [
+    "Eddie Jones",
+    "Steven Ramsay"
+  ],
+  "year": 2021,
+  "published_date": "2021-01-04",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3434336",
+  "url": "https://doi.org/10.1145/3434336",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3434336",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3434336",
+    "https://doi.org/10.1145/3434336"
+  ],
+  "abstract": "The pattern-match safety problem is to verify that a given functional program will never crash due to non-exhaustive patterns in its function definitions. We present a refinement type system that can be used to solve this problem. The system extends ML-style type systems with algebraic datatypes by a limited form of structural subtyping and environment-level intersection. We describe a fully automatic, sound and complete type inference procedure for this system which, under reasonable assumptions, is worst-case linear-time in the program size. Compositionality is essential to obtaining this complexity guarantee. A prototype implementation for Haskell is able to analyse a selection of packages from the Hackage database in a few hundred milliseconds.",
+  "is_oa": true,
+  "key": "doi:10.1145/3434336",
+  "paper_id": "559612fc016f",
+  "discovered_at": "2026-12-07T23:20:35.460927+00:00"
+}

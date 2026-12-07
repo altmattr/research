@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4362676306",
+  "openalex_id": "W4362676306",
+  "title": "Generating Proof Certificates for a Language-Agnostic Deductive Program Verifier",
+  "authors": [
+    "Zhengyao Lin",
+    "Xiaohong Chen",
+    "Minh-Thai Trinh",
+    "John Wang",
+    "Grigore Roşu"
+  ],
+  "year": 2023,
+  "published_date": "2023-04-06",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3586029",
+  "url": "https://doi.org/10.1145/3586029",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3586029",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3586029",
+    "https://doi.org/10.1145/3586029"
+  ],
+  "abstract": "Previous work on rewriting and reachability logic establishes a vision for a language-agnostic program verifier, which takes three inputs: a program, its formal specification, and the formal semantics of the programming language in which the program is written. The verifier then uses a language-agnostic verification algorithm to prove the program correct with respect to the specification and the formal language semantics. Such a complex verifier can easily have bugs. This paper proposes a method to certify the correctness of each successful verification run by generating a proof certificate. The proof certificate can be checked by a small proof checker. The preliminary experiments apply the method to generate proof certificates for program verification in an imperative language, a functional language, and an assembly language, showing that the proposed method is language-agnostic.",
+  "is_oa": true,
+  "key": "doi:10.1145/3586029",
+  "paper_id": "6570904c47ec",
+  "discovered_at": "2026-12-07T23:20:35.447914+00:00"
+}

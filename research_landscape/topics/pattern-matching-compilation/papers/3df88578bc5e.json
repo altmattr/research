@@ -18,6 +18,12 @@
   "key": "doi:10.1017/s0956796800003907",
   "paper_id": "3df88578bc5e",
   "discovered_at": "2026-12-07T01:41:12.531957+00:00",
-  "updated_at": "2026-12-07T01:41:12.531965+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:32:33.206274+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://inria.hal.science/inria-00100926",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/668DC798B3CB263206CE9FB50CAAAF02/S0956796800003907a.pdf/div-class-title-promoting-rewriting-to-a-programming-language-a-compiler-for-non-deterministic-rewrite-programs-in-associative-commutative-theories-div.pdf",
+    "https://doi.org/10.1017/s0956796800003907"
+  ],
+  "venue_id": "S12266929"
 }

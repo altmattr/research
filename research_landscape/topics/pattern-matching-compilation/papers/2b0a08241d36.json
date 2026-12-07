@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7152992030",
+  "openalex_id": "W7152992030",
+  "title": "Commuting Conversions and Join Points for Call-by-Push-Value",
+  "authors": [
+    "Jonathan Chan",
+    "Madi Gudin",
+    "Annabel Levy",
+    "Stephanie Weirich"
+  ],
+  "year": 2026,
+  "published_date": "2026-04-10",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3798210",
+  "url": "https://doi.org/10.1145/3798210",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doi.org/10.13016/m2rrll-osvf",
+    "https://mdsoar.org/bitstreams/46250059-3e8c-4656-950c-4381763b87b1/download",
+    "https://doi.org/10.1145/3798210",
+    "http://hdl.handle.net/11603/42872"
+  ],
+  "abstract": "Levy's call-by-push-value (CBPV) is a language that subsumes both call-by-name and call-by-value lambda calculi by syntactically distinguishing values from computations and explicitly specifying execution order. This low-level handling of computation suspension and resumption makes CBPV suitable as a compiler intermediate representation (IR), while its substitution evaluation semantics affords compositional reasoning about programs. In particular, βη -equivalences in CBPV have been used to justify compiler optimizations in low-level IRs. However, these equivalences do not validate commuting conversions, which are key transformations in compiler passes such as A-normalization. Such transformations syntactically rearrange computations without affecting evaluation order, and can reveal new opportunities for inlining. In this work, we identify the commuting conversions of CBPV, define a commuting conversion normal form (CCNF) for CBPV, present a single-pass transformation into CCNF based on A-normalization, and prove that well-typed, translated programs evaluate to the same result. To avoid the usual code duplication issues that also arise with A-normal form, we adapt the explicit join point constructs by Maurer et al. [2017]. Our results are all mechanized in Lean 4.",
+  "is_oa": true,
+  "key": "doi:10.1145/3798210",
+  "paper_id": "2b0a08241d36",
+  "discovered_at": "2026-12-07T23:20:35.522145+00:00"
+}

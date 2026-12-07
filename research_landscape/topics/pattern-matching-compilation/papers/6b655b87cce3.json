@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4379536897",
+  "openalex_id": "W4379536897",
+  "title": "Extensible Metatheory Mechanization via Family Polymorphism",
+  "authors": [
+    "Ende Jin",
+    "Nada Amin",
+    "Yizhou Zhang"
+  ],
+  "year": 2023,
+  "published_date": "2023-06-06",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3591286",
+  "url": "https://doi.org/10.1145/3591286",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3591286",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3591286",
+    "https://doi.org/10.1145/3591286"
+  ],
+  "abstract": "With the growing practice of mechanizing language metatheories, it has become ever more pressing that interactive theorem provers make it easy to write reusable, extensible code and proofs. This paper presents a novel language design geared towards extensible metatheory mechanization in a proof assistant. The new design achieves reuse and extensibility via a form of family polymorphism, an object-oriented idea, that allows code and proofs to be polymorphic to their enclosing families. Our development addresses technical challenges that arise from the underlying language of a proof assistant being simultaneously functional, dependently typed, a logic, and an interactive tool. Our results include (1) a prototypical implementation of the language design as a Coq plugin, (2) a dependent type theory capturing the essence of the language mechanism and its consistency and canonicity results, and (3) case studies showing how the new expressiveness naturally addresses real programming challenges in metatheory mechanization.",
+  "is_oa": true,
+  "key": "doi:10.1145/3591286",
+  "paper_id": "6b655b87cce3",
+  "discovered_at": "2026-12-07T23:20:35.478294+00:00"
+}

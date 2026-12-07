@@ -19,6 +19,13 @@
   "key": "doi:10.1145/3607858",
   "paper_id": "0761ecdf806a",
   "discovered_at": "2026-12-07T01:41:12.523603+00:00",
-  "updated_at": "2026-12-07T01:41:12.523611+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T05:51:21.878613+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://inria.hal.science/hal-04165615v1/document",
+    "https://inria.hal.science/hal-04165615",
+    "https://dl.acm.org/doi/pdf/10.1145/3607858",
+    "https://doi.org/10.1145/3607858"
+  ],
+  "venue_id": "S4210216081"
 }

@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2096760759",
+  "openalex_id": "W2096760759",
+  "title": "Bee: an integrated development environment for the Scheme programming language",
+  "authors": [
+    "Manuel Vera Serrano"
+  ],
+  "year": 2000,
+  "published_date": "2000-07-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796800003725",
+  "url": "https://doi.org/10.1017/s0956796800003725",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BED154F41D9CB0F01F98C08717EC287B/S0956796800003725a.pdf/div-class-title-bee-an-integrated-development-environment-for-the-scheme-programming-language-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BED154F41D9CB0F01F98C08717EC287B/S0956796800003725a.pdf/div-class-title-bee-an-integrated-development-environment-for-the-scheme-programming-language-div.pdf",
+    "https://doi.org/10.1017/s0956796800003725"
+  ],
+  "abstract": "The Bee is an integrated development environment for the Scheme programming language. It provides the user with a connection between Scheme and the C programming language, a symbolic debugger, a profiler, an interpreter, an optimizing compiler that delivers stand alone executables, a source file browser, a project manager, user libraries and online documentation. This article details the facilities of the Bee, its user interface, and presents an overview of the implementation of its main components.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800003725",
+  "paper_id": "7d37275c0090",
+  "discovered_at": "2026-12-07T23:20:35.422986+00:00"
+}

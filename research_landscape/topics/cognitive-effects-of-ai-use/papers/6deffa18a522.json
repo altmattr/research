@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7223451503",
+  "openalex_id": "W7223451503",
+  "title": "Toward an Interpretive Synthesis of Personalization, Co-Design, and Ethical Mediation in AI-Supported Higher Education: An Integrative Review of Agentic, Generative, and Adaptive Tutoring Systems",
+  "authors": [
+    "Xuao Li",
+    "Rafiza Abdul Razak"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-24",
+  "venue": "Journal of Educational Computing Research",
+  "doi": "10.1177/07356331261498975",
+  "url": "https://doi.org/10.1177/07356331261498975",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/07356331261498975?download=true",
+  "source_urls": [
+    "https://journals.sagepub.com/doi/pdf/10.1177/07356331261498975?download=true",
+    "https://doi.org/10.1177/07356331261498975"
+  ],
+  "abstract": "Generative artificial intelligence (AI) and adaptive learning technologies are expanding in higher education, raising questions about their alignment with pedagogical goals. This qualitative-integrative review synthesizes 57 publications (21 empirical, 25 conceptual or framework, 9 systematic reviews or meta-analyses retained for triangulation, and 2 design/development papers) from 2024 to 2026, employing Whittemore and Knafl’s methodology to examine AI-supported tutoring, implementation strategies, and learner/instructor experiences. Three interpretive themes organize this heterogeneous evidence: (1) personalization as a recurring target, from micro-level adaptation to curriculum design; (2) technology-pedagogy co-design as a recurring implementation pattern; and (3) contextual and ethical conditions surrounding adoption, including culture, policy gaps, well-being, and academic integrity. These themes are interpretive, not a validated framework, and draw on evidence of uneven strength. The present review does not estimate effect sizes or pool outcomes across studies; g = 0.70, reported by X. Wang et al. in a separate meta-analysis of 45 studies (2010–2022) of pre-generative adaptive systems, which is cited only as background, not as a finding of this review. Implications are framed as evidence-tiered hypotheses, while the layered model is offered as an interpretive scaffold for future research, not a confirmatory model.",
+  "is_oa": true,
+  "key": "doi:10.1177/07356331261498975",
+  "paper_id": "6deffa18a522",
+  "discovered_at": "2026-12-07T07:10:23.276760+00:00",
+  "updated_at": "2026-12-07T07:29:48.231748+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

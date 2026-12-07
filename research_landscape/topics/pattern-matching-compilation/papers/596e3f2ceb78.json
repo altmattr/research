@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W3146378032",
+  "openalex_id": "W3146378032",
+  "title": "Centaur: the system",
+  "authors": [
+    "Patrick Borras",
+    "D. Clement",
+    "Thierry Despeyroux",
+    "Janet Incerpi",
+    "Gilles Kahn",
+    "B. Lang",
+    "Valérie Pascual"
+  ],
+  "year": 1988,
+  "published_date": "1988-11-03",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/64140.65005",
+  "url": "https://doi.org/10.1145/64140.65005",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/64140.65005",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/64140.65005",
+    "https://doi.org/10.1145/64140.65005"
+  ],
+  "abstract": "This paper describes the organization of the CENTAUR system and its main components. The system is a generic interactive environment. When given the formal specification of a particular programming language-including syntax and semantics — it produces a language specific environment. This resulting environment includes a structure editor, an interpreter/debugger and other tools, all of which have graphic interfaces. CENTAUR is made of three parts: a database component, that provides standardized representation and access to formal objects and their persistent storage; a logical engine that is used to execute formal specifications; an object-oriented man-machine interface that gives easy access to the system's functions. CENTAUR is essentially written in Lisp (Le_Lisp). The logical engine is Prolog (Mu-Prolog). The man-machine interface is built on top of the virtual graphics facility of Le_Lisp, itself primarily implemented on top of X-Windows.",
+  "is_oa": true,
+  "key": "doi:10.1145/64140.65005",
+  "paper_id": "596e3f2ceb78",
+  "discovered_at": "2026-12-07T23:20:35.443468+00:00"
+}

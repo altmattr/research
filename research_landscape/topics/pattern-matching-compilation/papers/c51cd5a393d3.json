@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2063553958",
+  "openalex_id": "W2063553958",
+  "title": "Reconciling exhaustive pattern matching with objects",
+  "authors": [
+    "Chinawat Isradisaikul",
+    "Andrew C. Myers"
+  ],
+  "year": 2013,
+  "published_date": "2013-06-16",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/2491956.2462194",
+  "url": "https://doi.org/10.1145/2491956.2462194",
+  "pdf_url": "",
+  "source_urls": [
+    "https://hdl.handle.net/1813/33123"
+  ],
+  "abstract": "Pattern matching, an important feature of functional languages, is in conflict with data abstraction and extensibility, which are central to object-oriented languages. Modal abstraction offers an integration of deep pattern matching and convenient iteration abstractions into an object-oriented setting; however, because of data abstraction, it is challenging for a compiler to statically verify properties such as exhaustiveness. In this work, we extend modal abstraction in the JMatch language to support static, modular reasoning about exhaustiveness and redundancy. New matching specifications allow these properties to be checked using an SMT solver. We also introduce expressive pattern-matching constructs. Our evaluation shows that these new features enable more concise code and that the performance of checking exhaustiveness and redundancy is acceptable.",
+  "is_oa": false,
+  "key": "doi:10.1145/2491956.2462194",
+  "paper_id": "c51cd5a393d3",
+  "discovered_at": "2026-12-07T23:20:35.449775+00:00"
+}

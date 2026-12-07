@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2155266165",
+  "openalex_id": "W2155266165",
+  "title": "Expressive and modular predicate dispatch for Java",
+  "authors": [
+    "Todd D. Millstein",
+    "Christopher Frost",
+    "Jason Ryder",
+    "Alessandro Warth"
+  ],
+  "year": 2009,
+  "published_date": "2009-02-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1462166.1462168",
+  "url": "https://doi.org/10.1145/1462166.1462168",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Predicate dispatch is an object-oriented (OO) language mechanism for determining the method implementation to be invoked upon a message send. With predicate dispatch, each method implementation includes a predicate guard specifying the conditions under which the method should be invoked, and logical implication of predicates determines the method overriding relation. Predicate dispatch naturally unifies and generalizes several common forms of dynamic dispatch, including traditional OO dispatch, multimethod dispatch, and functional-style pattern matching. Unfortunately, prior languages supporting predicate dispatch have had several deficiencies that limit the practical utility of this language feature. We describe JPred, a backward-compatible extension to Java supporting predicate dispatch. While prior languages with predicate dispatch have been extensions to toy or nonmainstream languages, we show how predicate dispatch can be naturally added to a traditional OO language. While prior languages with predicate dispatch have required the whole program to be available for typechecking and compilation, JPred retains Java's modular typechecking and compilation strategies. While prior languages with predicate dispatch have included special-purpose algorithms for reasoning about predicates, JPred employs general-purpose, off-the-shelf decision procedures. As a result, JPred's type system is more flexible, allowing several useful programming idioms that are spuriously rejected by those other languages. After describing the JPred language informally, we present an extension to Featherweight Java that formalizes the language and its modular type system, which we have proven sound. Finally, we discuss two case studies that illustrate the practical utility of JPred, including its use in the detection of several errors.",
+  "is_oa": false,
+  "key": "doi:10.1145/1462166.1462168",
+  "paper_id": "ffbf235dc66a",
+  "discovered_at": "2026-12-07T23:20:35.490727+00:00"
+}

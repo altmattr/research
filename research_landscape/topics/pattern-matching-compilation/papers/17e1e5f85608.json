@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2094623555",
+  "openalex_id": "W2094623555",
+  "title": "ASPfun : A typed functional active object calculus",
+  "authors": [
+    "Ludovic Henrio",
+    "Florian Kammüller",
+    "Bianca Lutz"
+  ],
+  "year": 2011,
+  "published_date": "2011-01-13",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2010.12.008",
+  "url": "https://doi.org/10.1016/j.scico.2010.12.008",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642311000037/pdf",
+  "source_urls": [
+    "https://eprints.mdx.ac.uk/9086/1/scico_aspfun.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S0167642311000037/pdf",
+    "https://doi.org/10.1016/j.scico.2010.12.008"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2010.12.008",
+  "paper_id": "17e1e5f85608",
+  "discovered_at": "2026-12-07T23:20:35.532595+00:00"
+}

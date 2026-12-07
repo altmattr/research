@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4387674307",
+  "openalex_id": "W4387674307",
+  "title": "TASTyTruffle: Just-in-Time Specialization of Parametric Polymorphism",
+  "authors": [
+    "Matt D'Souza",
+    "James You",
+    "Ondřej Lhoták",
+    "Aleksandar Prokopec"
+  ],
+  "year": 2023,
+  "published_date": "2023-10-16",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3622853",
+  "url": "https://doi.org/10.1145/3622853",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3622853",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3622853",
+    "http://dx.doi.org/10.1145/3622853"
+  ],
+  "abstract": "Parametric polymorphism enables programmers to express algorithms independently of the types of values that they operate on. The approach used to implement parametric polymorphism can have important performance implications. One popular approach, erasure, uses a uniform representation for generic data, which entails primitive boxing and other indirections that harm performance. Erasure destroys type information that could be used by language implementations to optimize generic code. We present TASTyTruffle, an implementation for a subset of the Scala programming language. Instead of JVM bytecode, TASTyTruffle interprets Scala's TASTy intermediate representation, a typed representation wherein generic types are not erased. TASTy's precise type information empowers TASTyTruffle to implement generic code more effectively. In particular, it allows TASTyTruffle to reify types as run-time objects that can be passed around. Using reified types, TASTyTruffle supports heterogeneous box-free representations for generic values. TASTyTruffle also uses reified types to specialize generic code, producing monomorphic copies of generic code that can be easily and reliably optimized by its just-in-time (JIT) compiler. Empirically, TASTyTruffle is competitive with standard JVM implementations on a small set of benchmark programs; when generic code is used with multiple types, TASTyTruffle consistently outperforms the JVM. The precise type information in TASTy enables TASTyTruffle to find additional optimization opportunities that could not be uncovered with erased JVM bytecode.",
+  "is_oa": true,
+  "key": "doi:10.1145/3622853",
+  "paper_id": "02f2c94a7e82",
+  "discovered_at": "2026-12-07T23:20:35.520079+00:00"
+}

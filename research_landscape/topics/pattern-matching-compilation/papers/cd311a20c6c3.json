@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1978948468",
+  "openalex_id": "W1978948468",
+  "title": "Building program optimizers with rewriting strategies",
+  "authors": [
+    "Eelco Visser",
+    "Zine-el-Abidine Benaissa",
+    "Andrew P. Tolmach"
+  ],
+  "year": 1998,
+  "published_date": "1998-09-29",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/289423.289425",
+  "url": "https://doi.org/10.1145/289423.289425",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/289423.289425",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/289423.289425",
+    "https://doi.org/10.1145/289423.289425"
+  ],
+  "abstract": "We describe a language for defining term rewriting strategies, and its application to the production of program optimizers. Valid transformations on program terms can be described by a set of rewrite rules; rewriting strategies are used to describe when and how the various rules should be applied in order to obtain the desired optimization effects. Separating rules from strategies in this fashion makes it easier to reason about the behavior of the optimizer as a whole, compared to traditional monolithic optimizer implementations. We illustrate the expressiveness of our language by using it to describe a simple optimizer for an ML-like intermediate representation. The basic strategy language uses operators such as sequential composition, choice, and recursion to build transformers from a set of labeled unconditional rewrite rules. We also define an extended language in which the side-conditions and contextual rules that arise in realistic optimizer specifications can themselves be expressed as strategy-driven rewrites. We show that the features of the basic and extended languages can be expressed by breaking down the rewrite rules into their primitive building blocks, namely matching and building terms in variable binding environments. This gives us a low-level core language which has a clear semantics, can be implemented straightforwardly and can itself be optimized. The current implementation generates C code from a strategy specification.",
+  "is_oa": true,
+  "key": "doi:10.1145/289423.289425",
+  "paper_id": "cd311a20c6c3",
+  "discovered_at": "2026-12-07T23:20:35.519859+00:00"
+}

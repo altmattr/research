@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2203258339",
+  "openalex_id": "W2203258339",
+  "title": "Understanding beginners' mistakes with Haskell",
+  "authors": [
+    "Ville Tirronen",
+    "SAMUEL UUSI-MÄKELÄ",
+    "Ville Isomöttönen"
+  ],
+  "year": 2015,
+  "published_date": "2015-08-06",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796815000179",
+  "url": "https://doi.org/10.1017/s0956796815000179",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/244DB6807F3BD77E14CE7D627514D6D3/S0956796815000179a.pdf/div-class-title-understanding-beginners-mistakes-with-haskell-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/244DB6807F3BD77E14CE7D627514D6D3/S0956796815000179a.pdf/div-class-title-understanding-beginners-mistakes-with-haskell-div.pdf",
+    "https://doi.org/10.1017/s0956796815000179"
+  ],
+  "abstract": "This article presents an overview of student difficulties in an introductory functional programming (FP) course taught in Haskell. The motivation for this study stems from our belief that many student difficulties can be alleviated by understanding the underlying causes of errors and by modifying the educational approach and, possibly, the teaching language accordingly. We analyze students' exercise submissions and categorize student errors according to compiler error messages and then manually according to the observed underlying cause. Our study complements earlier studies on the topic by applying computer and manual analysis while focusing on providing descriptive statistics of difficulties specific to FP languages. We conclude that the majority of student errors, regardless of cause, are reported by three different compiler error messages that are not well understood by students. In addition, syntactic features, such as precedence, the syntax of function application, and deeply nested statements, cause difficulties throughout the course.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796815000179",
+  "paper_id": "bd6c12e0921c",
+  "discovered_at": "2026-12-07T23:20:35.472470+00:00"
+}

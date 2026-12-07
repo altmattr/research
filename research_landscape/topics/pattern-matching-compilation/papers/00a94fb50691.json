@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2513071761",
+  "openalex_id": "W2513071761",
+  "title": "Unifiers as equivalences: proof-relevant unification of dependently typed data",
+  "authors": [
+    "Jesper Cockx",
+    "Dominique Devriese",
+    "Frank Piessens"
+  ],
+  "year": 2016,
+  "published_date": "2016-09-04",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2951913.2951917",
+  "url": "https://doi.org/10.1145/2951913.2951917",
+  "pdf_url": "https://lirias.kuleuven.be/retrieve/51cd9e3d-8a47-41e4-9cb7-dbf1ad64ec1f",
+  "source_urls": [
+    "https://lirias.kuleuven.be/retrieve/51cd9e3d-8a47-41e4-9cb7-dbf1ad64ec1f",
+    "https://lirias.kuleuven.be/handle/123456789/544210",
+    "https://biblio.vub.ac.be/vubir/unifiers-as-equivalences-proofrelevant-unification-of-dependently-typed-data(c37a97f6-023d-4d06-9139-665b9ad1b599).html"
+  ],
+  "abstract": "Dependently typed languages such as Agda, Coq and Idris use a syntactic first-order unification algorithm to check definitions by dependent pattern matching. However, these algorithms don’t adequately consider the types of the terms being unified, leading to various unintended results. As a consequence, they require ad hoc restrictions to preserve soundness, but this makes them very hard to prove correct, modify, or extend. This paper proposes a framework for reasoning formally about unification in a dependently typed setting. In this framework, unification rules compute not just a unifier but also a corresponding correctness proof in the form of an equivalence between two sets of equations. By rephrasing the standard unification rules in a proof-relevant manner, they are guaranteed to preserve soundness of the theory. In addition, it enables us to safely add new rules that can exploit the dependencies between the types of equations. Using our framework, we reimplemented the unification algorithm used by Agda. As a result, we were able to replace previous ad hoc restrictions with formally verified unification rules, fixing a number of bugs in the process. We are convinced this will also enable the addition of new and interesting unification rules in the future, without compromising soundness along the way.",
+  "is_oa": true,
+  "key": "doi:10.1145/2951913.2951917",
+  "paper_id": "00a94fb50691",
+  "discovered_at": "2026-12-07T23:20:35.506306+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7240037807",
+  "openalex_id": "W7240037807",
+  "title": "Evolving role of educators in higher education: an interview study on three perspectives",
+  "authors": [
+    "Adrijana Krebs",
+    "Lana Ivanjek",
+    "Alexander Steinmaurer"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-26",
+  "venue": "International Journal of Educational Technology in Higher Education",
+  "doi": "10.1186/s41239-026-00642-5",
+  "url": "https://doi.org/10.1186/s41239-026-00642-5",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00642-5.pdf",
+  "source_urls": [
+    "https://doaj.org/article/c8d6f59a027b40a9a7b805a1c8fc90aa",
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00642-5.pdf",
+    "https://doi.org/10.1186/s41239-026-00642-5"
+  ],
+  "abstract": "Existing research on AI in higher education has emphasized digital competencies and technology integration, however, less attention has been paid to how changing educator roles are understood across stakeholder groups and shaped by institutional conditions. This qualitative study examines how educators, students, and educational developers construct the evolving role of educators in response to educational technologies, including generative AI, and how these changes are shaped by emotional responses and institutional conditions. Drawing on semi-structured interviews with 20 participants, the study employs inductive reflexive thematic analysis within a contextualist, interpretive framework, using interactionist role theory and, to a lesser extent, control-value theory to interpret role changes and emotional responses to technology, respectively. The findings indicate that the educator role is being renegotiated rather than replaced. Technology was predominantly framed as assistance rather than substitution, while educators remained positioned as responsible for pedagogical judgment, ethical oversight, and human guidance. Emotional responses to technology were mixed and often shaped by uncertainty, trust, and perceived control. Role adaptation was also described as strongly mediated by institutional conditions, including workload, large classes, research–teaching tensions, and uneven engagement with professional development. The paper contributes by shifting attention from technology adoption alone to the interactional, emotional, and institutional processes through which the educator’s role is being reworked in higher education.",
+  "is_oa": true,
+  "key": "doi:10.1186/s41239-026-00642-5",
+  "paper_id": "4f337d401518",
+  "discovered_at": "2026-12-07T07:08:23.412732+00:00",
+  "updated_at": "2026-12-07T07:28:17.727965+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

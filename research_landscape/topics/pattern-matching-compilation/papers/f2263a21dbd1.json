@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4407858107",
+  "openalex_id": "W4407858107",
+  "title": "Pattern Matching in AI Compilers and Its Formalization",
+  "authors": [
+    "Joseph W. Cutler",
+    "Andy Collins",
+    "Bin Fan",
+    "Mahesh Ravishankar",
+    "Vinod Grover"
+  ],
+  "year": 2025,
+  "published_date": "2025-03-01",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1145/3696443.3708934",
+  "url": "https://doi.org/10.1145/3696443.3708934",
+  "pdf_url": "https://arxiv.org/pdf/2412.13398",
+  "source_urls": [
+    "https://arxiv.org/pdf/2412.13398",
+    "http://arxiv.org/abs/2412.13398"
+  ],
+  "abstract": "PyPM is a Python-based domain specific language (DSL) for building rewrite-based optimization passes on machine learning computation graphs. Users define individual optimizations by writing (a) patterns that match subgraphs of a computation graph and (b) corresponding rules which replace a matched subgraph with an optimized kernel. PyPM is distinguished from the many other DSLs for defining rewriting passes by its complex and novel pattern language which borrows concepts from logic programming. PyPM patterns can be recursive, nondeterminstic, and can require checking domain-specific constraints such as the shapes of tensors. The PyPM implementation is thus similarly complicated, consisting of thousands of lines of C++ code. In this paper, we present our work on building PyPM, as well as formalizing and distilling and this complexity to an understandable mathematical core. We have developed a formal core calculus expressing the main operations of the PyPM pattern language. We define both a declarative semantics – describing which patterns match which terms – and an algorithmic semantics – an idealized version of the PyPM pattern interpreter – and prove their equivalence. The development is fully mechanized in the Coq proof assistant.",
+  "is_oa": true,
+  "key": "doi:10.1145/3696443.3708934",
+  "paper_id": "f2263a21dbd1",
+  "discovered_at": "2026-12-07T23:20:35.487675+00:00"
+}

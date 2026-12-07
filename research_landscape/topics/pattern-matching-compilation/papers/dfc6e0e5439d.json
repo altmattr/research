@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2059720667",
+  "openalex_id": "W2059720667",
+  "title": "Scala-Virtualized: linguistic reuse for deep embeddings",
+  "authors": [
+    "Tiark Rompf",
+    "Nada Amin",
+    "Adriaan Moors",
+    "Philipp Haller",
+    "Martin Odersky"
+  ],
+  "year": 2012,
+  "published_date": "2012-03-01",
+  "venue": "LISP and Symbolic Computation",
+  "venue_id": "S4210228303",
+  "doi": "10.1007/s10990-013-9096-9",
+  "url": "https://doi.org/10.1007/s10990-013-9096-9",
+  "pdf_url": "https://infoscience.epfl.ch/bitstreams/a2ab2418-bd2c-4294-a035-b42f1540e2ae/download",
+  "source_urls": [
+    "https://infoscience.epfl.ch/bitstreams/a2ab2418-bd2c-4294-a035-b42f1540e2ae/download",
+    "https://infoscience.epfl.ch/handle/20.500.14299/102291",
+    "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-165623",
+    "http://infoscience.epfl.ch/record/197945"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1007/s10990-013-9096-9",
+  "paper_id": "dfc6e0e5439d",
+  "discovered_at": "2026-12-07T23:20:35.492076+00:00"
+}

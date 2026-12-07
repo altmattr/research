@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4412989207",
+  "openalex_id": "W4412989207",
+  "title": "McTT: A Verified Kernel for a Proof Assistant",
+  "authors": [
+    "Junyoung Jang",
+    "Antoine Gaulin",
+    "Jason Z. S. Hu",
+    "Brigitte Pientka"
+  ],
+  "year": 2025,
+  "published_date": "2025-08-05",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3747511",
+  "url": "https://doi.org/10.1145/3747511",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3747511",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3747511",
+    "https://doi.org/10.1145/3747511"
+  ],
+  "abstract": "Proof assistants based on type theories have been widely successful from verifying safety-critical software to establishing a new standard of rigour by formalizing mathematics. But these proof assistants and even their type-checking kernels are also complex pieces of software, and software invariably has bugs, so why should we trust such proof assistants? In this paper, we describe the McTT (Mechanized Type Theory) infrastructure to build a verified implementation of a kernel for a core Martin-Löf type theory (MLTT). McTT is implementation in Rocq and consists of two main components: In the theoretical component, we specify the type theory and prove theorems such as normalization, consistency and injectivity of type constructors of MLTT using an untyped domain model. In the algorithmic component, we relate the declarative specification of typing and the model of normalization in the theoretical component with a functional implementation within Rocq. From this algorithmic component, we extract an OCaml implementation and couple it with a front-end parser for execution. This extracted OCaml code is comparable to what a skilled human programmer would have written and we have successfully used it to type-check a series of small-scale examples. McTT provides a fully verified kernel for a core MLTT with a full cumulative universe hierarchy. Every step in the compilation pipeline is verified except for the lexer and pretty-printer. As a result, McTT serves both as a framework to explore the meta-theory of advanced type theories and to investigate optimizations of and extensions to the type-checking kernel.",
+  "is_oa": true,
+  "key": "doi:10.1145/3747511",
+  "paper_id": "8108f60ef0aa",
+  "discovered_at": "2026-12-07T23:20:35.462597+00:00"
+}

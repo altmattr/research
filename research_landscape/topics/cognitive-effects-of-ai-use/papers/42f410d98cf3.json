@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7239432626",
+  "openalex_id": "W7239432626",
+  "title": "Computer Science and Engineering Students’ Acceptance of Generative AI for Programming: An Extended Technology Acceptance Model with Trust and Risk Perceptions",
+  "authors": [
+    "Yasin Yalçın",
+    "Rukiye Akinci Hazir",
+    "Beyza Sena Salman",
+    "Eda Bakır-Yalçın"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-24",
+  "venue": "ACM Transactions on Computing Education",
+  "doi": "10.1145/3864450",
+  "url": "https://doi.org/10.1145/3864450",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3864450?download=true",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3864450?download=true",
+    "https://doi.org/10.1145/3864450"
+  ],
+  "abstract": "This study investigated factors associated with computer science and engineering students’ acceptance of generative AI tools (e.g., ChatGPT, Claude, GitHub Copilot, Google Gemini) for programming tasks by extending the Technology Acceptance Model 2 (TAM2) with trust and perceived risk constructs. Using structural equation modeling with data from 304 undergraduate students across five universities in Turkey, the study examined the direct and indirect within-model associations of perceived usefulness, perceived ease of use, subjective norms, image, TAM2 cognitive instrumental determinants (job relevance, output quality, results demonstrability), trust, and perceived risk with behavioral intention. The proposed model accounted for 51.6% of the variance in perceived usefulness and 45.9% in behavioral intention. Results revealed that perceived usefulness was the strongest direct predictor of behavioral intention, while perceived ease of use exhibited the largest total association with behavioral intention among exogenous variables through both direct and indirect pathways. Subjective norms significantly predicted perceived usefulness but were associated with behavioral intention only indirectly, a pattern consistent with an internalization rather than a compliance mechanism. Trust was not significantly associated with perceived risk. Perceived risk was negatively associated with perceived usefulness and was associated with behavioral intention only indirectly, through perceived usefulness. Notably, image and TAM2’s cognitive instrumental determinants (job relevance, output quality, results demonstrability) and trust did not significantly predict perceived usefulness, suggesting that traditional cognitive evaluation pathways may not transfer to non-deterministic AI technologies in educational contexts. These findings point to a risk-dominant acceptance pattern among technically literate students, in which higher risk perceptions are associated with lower perceived usefulness while trust shows no significant association with either usefulness or risk. Practical implications for educators, tool developers, and institutions seeking to support effective and responsible generative AI integration in programming education are discussed.",
+  "is_oa": true,
+  "key": "doi:10.1145/3864450",
+  "paper_id": "42f410d98cf3",
+  "discovered_at": "2026-12-07T07:08:23.414813+00:00",
+  "updated_at": "2026-12-07T07:28:21.558412+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

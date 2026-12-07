@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4321184887",
+  "openalex_id": "W4321184887",
+  "title": "Compiling Discrete Probabilistic Programs for Vectorized Exact Inference",
+  "authors": [
+    "Jingwen Pan",
+    "Amir Shaikhha"
+  ],
+  "year": 2023,
+  "published_date": "2023-02-17",
+  "venue": "ACM SIGPLAN International Conference on Compiler Construction (CC)",
+  "venue_id": "S7407086238",
+  "doi": "10.1145/3578360.3580258",
+  "url": "https://doi.org/10.1145/3578360.3580258",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3578360.3580258",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3578360.3580258",
+    "https://doi.org/10.1145/3578360.3580258"
+  ],
+  "abstract": "Probabilistic programming languages (PPLs) are essential for reasoning under uncertainty. Even though many real-world probabilistic programs involve discrete distributions, the state-of-the-art PPLs are suboptimal for a large class of tasks dealing with such distributions. In this paper, we propose BayesTensor, a tensor-based probabilistic programming framework. By generating tensor algebra code from probabilistic programs, BayesTensor takes advantage of the highly-tuned vectorized implementations of tensor processing frameworks. Our experiments show that BayesTensor outperforms the state-of-the-art frameworks in a variety of discrete probabilistic programs, inference over Bayesian Networks, and real-world probabilistic programs employed in data processing systems.",
+  "is_oa": true,
+  "key": "doi:10.1145/3578360.3580258",
+  "paper_id": "3facc89f0b6d",
+  "discovered_at": "2026-12-07T23:20:35.406444+00:00"
+}

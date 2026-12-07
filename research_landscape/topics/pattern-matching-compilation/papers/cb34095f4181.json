@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2167571567",
+  "openalex_id": "W2167571567",
+  "title": "Space profiling for parallel functional programs",
+  "authors": [
+    "Daniel Spoonhower",
+    "Guy E. Blelloch",
+    "Robert W. Harper",
+    "Phillip B. Gibbons"
+  ],
+  "year": 2010,
+  "published_date": "2010-09-03",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796810000146",
+  "url": "https://doi.org/10.1017/s0956796810000146",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/31C0C87A456BBE21B5FCFEA19F600EF7/S0956796810000146a.pdf/div-class-title-space-profiling-for-parallel-functional-programs-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/31C0C87A456BBE21B5FCFEA19F600EF7/S0956796810000146a.pdf/div-class-title-space-profiling-for-parallel-functional-programs-div.pdf",
+    "https://doi.org/10.1017/s0956796810000146"
+  ],
+  "abstract": "We present a semantic space profiler for parallel functional programs. Building on previous work in sequential profiling, our tools help programmers to relate runtime resource use back to program source code. Unlike many profiling tools, our profiler is based on a cost semantics. This provides a means to reason about performance without requiring a detailed understanding of the compiler or runtime system. It also provides a specification for language implementers. This is critical in that it enables us to separate cleanly the performance of the application from that of the language implementation. Some aspects of the implementation can have significant effects on performance. Our cost semantics enables programmers to understand the impact of different scheduling policies while hiding many of the details of their implementations. We show applications where the choice of scheduling policy has asymptotic effects on space use. We explain these use patterns through a demonstration of our tools. We also validate our methodology by observing similar performance in our implementation of a parallel extension of Standard ML.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796810000146",
+  "paper_id": "cb34095f4181",
+  "discovered_at": "2026-12-07T23:20:35.434768+00:00"
+}

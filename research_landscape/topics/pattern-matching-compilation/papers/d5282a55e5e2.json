@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2775538878",
+  "openalex_id": "W2775538878",
+  "title": "Efficient parsing with parser combinators",
+  "authors": [
+    "Jan Kurš",
+    "Jan Vraný",
+    "Mohammad Ghafari",
+    "Mircea Filip Lungu",
+    "Oscar Marius Nierstrasz"
+  ],
+  "year": 2017,
+  "published_date": "2017-12-08",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2017.12.001",
+  "url": "https://doi.org/10.1016/j.scico.2017.12.001",
+  "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0167642317302654",
+  "source_urls": [
+    "https://research.rug.nl/en/publications/b4f0ef06-d940-45f3-aa36-74963e3d5fb8",
+    "https://boris.unibe.ch/113129/",
+    "https://doi.org/10.7892/boris.113129",
+    "https://www.sciencedirect.com/science/article/am/pii/S0167642317302654",
+    "https://doi.org/10.1016/j.scico.2017.12.001"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2017.12.001",
+  "paper_id": "d5282a55e5e2",
+  "discovered_at": "2026-12-07T23:20:35.446489+00:00"
+}

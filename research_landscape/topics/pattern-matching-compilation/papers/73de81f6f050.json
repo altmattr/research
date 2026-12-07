@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1727820016",
+  "openalex_id": "W1727820016",
+  "title": "Composition of functions with accumulating parameters",
+  "authors": [
+    "Janis Voigtländer",
+    "Armin Kühnemann"
+  ],
+  "year": 2004,
+  "published_date": "2004-04-14",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796803004933",
+  "url": "https://doi.org/10.1017/s0956796803004933",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D79D8E3BBE66826BEE0B1DDB14FED8B5/S0956796803004933a.pdf/div-class-title-composition-of-functions-with-accumulating-parameters-div.pdf",
+  "source_urls": [
+    "http://hdl.handle.net/10068/150637",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D79D8E3BBE66826BEE0B1DDB14FED8B5/S0956796803004933a.pdf/div-class-title-composition-of-functions-with-accumulating-parameters-div.pdf",
+    "https://doi.org/10.1017/s0956796803004933"
+  ],
+  "abstract": "Many functional programs with accumulating parameters are contained in the class of macro tree transducers. We present a program transformation technique that can be used to solve the efficiency problems due to creation and consumption of intermediate data structures in compositions of such functions, where classical deforestation techniques fail. To do so, given two macro tree transducers under appropriate restrictions, we construct a single macro tree transducer that implements the composition of the two original ones. The imposed restrictions are more liberal than those in the literature on macro tree transducer composition, thus generalising previous results.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796803004933",
+  "paper_id": "73de81f6f050",
+  "discovered_at": "2026-12-07T23:20:35.419346+00:00"
+}

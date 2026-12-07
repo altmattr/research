@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W7225728294",
+  "openalex_id": "W7225728294",
+  "title": "From potential to practice: A critical realist exploration of GenAI use in Australian early childhood education and care",
+  "authors": [
+    "Ali Tehrani",
+    "Parian Madanipour",
+    "Caroline Cohrssen",
+    "Frada V. Burstein",
+    "Emma Forsyth"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-10",
+  "venue": "Computers & Education",
+  "doi": "10.1016/j.compedu.2026.105791",
+  "url": "https://doi.org/10.1016/j.compedu.2026.105791",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0360131526002319/pdf",
+  "source_urls": [
+    "https://rune.une.edu.au/bitstreams/a8ccff1c-bbbc-4a1f-854c-76f6f88ebf24/download",
+    "https://hdl.handle.net/1959.11/75474",
+    "https://www.sciencedirect.com/science/article/pii/S0360131526002319/pdf",
+    "https://doi.org/10.1016/j.compedu.2026.105791"
+  ],
+  "abstract": "The rapid uptake of Generative Artificial Intelligence (GenAI) tools has driven significant change across the education sector. Despite this, empirical understanding of how early childhood education and care (ECEC) educators use GenAI in their professional practice remains limited. This pioneering study used the Context-Mechanism-Outcomes (CMO) schema as an organising framework to explore how Australian ECEC educators use GenAI tools, including the Contexts in which they are used, the Mechanisms of use, and the associated Outcomes. Using an online qualitative survey of 75 participants across Australia, guided by critical realism and abductive reasoning, this exploratory study shows that GenAI users outnumbered non-users in this sample, and four distinct, plausible explanatory use patterns emerged. Further, the identified Mechanisms reveal that educators’ use of GenAI tools for non-contact work activity domains is associated with benefits and constraints, and with some tensions in the Outcomes. In light of these findings, our study highlights the need for sector-specific policy development, professional guidance, and further research to support educators’ informed use of GenAI.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.compedu.2026.105791",
+  "paper_id": "7fe823d7eeb9",
+  "discovered_at": "2026-12-07T07:10:23.273534+00:00",
+  "updated_at": "2026-12-07T07:12:11.614614+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

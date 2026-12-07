@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1987823535",
+  "openalex_id": "W1987823535",
+  "title": "Generation of LR parsers by partial evaluation",
+  "authors": [
+    "Michael Sperber",
+    "Peter J. Thiemann"
+  ],
+  "year": 2000,
+  "published_date": "2000-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/349214.349219",
+  "url": "https://doi.org/10.1145/349214.349219",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/349214.349219",
+  "source_urls": [
+    "https://freidok.uni-freiburg.de/data/34961",
+    "https://dl.acm.org/doi/pdf/10.1145/349214.349219",
+    "https://doi.org/10.1145/349214.349219"
+  ],
+  "abstract": "The combination of modern programming languages and partial evaluation yields new approaches to old problems. In particular, the combination of functional programming and partial evaluation can turn a general parser into a parser generator. We use an inherently functional approach to implement general LR(k) parsers and specialize them with respect to the input grammars using offline partial evaluation. The functional specification of LR parsing yields a concise implementation of the algorithms themselves. Furthermore, we demonstrate the elegance of the functional approach by incorporating on-the-fly attribute evaluation for S-attributed grammars and two schemes for error recovery, which lend themselves to natural and elegant implementation. The parser require only minor changes to achieve good specialization results. The generated parsers have production quality and match those produced by traditional parser generators in sped and compactness",
+  "is_oa": true,
+  "key": "doi:10.1145/349214.349219",
+  "paper_id": "64919647e233",
+  "discovered_at": "2026-12-07T23:20:35.445472+00:00"
+}

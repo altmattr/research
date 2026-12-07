@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4236262624",
+  "openalex_id": "W4236262624",
+  "title": "Code generation in a machine-independent compiler",
+  "authors": [
+    "R. G. G. Cattell",
+    "Joseph M. Newcomer",
+    "Bruce W. Leverett"
+  ],
+  "year": 1979,
+  "published_date": "1979-08-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/872732.806955",
+  "url": "https://doi.org/10.1145/872732.806955",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/872732.806955",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/872732.806955",
+    "https://doi.org/10.1145/872732.806955"
+  ],
+  "abstract": "This paper presents some code generation issues in the context of the PQCC Production-Quality Compiler-Compiler project [8]. The approach taken is unusual in several ways. The machine-dependent information for selection of code sequences, register assignments, etc., has been separated throughout, in tabular form, from the machine-independent algorithms. This not only greatly simplifies the development of code generators for new machines or languages, but paves the way for automatic generation of these tables from formal machine descriptions such as ISP [1]. A parse-tree-like internal program representation is used, facilitating the use of context and data dependency information about expressions. The code generation process has been broken into several phases. This leads to simplification and better understanding of the code generation process, and also allows important improvements in the quality of generated code. The algorithms for preliminary determination of addressing modes, allocation of registers and other locations, and the code selection case analysis are discussed. The algorithms described in the paper are being implemented and used in the PQCC compiler.",
+  "is_oa": true,
+  "key": "doi:10.1145/872732.806955",
+  "paper_id": "faeb7fdd8e0f",
+  "discovered_at": "2026-12-07T23:20:35.402379+00:00",
+  "arxiv_id": ""
+}

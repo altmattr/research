@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4379410859",
+  "openalex_id": "W4379410859",
+  "title": "First-Class Data Types in Shallow Embedded Domain-Specific Languages using Metaprogramming",
+  "authors": [
+    "Mart Lubbers",
+    "Pieter Koopman",
+    "Rinus Plasmeijer"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-31",
+  "venue": "Implementation and Application of Functional Languages",
+  "venue_id": "S4306418865",
+  "doi": "10.1145/3587216.3587219",
+  "url": "https://doi.org/10.1145/3587216.3587219",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3587216.3587219",
+  "source_urls": [
+    "https://repository.ubn.ru.nl//bitstream/handle/2066/294791/294791.pdf",
+    "https://hdl.handle.net/2066/294791",
+    "https://dl.acm.org/doi/pdf/10.1145/3587216.3587219",
+    "https://doi.org/10.1145/3587216.3587219"
+  ],
+  "abstract": "Functional programming languages are excellent for hosting embedded domain specific languages (eDSLs) because of their rich type systems, minimal syntax, and referential transparency. However, data types defined in the host language are not automatically available in the embedded language. To do so, all the operations on the data type must be ported to the eDSL resulting in a lot of boilerplate. This paper shows that by using metaprogramming, all first-order user-defined data types can be automatically made first class in shallow embedded DSLs. We show this by providing an implementation in Template Haskell for a typical DSL with two different semantics. Furthermore, we show that by utilising quasiquotation, there is hardly any burden on the syntax. Finally, the paper also serves as a gentle introduction to Template Haskell.",
+  "is_oa": true,
+  "key": "doi:10.1145/3587216.3587219",
+  "paper_id": "cb723de3e66d",
+  "discovered_at": "2026-12-07T23:20:35.475354+00:00"
+}

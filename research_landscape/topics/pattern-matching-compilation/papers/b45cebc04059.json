@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2155896054",
+  "openalex_id": "W2155896054",
+  "title": "Declarative peephole optimization using string pattern matching",
+  "authors": [
+    "Diomidis D. Spinellis"
+  ],
+  "year": 1999,
+  "published_date": "1999-02-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/307903.307921",
+  "url": "https://doi.org/10.1145/307903.307921",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/307903.307921",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/307903.307921",
+    "https://doi.org/10.1145/307903.307921"
+  ],
+  "abstract": "Peephole optimisation as a last step of a compilation sequence capitalises on significant opportunities for removing low level code slackness left over by the code generation process. We have designed a peephole optimiser that operates using a declarative specification of the optimisations to be performed. The optimiser's implementation is based on string pattern matching using regular expressions. We used this approach to prototype an optimiser to convert target machine instruction sequences containing conditional execution of instructions inside loop bodies into code that adaptively executes the optimum branch instructions according to the program's branch behaviour.",
+  "is_oa": true,
+  "key": "doi:10.1145/307903.307921",
+  "paper_id": "b45cebc04059",
+  "discovered_at": "2026-12-07T23:20:35.493441+00:00"
+}

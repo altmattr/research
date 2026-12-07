@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7225000325",
+  "openalex_id": "W7225000325",
+  "title": "Human tutoring, generative AI tutoring and independent internet search: A randomised between‐subjects experiment on students' responses to academic challenge",
+  "authors": [
+    "Megan Ennion",
+    "Ros McLellan"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-13",
+  "venue": "British Journal of Educational Technology",
+  "doi": "10.1111/bjet.70100",
+  "url": "https://doi.org/10.1111/bjet.70100",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.70100",
+  "source_urls": [
+    "https://www.repository.cam.ac.uk/handle/1810/410282",
+    "https://doi.org/10.17863/cam.136437",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.70100",
+    "https://doi.org/10.1111/bjet.70100"
+  ],
+  "abstract": "Generative artificial intelligence (AI) is increasingly available as a source of interactive academic support, raising questions about how it shapes learning. Research has focused on performance outcomes, with less attention to learners' behavioural and affective responses to academic challenge, even though productive engagement with challenge supports deeper learning. In this randomised between‐subjects experiment, students aged 16–18 at an English sixth‐form college worked on two sections of challenging mathematics questions with one of three forms of support: one‐to‐one human tutoring, a GenAI tutor or unguided internet search. Measures included self‐reported effort and perceived difficulty, questions attempted, post‐task stress and subsequent challenge‐seeking. Support condition was associated with different response patterns. Students using the GenAI tutor reported higher effort and perceived difficulty than those receiving human tutoring by the second section. Descriptively, post‐task responses showed a lower proportion of stressed responses under GenAI tutoring than internet search. Human tutoring showed the lowest perceived difficulty and highest number of attempts in both sections, although significant pairwise differences varied by section. It also showed descriptively the lowest proportion of stressed responses. Challenge‐seeking did not differ by condition and was instead strongly associated with trait challenge‐seeking. The findings suggest that the GenAI tutor used in this study offered a form of support distinct from both human tutoring and unguided internet search, with potential value during independent practice rather than as a replacement for human teaching. They demonstrate the importance of evaluating AI‐supported learning beyond performance outcomes and through behavioural and affective responses to difficulty. Practitioner notes What is already known about this topic Productive struggle with challenging tasks is important for learning, but its benefits depend on how learners respond when difficulty is encountered. Human tutors can support productive responses to challenge through scaffolding and co‐regulation, helping learners manage effort, difficulty and emotional responses. Generative AI tools are increasingly used by students during independent study, but much existing research has focused on performance outcomes rather than learning processes or learner behaviour. What this paper adds This study provides experimental evidence comparing a human tutor, a generative AI tutor and independent internet search in how students respond behaviourally and affectively to academic challenge. Working with the GenAI tutor was associated with higher reported effort than human tutoring in the second task section, alongside higher perceived difficulty. Post‐task responses also showed a descriptively lower proportion of stressed responses than under unguided internet search. By contrast, human tutoring was associated with the highest number of attempts in both sections, lower perceived difficulty and descriptively the lowest proportion of stressed responses, indicating a distinct and more supportive role when students encounter difficulty. Findings suggest that different forms of support may shape how students experience and work through challenge, while subsequent challenge‐seeking was more closely associated with students' pre‐existing dispositions. Implications for practice and/or policy Support choices shape learners' engagement with difficulty and should therefore be treated as pedagogical decisions rather than neutral sources of help. The pattern observed with Khanmigo Lite suggests that GenAI tutor support may help sustain engagement during challenging academic work without resolving difficulty. The GenAI tutor examined here may offer a more supportive alternative to unguided internet search during independent practice, although designs and capabilities vary and evolve. Such tools should supplement rather than replace human teaching, with educators supporting learning and addressing unresolved difficulty. Evaluations of AI‐supported learning should attend to learners' behavioural and affective responses to challenge, rather than focusing solely on end products or task completion.",
+  "is_oa": true,
+  "key": "doi:10.1111/bjet.70100",
+  "paper_id": "05ee696f88f4",
+  "discovered_at": "2026-12-07T07:10:23.271720+00:00",
+  "updated_at": "2026-12-07T07:29:28.595365+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

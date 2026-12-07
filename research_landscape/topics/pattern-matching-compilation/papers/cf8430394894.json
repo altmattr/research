@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2069811640",
+  "openalex_id": "W2069811640",
+  "title": "Post-compilation optimization for multiple gains with pattern matching",
+  "authors": [
+    "Rajeev Kumar",
+    "Amit Kumar Gupta",
+    "B. S. Pankaj",
+    "Mrinmoy Ghosh",
+    "P. P. Chakrabarti"
+  ],
+  "year": 2005,
+  "published_date": "2005-12-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/1117303.1117306",
+  "url": "https://doi.org/10.1145/1117303.1117306",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Many existing retargetable compilers for ASIPs and domain-specific processors generate low quality code since the compiler is not able to fully utilize the intricacies of ISA of these processors. Hence, there is a need to further optimize the code produced by these compilers. In this paper, we introduce a new post-compilation optimization technique which is based on finding repeating instruction patterns in generated code and replacing them with their optimized equivalents. The instruction patterns to be found are represented by finite state machines which allow encapsulation of multiple patterns in just one representation, and instructions in a pattern to be not necessarily lexically adjacent. We also present a conflict resolution algorithm to select an optimization whenever a set of instructions fall under two or more different patterns of which only one can be applied on the basis of code size, cycle count or switching activity improvement. We tested this technique on the compiled binaries of ARM and Intel processors for code size improvement. We discuss the possible applications of this strategy in design space exploration (DSE) of embedded processors.",
+  "is_oa": false,
+  "key": "doi:10.1145/1117303.1117306",
+  "paper_id": "cf8430394894",
+  "discovered_at": "2026-12-07T23:20:35.490505+00:00"
+}

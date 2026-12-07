@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2108703110",
+  "openalex_id": "W2108703110",
+  "title": "Modular development of certified program verifiers with a proof assistant,",
+  "authors": [
+    "Adam J. Chlipala"
+  ],
+  "year": 2008,
+  "published_date": "2008-08-15",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796808006904",
+  "url": "https://doi.org/10.1017/s0956796808006904",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/90ECD60D060DCCEBC81521A36FC565A0/S0956796808006904a.pdf/div-class-title-modular-development-of-certified-program-verifiers-with-a-proof-assistant-a-href-fn001-ref-type-fn-span-class-sup-1-span-a-a-href-fn002-ref-type-fn-span-class-sup-2-span-a-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/90ECD60D060DCCEBC81521A36FC565A0/S0956796808006904a.pdf/div-class-title-modular-development-of-certified-program-verifiers-with-a-proof-assistant-a-href-fn001-ref-type-fn-span-class-sup-1-span-a-a-href-fn002-ref-type-fn-span-class-sup-2-span-a-div.pdf",
+    "https://doi.org/10.1017/s0956796808006904"
+  ],
+  "abstract": "We report on an experience using the Coq proof assistant to develop a program verification tool with a machine-checked proof of full correctness. The verifier is able to prove memory safety of x86 machine code programs compiled from code that uses algebraic datatypes. The tool's soundness theorem is expressed in terms of the bit-level semantics of x86 programs, so its correctness depends on very few assumptions. We take advantage of Coq's support for programming with dependent types and modules in the structure of the development. The approach is based on developing a library of reusable functors for transforming a verifier at one level of abstraction into a verifier at a lower level. Using this library, it is possible to prototype a verifier based on a new type system with a minimal amount of work, while obtaining a very strong soundness theorem about the final product.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796808006904",
+  "paper_id": "5f0400931a69",
+  "discovered_at": "2026-12-07T23:20:35.429429+00:00"
+}

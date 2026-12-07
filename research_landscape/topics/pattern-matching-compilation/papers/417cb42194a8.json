@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W4293812919",
+  "openalex_id": "W4293812919",
+  "title": "Monadic compiler calculation (functional pearl)",
+  "authors": [
+    "Patrick Bahr",
+    "Graham Hutton"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3547624",
+  "url": "https://doi.org/10.1145/3547624",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3547624",
+  "source_urls": [
+    "https://nottingham-repository.worktribe.com/file/10638695/1/Monadic%20compiler%20calculation%20%28functional%20pearl%29",
+    "https://nottingham-repository.worktribe.com/output/10638695",
+    "https://pure.itu.dk/portal/da/publications/31885823-95cc-4b43-af63-52694ba86668",
+    "https://nottingham-repository.worktribe.com/output/9090554",
+    "https://dl.acm.org/doi/pdf/10.1145/3547624",
+    "https://doi.org/10.1145/3547624"
+  ],
+  "abstract": "Bahr and Hutton recently developed a new approach to calculating correct compilers directly from specifications of their correctness. However, the methodology only considers converging behaviour of the source language, which means that the compiler could potentially produce arbitrary, erroneous code for source programs that diverge. In this article, we show how the methodology can naturally be extended to support the calculation of compilers that address both convergent and divergent behaviour simultaneously, without the need for separate reasoning for each aspect. Our approach is based on the use of the partiality monad to make divergence explicit, together with the use of strong bisimilarity to support equational-style calculations, but also generalises to other forms of effect by changing the underlying monad.",
+  "is_oa": true,
+  "key": "doi:10.1145/3547624",
+  "paper_id": "417cb42194a8",
+  "discovered_at": "2026-12-07T23:20:35.404331+00:00"
+}

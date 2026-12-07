@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2126001891",
+  "openalex_id": "W2126001891",
+  "title": "Counter-example complete verification for higher-order functions",
+  "authors": [
+    "Nicolas Voirol",
+    "Etienne Kneuss",
+    "Viktor Kunčak"
+  ],
+  "year": 2015,
+  "published_date": "2015-06-13",
+  "venue": "Symposium on Scala",
+  "venue_id": "S4306420996",
+  "doi": "10.1145/2774975.2774978",
+  "url": "https://doi.org/10.1145/2774975.2774978",
+  "pdf_url": "https://infoscience.epfl.ch/bitstreams/abf1c478-5619-457c-acdd-39c314bc2f4d/download",
+  "source_urls": [
+    "https://infoscience.epfl.ch/bitstreams/abf1c478-5619-457c-acdd-39c314bc2f4d/download",
+    "http://infoscience.epfl.ch/record/207420",
+    "https://infoscience.epfl.ch/handle/20.500.14299/113308"
+  ],
+  "abstract": "We present a verification procedure for pure higher-order functional Scala programs with parametric types. We show that our procedure is sound for proofs, as well as sound and complete for counter-examples. The procedure reduces the analysis of higher-order programs to checking satisfiability of a sequence of quantifier-free formulas over theories such as algebraic data types, integer linear arithmetic, and uninterpreted function symbols, thus enabling the use of efficient satisfiability modulo theory (SMT) solvers. Our solution supports arbitrary function types and arbitrarily nested anonymous functions (which can be stored in data structures, passed as arguments, returned, and applied). Among the contributions of this work is supporting even those cases when anonymous functions cannot be statically traced back to their definition, ensuring completeness of the approach for finding counter-examples. We provide a proof of soundness and counter-example completeness for our system as well as initial evaluation in the Leon verifier.",
+  "is_oa": true,
+  "key": "doi:10.1145/2774975.2774978",
+  "paper_id": "063bb240cd27",
+  "discovered_at": "2026-12-07T23:20:35.465038+00:00"
+}

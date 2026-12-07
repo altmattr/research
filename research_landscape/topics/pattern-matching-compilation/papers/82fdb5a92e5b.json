@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W1988006811",
+  "openalex_id": "W1988006811",
+  "title": "Pattern matching for the masses using custom notations",
+  "authors": [
+    "Nic Volanschi"
+  ],
+  "year": 2011,
+  "published_date": "2011-12-27",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2011.12.002",
+  "url": "https://doi.org/10.1016/j.scico.2011.12.002",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642311002243/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642311002243/pdf",
+    "https://doi.org/10.1016/j.scico.2011.12.002"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2011.12.002",
+  "paper_id": "82fdb5a92e5b",
+  "discovered_at": "2026-12-07T23:20:35.449527+00:00"
+}

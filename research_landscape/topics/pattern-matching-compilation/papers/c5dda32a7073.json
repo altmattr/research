@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W7215050917",
+  "openalex_id": "W7215050917",
+  "title": "Programming with Composable Recursive Patterns and Transformations",
+  "authors": [
+    "Luyu Cheng",
+    "Florent Ferrari",
+    "Michael D. Adams",
+    "Lionel Parreaux"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-01",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3839500",
+  "url": "https://doi.org/10.1145/3839500",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3839500?download=true",
+  "source_urls": [
+    "http://repository.hkust.edu.hk/ir/Record/1783.1-175245",
+    "https://dl.acm.org/doi/pdf/10.1145/3839500?download=true",
+    "https://doi.org/10.1145/3839500"
+  ],
+  "abstract": "Processing data using traditional pattern matching syntax and direct recursive functions is straightforward but becomes awkward in ambiguous (i.e., nondeterministic) cases: when programmers wish to avoid backtracking, they often end up having to write complicated code that sacrifices clarity and modularity. However, when the tree language being matched is regular, better solutions are possible. This paper presents composable recursive patterns and transformations (CRPTs), a new programming language feature designed to tackle this problem. CRPTs resemble and act like recursive type definitions in a structurally typed language, which can be composed seamlessly and used to type-check programs, but they also have a runtime component: they are compiled into backtracking-free code that recognizes and transforms their input in linear time. They serve both to validate existing data—for example, when checking structured JSON input against a CRPT that acts as a data schema—and to transform data in a type-safe and efficient manner. We formalize the dynamic semantics of CRPTs, a static type system for them, and a translation into efficient code that executes in time linear in the size of the input and polynomial in the size of the pattern. We also demonstrate the practicality of CRPTs with an implementation in the MLscript programming language, which we evaluate against comparable existing approaches on several examples.",
+  "is_oa": true,
+  "key": "doi:10.1145/3839500",
+  "paper_id": "c5dda32a7073",
+  "discovered_at": "2026-12-07T23:20:35.450999+00:00"
+}

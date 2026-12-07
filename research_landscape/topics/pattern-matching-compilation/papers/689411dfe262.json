@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W1969031936",
+  "openalex_id": "W1969031936",
+  "title": "Compiler techniques for code compaction",
+  "authors": [
+    "Saumya Debray",
+    "William Evans",
+    "Robert Muth",
+    "Bjorn De Sutter"
+  ],
+  "year": 2000,
+  "published_date": "2000-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/349214.349233",
+  "url": "https://doi.org/10.1145/349214.349233",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/349214.349233",
+  "source_urls": [
+    "http://hdl.handle.net/1854/LU-172557",
+    "https://dl.acm.org/doi/pdf/10.1145/349214.349233",
+    "https://doi.org/10.1145/349214.349233"
+  ],
+  "abstract": "In recent years there has been an increasing trend toward the incorpor ation of computers into a variety of devices where the amount of memory available is limited. This makes it desirable to try to reduce the size of applications where possible. This article explores the use of compiler techniques to accomplish code compaction to yield smaller executables. The main contribution of this article is to show that careful, aggressive, interprocedural optimization, together with procedural abstraction of repeated code fragments, can yield significantly better reductions in code size than previous approaches, which have generally focused on abstraction of repeated instruction sequences. We also show how “equivalent” code fragments can be detected and factored out using conventional compiler techniques, and without having to resort to purely linear treatments of code sequences as in suffix-tree-based approaches, thereby setting up a framework for code compaction that can be more flexible in its treatment of what code fragments are considered equivalent. Our ideas have been implemented in the form of a binary-rewriting tool that reduces the size of executables by about 30% on the average.",
+  "is_oa": true,
+  "key": "doi:10.1145/349214.349233",
+  "paper_id": "689411dfe262",
+  "discovered_at": "2026-12-07T23:20:35.400172+00:00",
+  "arxiv_id": ""
+}

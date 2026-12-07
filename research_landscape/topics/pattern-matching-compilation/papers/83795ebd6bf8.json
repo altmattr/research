@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2081811462",
+  "openalex_id": "W2081811462",
+  "title": "Circular expressions: elimination of static environments",
+  "authors": [
+    "Ravi Sethi"
+  ],
+  "year": 1982,
+  "published_date": "1982-05-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/0167-6423(82)90015-6",
+  "url": "https://doi.org/10.1016/0167-6423(82)90015-6",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/0167642382900156/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/0167642382900156/pdf",
+    "https://doi.org/10.1016/0167-6423(82)90015-6"
+  ],
+  "abstract": "Consider the connection between denotational semantics for a language with goto statements and flow diagrams for programs in such a language. The main point of interest is that the denotational semantics uses a recursively defined environment to give the meaning of labels, while a flow diagram merely has a jump to the appropriate program point. A simple reduction called “indirection elimination” strips away the environment from the denotational semantics and extracts an expression with cycles that is very close to the flow diagram of a program. The same idea applies to associating bodies with recursive procedures, or to any construct whose semantics is not wedded to the syntax. In addition to being a useful data structure and conceptual device, expressions with cycles are well defined mathematical objects—their semantics can be given by unfolding them into infinite structures that have been well studied. The practicality of the elimination of environments has been tested by constructing a trial implementation, which serves as the front end of a semantics directed compiler generator. The implementation takes a denotational semantics of a language and constructs a “black box” that maps programs in the language into an intermediate representation. The intermediate representation is a circular expression.",
+  "is_oa": true,
+  "key": "doi:10.1016/0167-6423(82)90015-6",
+  "paper_id": "83795ebd6bf8",
+  "discovered_at": "2026-12-07T23:20:35.519195+00:00"
+}

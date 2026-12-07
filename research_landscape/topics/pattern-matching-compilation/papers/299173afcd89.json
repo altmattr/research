@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1982534263",
+  "openalex_id": "W1982534263",
+  "title": "Domain specific language implementation via compile-time meta-programming",
+  "authors": [
+    "Laurence Tratt"
+  ],
+  "year": 2008,
+  "published_date": "2008-10-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1391956.1391958",
+  "url": "https://doi.org/10.1145/1391956.1391958",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1391956.1391958",
+  "source_urls": [
+    "https://eprints.mdx.ac.uk/5920/1/Tratt-domain_specifci_language_implementation.pdf",
+    "https://kclpure.kcl.ac.uk/portal/en/publications/608378fb-561c-44eb-a3ec-faf5d4caf049",
+    "https://dl.acm.org/doi/pdf/10.1145/1391956.1391958",
+    "https://doi.org/10.1145/1391956.1391958"
+  ],
+  "abstract": "Domain specific languages (DSLs) are mini-languages that are increasingly seen as being a valuable tool for software developers and non-developers alike. DSLs must currently be created in an ad-hoc fashion, often leading to high development costs and implementations of variable quality. In this article, I show how expressive DSLs can be hygienically embedded in the Converge programming language using its compile-time meta-programming facility, the concept of DSL blocks, and specialised error reporting techniques. By making use of pre-existing facilities, and following a simple methodology, DSL implementation costs can be significantly reduced whilst leading to higher quality DSL implementations.",
+  "is_oa": true,
+  "key": "doi:10.1145/1391956.1391958",
+  "paper_id": "299173afcd89",
+  "discovered_at": "2026-12-07T23:20:35.404110+00:00"
+}

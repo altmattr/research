@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2020543669",
+  "openalex_id": "W2020543669",
+  "title": "A calculus with polymorphic and polyvariant flow types",
+  "authors": [
+    "J. B. Wells",
+    "Allyn Dimock",
+    "Robert Muller",
+    "Franklyn Albin Turbak"
+  ],
+  "year": 2002,
+  "published_date": "2002-05-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796801004245",
+  "url": "https://doi.org/10.1017/s0956796801004245",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5A4E09535BC9D305098BB062655407AB/S0956796801004245a.pdf/div-class-title-a-calculus-with-polymorphic-and-polyvariant-flow-types-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5A4E09535BC9D305098BB062655407AB/S0956796801004245a.pdf/div-class-title-a-calculus-with-polymorphic-and-polyvariant-flow-types-div.pdf",
+    "https://doi.org/10.1017/s0956796801004245"
+  ],
+  "abstract": "We present λ CIL, a typed λ-calculus which serves as the foundation for a typed intermediate language for optimizing compilers for higher-order polymorphic programming languages. The key innovation of λ CIL is a novel formulation of intersection and union types and flow labels on both terms and types. These flow types can encode polyvariant control and data flow information within a polymorphically typed program representation. Flow types can guide a compiler in generating customized data representations in a strongly typed setting. Since λ CIL enjoys confluence, standardization, and subject reduction properties, it is a valuable tool for reasoning about programs and program transformations.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796801004245",
+  "paper_id": "e06b6c83daa3",
+  "discovered_at": "2026-12-07T23:20:35.415178+00:00"
+}

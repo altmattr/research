@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2093914811",
+  "openalex_id": "W2093914811",
+  "title": "Hindley-milner elaboration in applicative style: functional pearl",
+  "authors": [
+    "François Pottier"
+  ],
+  "year": 2014,
+  "published_date": "2014-08-19",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2628136.2628145",
+  "url": "https://doi.org/10.1145/2628136.2628145",
+  "pdf_url": "https://inria.hal.science/hal-01081233/document",
+  "source_urls": [
+    "https://inria.hal.science/hal-01081233/document",
+    "https://inria.hal.science/hal-01081233"
+  ],
+  "abstract": "Type inference - the problem of determining whether a program is well-typed - is well-understood. In contrast, elaboration - the task of constructing an explicitly-typed representation of the program - seems to have received relatively little attention, even though, in a non-local type inference system, it is non-trivial. We show that the constraint-based presentation of Hindley-Milner type inference can be extended to deal with elaboration, while preserving its elegance. This involves introducing a new notion of \"constraint with a value\", which forms an applicative functor.",
+  "is_oa": true,
+  "key": "doi:10.1145/2628136.2628145",
+  "paper_id": "f5e958e6312a",
+  "discovered_at": "2026-12-07T23:20:35.526773+00:00"
+}

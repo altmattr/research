@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W4235680120",
+  "openalex_id": "W4235680120",
+  "title": "Optimizing pattern matching",
+  "authors": [
+    "Fabrice Le Fessant",
+    "Luc Maranget"
+  ],
+  "year": 2001,
+  "published_date": "2001-10-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/507669.507641",
+  "url": "https://doi.org/10.1145/507669.507641",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "We present improvements to the backtracking technique of pattern-matching compilation. Several optimizations are introduced, such as commutation of patterns, use of exhaustiveness information, and control flow optimization through the use of labeled static exceptions and context information. These optimizations have been integrated in the Objective-Caml compiler. They have shown good results in increasing the speed of pattern-matching intensive programs, without increasing final code size.",
+  "is_oa": false,
+  "key": "doi:10.1145/507669.507641",
+  "paper_id": "8bfe922244b9",
+  "discovered_at": "2026-12-07T23:20:35.486836+00:00"
+}

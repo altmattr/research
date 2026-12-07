@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3009773167",
+  "openalex_id": "W3009773167",
+  "title": "The design of an integrated support software system",
+  "authors": [
+    "Arra Avakian",
+    "Sam Haradhvala",
+    "Bruce Knobe"
+  ],
+  "year": 1982,
+  "published_date": "1982-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/872726.807005",
+  "url": "https://doi.org/10.1145/872726.807005",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/872726.807005",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/872726.807005",
+    "https://doi.org/10.1145/872726.807005"
+  ],
+  "abstract": "This paper describes some of the interesting features of a large integrated support software system. The system was built to support the development, on an IBM 370, of an extremely large Pascal program to be run on a network of Intel 8086 microprocessors. The Pascal program was composed of over 1500 separately compiled components containing over 1,000,000 lines of source code. About 200 technical people were involved in this activity. In a project of this magnitude, integration issues are of overriding importance. There must be all the type checking and managerial control associated with standard Pascal programs, but the Pascal solution of compiling the whole application as one unit is clearly unacceptable. Various pieces must be separately compiled.",
+  "is_oa": true,
+  "key": "doi:10.1145/872726.807005",
+  "paper_id": "25c236663e7a",
+  "discovered_at": "2026-12-07T23:20:35.415646+00:00"
+}

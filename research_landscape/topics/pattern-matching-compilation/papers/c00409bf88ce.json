@@ -1,0 +1,34 @@
+{
+  "source": "openalex",
+  "source_id": "W2705915567",
+  "openalex_id": "W2705915567",
+  "title": "Chaperone contracts for higher-order sessions",
+  "authors": [
+    "Hernán Melgratti",
+    "Luca Padovani"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3110279",
+  "url": "https://doi.org/10.1145/3110279",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110279&type=pdf",
+  "source_urls": [
+    "https://iris.unito.it/bitstream/2318/1643346/1/main.pdf",
+    "https://iris.unito.it/bitstream/2318/1643911/1/techreport.pdf",
+    "http://hdl.handle.net/11336/60327",
+    "http://hdl.handle.net/2318/1643346",
+    "http://hdl.handle.net/2318/1643911",
+    "https://hal.science/hal-01545695",
+    "https://hdl.handle.net/11585/997788",
+    "https://hdl.handle.net/11581/467821",
+    "https://dl.acm.org/ft_gateway.cfm?id=3110279&type=pdf",
+    "https://doi.org/10.1145/3110279"
+  ],
+  "abstract": "Contracts have proved to be an effective mechanism that helps developers in identifying those modules of a program that violate the contracts of the functions and objects they use. In recent years, sessions have established as a key mechanism for realizing inter-module communications in concurrent programs. Just like values flow into or out of a function or object, messages are sent on, and received from, a session endpoint. Unlike conventional functions and objects, however, the kind, direction, and properties of messages exchanged in a session may vary over time, as the session progresses. This feature of sessions calls for contracts that evolve along with the session they describe. In this work, we extend to sessions the notion of chaperone contract (roughly, a contract that applies to a mutable object) and investigate the ramifications of contract monitoring in a higher-order language that features sessions. We give a characterization of correct module, one that honors the contracts of the sessions it uses, and prove a blame theorem. Guided by the calculus, we describe a lightweight implementation of monitored sessions as an OCaml module with which programmers can benefit from static session type checking and dynamic contract monitoring using an off-the-shelf version of OCaml.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110279",
+  "paper_id": "c00409bf88ce",
+  "discovered_at": "2026-12-07T23:20:35.468835+00:00"
+}

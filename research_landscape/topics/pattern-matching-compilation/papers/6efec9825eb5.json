@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2412614833",
+  "openalex_id": "W2412614833",
+  "title": "Adtpp: lightweight efficient safe polymorphic algebraic data types for C",
+  "authors": [
+    "Lee Naish",
+    "Peter Schachte",
+    "Aleck M. MacNally"
+  ],
+  "year": 2016,
+  "published_date": "2016-05-13",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.2407",
+  "url": "https://doi.org/10.1002/spe.2407",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.2407",
+  "source_urls": [
+    "https://hdl.handle.net/11343/290779",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.2407",
+    "https://doi.org/10.1002/spe.2407"
+  ],
+  "abstract": "Summary Adtpp is an open‐source tool that adds support for algebraic data types (ADTs) to the C programming language. ADTs allow more precise description of program types and more robust handling of data structures than are directly supported by C. ADT definitions and other declarations are put in a file that is preprocessed by adtpp to produce a C header (‘.h’) file that can be included in C source files. The generated header file contains C type definitions, macros, and inline functions that support type‐safe construction, deconstruction, and pattern matching of ADT values while avoiding unsafe operations such as casts, and avoiding the risk of errors such as dereferencing NULL pointers and accessing inappropriate fields of unions. Values are represented efficiently, using techniques from the implementation of declarative languages. For many simple data types, the memory representation is identical to a direct implementation in C, with no loss of efficiency. For more complex types, the adtpp representation is more efficient than common C representations while preserving type safety and convenience. As an example, we present a new variation of 234‐trees that is very compact. Adtpp also supports parametric polymorphism such as defining a type ‘list of t’, where t can be any ADT, and generic functions such as length. However, polymorphic code is somewhat more verbose than for typical declarative languages, due to our reliance on the limited type checking available in C. Copyright © 2016 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.2407",
+  "paper_id": "6efec9825eb5",
+  "discovered_at": "2026-12-07T23:20:35.493659+00:00"
+}

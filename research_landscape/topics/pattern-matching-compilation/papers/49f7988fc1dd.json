@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2763230528",
+  "openalex_id": "W2763230528",
+  "title": "Reliable and automatic composition of language extensions to C: the ableC extensible language framework",
+  "authors": [
+    "Ted Kaminski",
+    "Lucas Kramer",
+    "Travis Carlson",
+    "Eric Van Wyk"
+  ],
+  "year": 2017,
+  "published_date": "2017-10-12",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3138224",
+  "url": "https://doi.org/10.1145/3138224",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3138224",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3138224",
+    "https://doi.org/10.1145/3138224"
+  ],
+  "abstract": "This paper describes an extensible language framework, ableC, that allows programmers to import new, domain-specific, independently-developed language features into their programming language, in this case C. Most importantly, this framework ensures that the language extensions will automatically compose to form a working translator that does not terminate abnormally. This is possible due to two modular analyses that extension developers can apply to their language extension to check its composability. Specifically, these ensure that the composed concrete syntax specification is non-ambiguous and the composed attribute grammar specifying the semantics is well-defined. This assurance and the expressiveness of the supported extensions is a distinguishing characteristic of the approach. The paper describes a number of techniques for specifying a host language, in this case C at the C11 standard, to make it more amenable to language extension. These include techniques that make additional extensions pass these modular analyses, refactorings of the host language to support a wider range of extensions, and the addition of semantic extension points to support, for example, operator overloading and non-local code transformations.",
+  "is_oa": true,
+  "key": "doi:10.1145/3138224",
+  "paper_id": "49f7988fc1dd",
+  "discovered_at": "2026-12-07T23:20:35.466297+00:00"
+}

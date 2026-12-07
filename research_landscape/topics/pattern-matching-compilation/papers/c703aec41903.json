@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W3137939336",
+  "openalex_id": "W3137939336",
+  "title": "Control requirements for the design of production system architectures",
+  "authors": [
+    "Michael D. Rychener"
+  ],
+  "year": 1977,
+  "published_date": "1977-08-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/872734.806930",
+  "url": "https://doi.org/10.1145/872734.806930",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/872734.806930",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/872734.806930",
+    "https://doi.org/10.1145/872734.806930"
+  ],
+  "abstract": "Programs in the artificial intelligence domain impose unusual requirements on control structures. Production systems are a control structure with promising attributes for building, generally intelligent systems with large knowledge bases. This paper presents examples to illustrate the unusual position taken by production systems on a number of control and pattern-matching issues. Examples are chosen to illustrate certain powerful features and to provide critical tests which might be used to evaluate the effectiveness of new designs.",
+  "is_oa": true,
+  "key": "doi:10.1145/872734.806930",
+  "paper_id": "c703aec41903",
+  "discovered_at": "2026-12-07T23:20:35.399055+00:00",
+  "arxiv_id": ""
+}

@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2885842896",
+  "openalex_id": "W2885842896",
+  "title": "Branching processes for QuickCheck generators",
+  "authors": [
+    "Agustín Mista",
+    "Alejandro Russo",
+    "John Hughes"
+  ],
+  "year": 2018,
+  "published_date": "2018-09-17",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/3242744.3242747",
+  "url": "https://doi.org/10.1145/3242744.3242747",
+  "pdf_url": "https://arxiv.org/pdf/1808.01520",
+  "source_urls": [
+    "https://arxiv.org/pdf/1808.01520",
+    "https://research.chalmers.se/publication/521905/file/521905_Fulltext.pdf",
+    "http://arxiv.org/abs/1808.01520",
+    "https://research.chalmers.se/en/publication/a096ad0d-8904-449f-8544-331b9c6cc62d"
+  ],
+  "abstract": "In QuickCheck (or, more generally, random testing), it is challenging to control random data generators' distributions---specially when it comes to user-defined algebraic data types (ADT). In this paper, we adapt results from an area of mathematics known as branching processes, and show how they help to analytically predict (at compile-time) the expected number of generated constructors, even in the presence of mutually recursive or composite ADTs. Using our probabilistic formulas, we design heuristics capable of automatically adjusting probabilities in order to synthesize generators which distributions are aligned with users' demands. We provide a Haskell implementation of our mechanism in a tool called DRaGeN and perform case studies with real-world applications. When generating random values, our synthesized QuickCheck generators show improvements in code coverage when compared with those automatically derived by state-of-the-art tools.",
+  "is_oa": true,
+  "key": "doi:10.1145/3242744.3242747",
+  "paper_id": "d887942a6958",
+  "discovered_at": "2026-12-07T23:20:35.428551+00:00"
+}

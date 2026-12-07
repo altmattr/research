@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W4415007665",
+  "openalex_id": "W4415007665",
+  "title": "Scaling Instruction-Selection Verification against Authoritative ISA Semantics",
+  "authors": [
+    "Michael McLoughlin",
+    "Ashley Sheng",
+    "Chris Fallin",
+    "Bryan Jeffery Parno",
+    "Fraser Brown",
+    "Alexa VanHattum"
+  ],
+  "year": 2025,
+  "published_date": "2025-10-09",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3764383",
+  "url": "https://doi.org/10.1145/3764383",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3764383",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3764383",
+    "https://doi.org/10.1145/3764383"
+  ],
+  "abstract": "Secure, performant execution of untrusted code—as promised by WebAssembly (Wasm)—requires correct compilation to native code that enforces a sandbox. Errors in instruction selection can undermine the sandbox’s guarantees, but prior verification work struggles to scale to the complexity of realistic industrial compilers. We present Arrival, an instruction-selection verifier for the Cranelift production Wasm-to-native compiler. Arrival enables end-to-end, high-assurance verification while reducing developer effort. Arrival (1) automatically reasons about chains of instruction-selection rules, thereby reducing the need for develop-er-supplied intermediate specifications, (2) introduces a lightweight, efficient method for reasoning about stateful instruction-selection rules, and (3) automatically derives high-assurance machine code specifications. Our work verifies nearly all AArch64 instruction-selection rules reachable from Wasm core. Furthermore, Arrival reduces the developer effort required: 60 % of all specifications benefit from our automation, thereby requiring 2.6 × fewer hand-written specifications than prior approaches. Arrival finds new bugs in Cranelift’s instruction selection, and it is viable for integration into production workflows.",
+  "is_oa": true,
+  "key": "doi:10.1145/3764383",
+  "paper_id": "1221087acf44",
+  "discovered_at": "2026-12-07T23:20:35.426075+00:00"
+}

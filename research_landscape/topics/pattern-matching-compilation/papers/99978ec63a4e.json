@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2055947235",
+  "openalex_id": "W2055947235",
+  "title": "Compiling embedded languages",
+  "authors": [
+    "Conal M. Elliott",
+    "Sigbjørn Finne",
+    "Oege de Moor"
+  ],
+  "year": 2003,
+  "published_date": "2003-05-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796802004574",
+  "url": "https://doi.org/10.1017/s0956796802004574",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4B0A7526CC16907F445CCF27277E9B9B/S0956796802004574a.pdf/div-class-title-compiling-embedded-languages-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4B0A7526CC16907F445CCF27277E9B9B/S0956796802004574a.pdf/div-class-title-compiling-embedded-languages-div.pdf",
+    "https://doi.org/10.1017/s0956796802004574"
+  ],
+  "abstract": "Functional languages are particularly well-suited to the interpretive implementations of Domain-Specific Embedded Languages (DSELs). We describe an implemented technique for producing optimizing compilers for DSELs, based on Kamin's idea of DSELs for program generation. The technique uses a data type of syntax for basic types, a set of smart constructors that perform rewriting over those types, some code motion transformations, and a back-end code generator. Domain-specific optimization results from chains of domain-independent rewrites on basic types. New DSELs are defined directly in terms of the basic syntactic types, plus host language functions and tuples. This definition style makes compilers easy to write and, in fact, almost identical to the simplest embedded interpreters. We illustrate this technique with a language Pan for the computationally intensive domain of image synthesis and manipulation.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796802004574",
+  "paper_id": "99978ec63a4e",
+  "discovered_at": "2026-12-07T23:20:35.401450+00:00"
+}

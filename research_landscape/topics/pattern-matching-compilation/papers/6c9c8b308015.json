@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2764337128",
+  "openalex_id": "W2764337128",
+  "title": "Squid: type-safe, hygienic, and reusable quasiquotes",
+  "authors": [
+    "Lionel Parreaux",
+    "Amir Shaikhha",
+    "Christoph E. Koch"
+  ],
+  "year": 2017,
+  "published_date": "2017-10-22",
+  "venue": "Symposium on Scala",
+  "venue_id": "S4306420996",
+  "doi": "10.1145/3136000.3136005",
+  "url": "https://doi.org/10.1145/3136000.3136005",
+  "pdf_url": "https://infoscience.epfl.ch/bitstreams/5d4f3d06-69cc-4765-b98e-87858ccc0d70/download",
+  "source_urls": [
+    "https://infoscience.epfl.ch/bitstreams/5d4f3d06-69cc-4765-b98e-87858ccc0d70/download",
+    "http://infoscience.epfl.ch/record/231700",
+    "http://www.scopus.com/record/display.url?eid=2-s2.0-85037111593&origin=inward"
+  ],
+  "abstract": "Quasiquotes have been shown to greatly simplify the task of metaprogramming. This is in part because they hide the data structures of the intermediate representation (IR), instead allowing metaprogrammers to use the concrete syntax of the language they manipulate. Scala has had \"syntactic\" quasiquotes for a long time, but still misses a statically-typed version like in MetaOCaml, Haskell and F#. This safer flavor of quasiquotes has been particularly useful for staging and domain-specific languages. In this paper we present Squid, a metaprogramming system for Scala that fills this gap. Squid quasiquotes are novel in three ways: they are the first statically-typed quasiquotes we know that allow code inspection (via pattern matching); they are implemented purely as a macro library, without modifications to the compiler; and they are reusable in the sense that they can manipulate different IRs. Adapting (or binding) a new IR to Squid is done simply by implementing a well-defined interface in the style of object algebras (i.e., tagless-final). We detail how Squid is implemented, leveraging the metaprogramming tools already offered by Scala, and show three application examples: the definition of a binding for a DSL in the style of LMS; a safe ANF conversion; and the introduction of type-safe, hygienic macros as an alternative to the current macro system.",
+  "is_oa": true,
+  "key": "doi:10.1145/3136000.3136005",
+  "paper_id": "6c9c8b308015",
+  "discovered_at": "2026-12-07T23:20:35.505460+00:00"
+}

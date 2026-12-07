@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4247627685",
+  "openalex_id": "W4247627685",
+  "title": "Partial evaluation of pattern matching in constraint logic programming languages",
+  "authors": [
+    "Donald A. Smith"
+  ],
+  "year": 1991,
+  "published_date": "1991-05-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/115866.115873",
+  "url": "https://doi.org/10.1145/115866.115873",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/115866.115873",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/115866.115873",
+    "https://doi.org/10.1145/115866.115873"
+  ],
+  "abstract": "A standard example in the literature on partial evalugram for matching against a set of pattern strings.",
+  "is_oa": true,
+  "key": "doi:10.1145/115866.115873",
+  "paper_id": "476f4729e309",
+  "discovered_at": "2026-12-07T23:20:35.437681+00:00"
+}

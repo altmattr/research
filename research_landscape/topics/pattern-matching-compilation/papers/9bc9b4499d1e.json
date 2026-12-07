@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4414978567",
+  "openalex_id": "W4414978567",
+  "title": "Tracing Just-in-Time Compilation for Effects and Handlers",
+  "authors": [
+    "Marcial Gaißert",
+    "Carl Friedrich Bolz-Tereick",
+    "Jonathan Immanuel Brachthäuser"
+  ],
+  "year": 2025,
+  "published_date": "2025-10-09",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3763085",
+  "url": "https://doi.org/10.1145/3763085",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3763085",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3763085",
+    "https://doi.org/10.1145/3763085"
+  ],
+  "abstract": "Effect handlers are a programming language feature that has recently gained popularity. They allow for nonlocal yet structured control flow and subsume features like generators, exceptions, asynchronicity, etc. However, implementations of effect handlers currently often sacrifice features to enable efficient implementations. Meta-tracing just-in-time (JIT) compilers promise to yield the performance of a compiler by implementing an interpreter. They record execution in a trace, dynamically detect hot loops, and aggressively optimize those using information available at runtime. They excel at optimizing dynamic control flow, which is exactly what effect handlers introduce. We present the first evaluation of tracing JIT compilation specifically for effect handlers. To this end, we developed RPython-based tracing JIT implementations for Eff, Effekt, and Koka by compiling them to a common bytecode format. We evaluate the performance, discuss which classes of effectful programs are optimized well and how our additional optimizations influence performance. We also benchmark against a baseline of state-of-the-art mainstream language implementations.",
+  "is_oa": true,
+  "key": "doi:10.1145/3763085",
+  "paper_id": "9bc9b4499d1e",
+  "discovered_at": "2026-12-07T23:20:35.419567+00:00"
+}

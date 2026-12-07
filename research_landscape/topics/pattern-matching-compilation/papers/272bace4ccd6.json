@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2330677547",
+  "openalex_id": "W2330677547",
+  "title": "Generalising tree traversals and tree transformations to DAGs: Exploiting sharing without the pain",
+  "authors": [
+    "Patrick Bahr",
+    "Emil Axelsson"
+  ],
+  "year": 2016,
+  "published_date": "2016-03-26",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2016.03.006",
+  "url": "https://doi.org/10.1016/j.scico.2016.03.006",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642316000824/pdf",
+  "source_urls": [
+    "https://researcher.itu.dk/ws/files/81995915/paper.pdf",
+    "https://pure.itu.dk/portal/da/publications/ee519b3e-1814-4e48-bcf2-aca21453000d",
+    "http://publications.lib.chalmers.se/publication/240912-generalising-tree-traversals-and-tree-transformations-to-dags-exploiting-sharing-without-the-pain",
+    "https://research.chalmers.se/en/publication/240912",
+    "https://www.sciencedirect.com/science/article/pii/S0167642316000824/pdf",
+    "https://doi.org/10.1016/j.scico.2016.03.006"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2016.03.006",
+  "paper_id": "272bace4ccd6",
+  "discovered_at": "2026-12-07T23:20:35.408467+00:00"
+}

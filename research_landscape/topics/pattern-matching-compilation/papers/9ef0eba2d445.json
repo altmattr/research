@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2013770653",
+  "openalex_id": "W2013770653",
+  "title": "Statically safe program generation with SafeGen",
+  "authors": [
+    "Shan Huang",
+    "David Zook",
+    "Yannis Smaragdakis"
+  ],
+  "year": 2008,
+  "published_date": "2008-09-26",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2008.09.007",
+  "url": "https://doi.org/10.1016/j.scico.2008.09.007",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642308001111/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642308001111/pdf",
+    "https://doi.org/10.1016/j.scico.2008.09.007"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2008.09.007",
+  "paper_id": "9ef0eba2d445",
+  "discovered_at": "2026-12-07T23:20:35.421656+00:00"
+}

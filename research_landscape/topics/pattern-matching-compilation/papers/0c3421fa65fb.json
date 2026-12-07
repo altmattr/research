@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W1619157758",
+  "openalex_id": "W1619157758",
+  "title": "An overview of Miranda",
+  "authors": [
+    "D Turner"
+  ],
+  "year": 1986,
+  "published_date": "1986-12-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/15042.15053",
+  "url": "https://doi.org/10.1145/15042.15053",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/15042.15053",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/15042.15053",
+    "https://doi.org/10.1145/15042.15053"
+  ],
+  "abstract": "Miranda is an advanced functiona| programming system which runs under the L~I× operating system (~). The purpose of this short article is to give a brief overview of the main features of Miranda. The topics we shall discuss, in orders are:Basic ideas The Miranda programming environment Guarded equations and block structure Pattern matching Currying and higher order functions ZF expressions Lazy evaluation and infinite lists Polymorphic strong typing User defined types Type synonyms Abstract data types Separate compilation and linking Current implementation status",
+  "is_oa": true,
+  "key": "doi:10.1145/15042.15053",
+  "paper_id": "0c3421fa65fb",
+  "discovered_at": "2026-12-07T23:20:35.487902+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4252634634",
+  "openalex_id": "W4252634634",
+  "title": "Calculating sized types",
+  "authors": [
+    "Wei-Ngan Chin",
+    "Siau‐Cheng Khoo"
+  ],
+  "year": 1999,
+  "published_date": "1999-11-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/328691.328893",
+  "url": "https://doi.org/10.1145/328691.328893",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/328691.328893",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/328691.328893",
+    "https://doi.org/10.1145/328691.328893"
+  ],
+  "abstract": "Many program optimisations and analyses, such as array-bound checking, termination analysis, etc, depend on knowing the size of a function's input and output. However, size information can be difficult to compute. Firstly, accurate size computation requires detecting size relation between different inputs of a function. Secondly, different optimisations and analyses may require slightly different size information, and thus slightly different computation. Literature in size computation has mainly concentrated on size checking, instead of inferencing. In this paper, we provide a generic framework on which different size variants can be expressed and computed. We also describe an effective algorithm for inferring, instead of checking, size information. Size information are expressed in terms of Presburger formulae, and our algorithm utilises the Omega Calculator to compute as exact a size information as possible, within the linear arithmetic capability.",
+  "is_oa": true,
+  "key": "doi:10.1145/328691.328893",
+  "paper_id": "23bd5ef06de1",
+  "discovered_at": "2026-12-07T23:20:35.459092+00:00"
+}

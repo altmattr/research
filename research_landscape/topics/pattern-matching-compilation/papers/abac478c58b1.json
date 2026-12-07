@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2106992646",
+  "openalex_id": "W2106992646",
+  "title": "Table compression for tree automata",
+  "authors": [
+    "Jürgen Börstler",
+    "Ulrich Möncke",
+    "Reinhard Wilhelm"
+  ],
+  "year": 1991,
+  "published_date": "1991-07-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/117009.117013",
+  "url": "https://doi.org/10.1145/117009.117013",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/117009.117013",
+  "source_urls": [
+    "https://publications.rwth-aachen.de/record/173304",
+    "https://dl.acm.org/doi/pdf/10.1145/117009.117013",
+    "https://doi.org/10.1145/117009.117013"
+  ],
+  "abstract": "The compression of bottom-up tree automata and their representation as implemented in the OPTRAN tree transformation system are described here as a four-step process. First, the vertically working tree automata traversing one generation in one step are replaced by horizontally working automata, splitting this step into rank (operator) steps, This replaces each matrix of dimension rank (operator) by a tree of depth rank (operator), A second step replaces this tree by a shortened directed acyclic graph (DAG), that is, a DAG where equivalent states of the tree are identified and paths in the tree with no gain in information are condensed, The acceptance property of the automaton is not changed. This and the following size reduction steps critically depend on the \"no-error\" assumption, that is, the assumption that input trees are correctly built and that no error detection is required of the tree automata. The third step embeds the DAG, which is naturally represented by two-dimensional tables, into a linear array using row displacement and row column schemes. In addition, this step compresses strings of consecl~.,veidentical entries, which occur often in this type of automaton. The last step exploits the memory structure and addressability of the target machine. Using information on automata and table sizes, the most efilcient storage representation is selected. The data structures and access functions are generated as C objects and functions, respectively. Results showing the effectiveness of the different steps are given.",
+  "is_oa": true,
+  "key": "doi:10.1145/117009.117013",
+  "paper_id": "abac478c58b1",
+  "discovered_at": "2026-12-07T23:20:35.407561+00:00"
+}

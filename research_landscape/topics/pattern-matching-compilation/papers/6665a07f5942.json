@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2093310194",
+  "openalex_id": "W2093310194",
+  "title": "A typed representation for HTML and XML documents in Haskell",
+  "authors": [
+    "Peter J. Thiemann"
+  ],
+  "year": 2002,
+  "published_date": "2002-07-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796802004392",
+  "url": "https://doi.org/10.1017/s0956796802004392",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BF4BC3BA84763A9D4FB3007719BB09FE/S0956796802004392a.pdf/div-class-title-a-typed-representation-for-html-and-xml-documents-in-haskell-div.pdf",
+  "source_urls": [
+    "https://freidok.uni-freiburg.de/data/55579",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BF4BC3BA84763A9D4FB3007719BB09FE/S0956796802004392a.pdf/div-class-title-a-typed-representation-for-html-and-xml-documents-in-haskell-div.pdf",
+    "https://doi.org/10.1017/s0956796802004392"
+  ],
+  "abstract": "We define a family of embedded domain specific languages for generating HTML and XML documents. Each language is implemented as a combinator library in Haskell. The generated HTML/XML documents are guaranteed to be well-formed. In addition, each library can guarantee that the generated documents are valid XML documents to a certain extent (for HTML only a weaker guarantee is possible). On top of the libraries, Haskell serves as a meta language to define parameterized documents, to map structured documents to HTML/XML, to define conditional content, or to define entire web sites. The combinator libraries support element-transforming style, a programming style that allows programs to have a visual appearance similar to HTML/XML documents, without modifying the syntax of Haskell.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796802004392",
+  "paper_id": "6665a07f5942",
+  "discovered_at": "2026-12-07T23:20:35.480292+00:00"
+}

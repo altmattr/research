@@ -1,0 +1,37 @@
+{
+  "source": "openalex",
+  "source_id": "W2516139633",
+  "openalex_id": "W2516139633",
+  "title": "A new verified compiler backend for CakeML",
+  "authors": [
+    "Yong Kiam Tan",
+    "Magnus O. Myreen",
+    "Ramana Kumar",
+    "Anthony C. J. Fox",
+    "Scott Owens",
+    "Michael Norrish"
+  ],
+  "year": 2016,
+  "published_date": "2016-09-04",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2951913.2951924",
+  "url": "https://doi.org/10.1145/2951913.2951924",
+  "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/fb007741-d9d9-42ad-926e-943e5e178a0e/download",
+  "source_urls": [
+    "https://www.repository.cam.ac.uk/bitstreams/fb007741-d9d9-42ad-926e-943e5e178a0e/download",
+    "https://kar.kent.ac.uk/55687/",
+    "https://www.repository.cam.ac.uk/handle/1810/261357",
+    "https://openresearch-repository.anu.edu.au/items/67b8e530-9b12-477e-978c-674664c2f543/request-a-copy?bitstream=1b40b819-d683-4c2a-89ea-a8d2cc9a646f",
+    "http://publications.lib.chalmers.se/publication/247962-a-new-verified-compiler-backend-for-cakeml",
+    "https://research.chalmers.se/en/publication/247962",
+    "https://research.chalmers.se/en/publication/6ae4d33f-46c9-475d-9017-69b61614422c",
+    "https://research.chalmers.se/en/publication/4fb53feb-8724-420e-8a7e-ed4a22db13e9",
+    "https://doi.org/10.17863/cam.6525"
+  ],
+  "abstract": "We have developed and mechanically verified a new compiler backend for CakeML. Our new compiler features a sequence of intermediate languages that allows it to incrementally compile away high-level features and enables verification at the right levels of semantic detail. In this way, it resembles mainstream (unverified) compilers for strict functional languages. The compiler supports efficient curried multi-argument functions, configurable data representations, exceptions that unwind the call stack, register allocation, and more. The compiler targets several architectures: x86-64, ARMv6, ARMv8, MIPS-64, and RISC-V. In this paper, we present the overall structure of the compiler, including its 12 intermediate languages, and explain how everything fits together. We focus particularly on the interaction between the verification of the register allocator and the garbage collector, and memory representations. The entire development has been carried out within the HOL4 theorem prover.",
+  "is_oa": true,
+  "key": "doi:10.1145/2951913.2951924",
+  "paper_id": "3350cd731918",
+  "discovered_at": "2026-12-07T23:20:35.478531+00:00"
+}

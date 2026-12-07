@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2139053140",
+  "openalex_id": "W2139053140",
+  "title": "A parallel SML compiler based on algorithmic skeletons",
+  "authors": [
+    "Norman Scaife",
+    "S. Horiguchi",
+    "Greg J. Michaelson",
+    "PAUL BRISTOW"
+  ],
+  "year": 2005,
+  "published_date": "2005-07-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796804005489",
+  "url": "https://doi.org/10.1017/s0956796804005489",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A9964145FED1C19F4BBE55465488186A/S0956796804005489a.pdf/div-class-title-a-parallel-sml-compiler-based-on-algorithmic-skeletons-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A9964145FED1C19F4BBE55465488186A/S0956796804005489a.pdf/div-class-title-a-parallel-sml-compiler-based-on-algorithmic-skeletons-div.pdf",
+    "https://doi.org/10.1017/s0956796804005489"
+  ],
+  "abstract": "Algorithmic skeletons are abstractions from common patterns of parallel activity which offer a high degree of reusability for developers of parallel algorithms. Their close association with higher order functions (HOFs) makes functional languages, with their strong transformational properties, excellent vehicles for skeleton-based parallel program development. However, using HOFs in this way raises substantial problems of identification of useful HOFs within a given application and of resource allocation on target architectures. We present the design and implementation of a parallelising compiler for Standard ML which exploits parallelism in the familiar $map$ and $fold$ HOFs through skeletons for processor farms and processor trees, respectively. The compiler extracts parallelism automatically and is target architecture independant. HOF execution within a functional language can be nested in the sense that one HOF may be passed and evaluated during the execution of another HOF. We are able to exploit this by nesting our parallel skeletons in a processor topology which matches the structure of the Standard ML source. However, where HOF arguments result from partially applied functions, free variable bindings must be identified and communicated through the corresponding skeleton hierarchy to where those arguments are actually applied. We describe the analysis leading from input Standard ML through HOF instantiation and backend compilation to an executable parallel program. We also present an overview of the runtime system and the execution model. Finally, we give parallel performance figures for several example programs, of varying computational loads, on the Linux-based Beowulf, IBM SP/2, Fujitsu AP3000 and Sun StarCat 15000 MIMD parallel machines. These demonstrate good cross-platform consistency of parallel code behaviour.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796804005489",
+  "paper_id": "57b98e37c847",
+  "discovered_at": "2026-12-07T23:20:35.402160+00:00"
+}

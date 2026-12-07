@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W3145485722",
+  "openalex_id": "W3145485722",
+  "title": "Static interpretation of modules",
+  "authors": [
+    "Martin Elsman"
+  ],
+  "year": 1999,
+  "published_date": "1999-09-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/317765.317800",
+  "url": "https://doi.org/10.1145/317765.317800",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/317765.317800",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/317765.317800",
+    "https://doi.org/10.1145/317765.317800"
+  ],
+  "abstract": "This paper presents a technique for compiling Standard ML Modules into typed intermediate language fragments, which may be compiled separately and linked using traditional linking technology to form executable code. The technique is called static interpretation and allows compile-time implementation details to propagate across module boundaries. Static interpretation eliminates all module-level code at compile time. The technique scales to full Standard ML and is used in the ML Kit with Regions compiler. A framework for smart recompilation makes the technique useful for compiling large programs.",
+  "is_oa": true,
+  "key": "doi:10.1145/317765.317800",
+  "paper_id": "80a3a0330108",
+  "discovered_at": "2026-12-07T23:20:35.527591+00:00"
+}

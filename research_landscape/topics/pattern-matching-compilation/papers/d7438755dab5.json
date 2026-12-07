@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W3034054982",
+  "openalex_id": "W3034054982",
+  "title": "Zippy LL(1) parsing with derivatives",
+  "authors": [
+    "Romain Edelmann",
+    "Jad Hamza",
+    "Viktor Kunčak"
+  ],
+  "year": 2020,
+  "published_date": "2020-06-11",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/3385412.3385992",
+  "url": "https://doi.org/10.1145/3385412.3385992",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/1911.12737",
+    "http://arxiv.org/abs/1911.12737",
+    "https://infoscience.epfl.ch/handle/20.500.14299/176252",
+    "https://doi.org/10.1145/3385412.3385992"
+  ],
+  "abstract": "In this paper, we present an efficient, functional, and formally verified parsing algorithm for LL(1) context-free expressions based on the concept of derivatives of formal languages. Parsing with derivatives is an elegant parsing technique, which, in the general case, suffers from cubic worst-case time complexity and slow performance in practice. We specialise the parsing with derivatives algorithm to LL(1) context-free expressions, where alternatives can be chosen given a single token of lookahead. We formalise the notion of LL(1) expressions and show how to efficiently check the LL(1) property. Next, we present a novel linear-time parsing with derivatives algorithm for LL(1) expressions operating on a zipper-inspired data structure. We prove the algorithm correct in Coq and present an implementation as a part of Scallion, a parser combinators framework in Scala with enumeration and pretty printing capabilities.",
+  "is_oa": true,
+  "key": "doi:10.1145/3385412.3385992",
+  "paper_id": "d7438755dab5",
+  "discovered_at": "2026-12-07T23:20:35.444495+00:00"
+}

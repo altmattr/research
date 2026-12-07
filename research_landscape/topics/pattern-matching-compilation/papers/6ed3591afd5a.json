@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2135000332",
+  "openalex_id": "W2135000332",
+  "title": "Translation of tree-processing programs into stream-processing programs based on ordered linear type",
+  "authors": [
+    "Koichi Kodama",
+    "Kohei Suenaga",
+    "Naoki Kobayashi"
+  ],
+  "year": 2008,
+  "published_date": "2008-05-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796807006570",
+  "url": "https://doi.org/10.1017/s0956796807006570",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8BB6F3EC40DF255B72255B7B2D947D34/S0956796807006570a.pdf/div-class-title-translation-of-tree-processing-programs-into-stream-processing-programs-based-on-ordered-linear-type-a-href-fn1-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8BB6F3EC40DF255B72255B7B2D947D34/S0956796807006570a.pdf/div-class-title-translation-of-tree-processing-programs-into-stream-processing-programs-based-on-ordered-linear-type-a-href-fn1-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+    "https://doi.org/10.1017/s0956796807006570"
+  ],
+  "abstract": "There are two ways to write a program for manipulating tree-structured data such as XML documents: One is to write a tree-processing program focusing on the logical structure of the data and the other is to write a stream-processing program focusing on the physical structure. While tree-processing programs are easier to write than stream-processing programs, tree-processing programs are less efficient in memory usage since they use trees as intermediate data. Our aim is to establish a method for automatically translating a tree-processing program to a stream-processing one in order to take the best of both worlds. We first define a programming language for processing binary trees and a type system based on ordered linear type, and show that every well-typed program can be translated to an equivalent stream-processing program. We then extend the language and the type system to deal with XML documents. We have implemented an XML stream processor generator based on our algorithm, and obtained promising experimental results.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796807006570",
+  "paper_id": "6ed3591afd5a",
+  "discovered_at": "2026-12-07T23:20:35.531440+00:00"
+}

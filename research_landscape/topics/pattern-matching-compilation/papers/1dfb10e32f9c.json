@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4412989434",
+  "openalex_id": "W4412989434",
+  "title": "Multi-stage Programming with Splice Variables",
+  "authors": [
+    "Tsung-Ju Chiang",
+    "Ningning Xie"
+  ],
+  "year": 2025,
+  "published_date": "2025-08-05",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3747518",
+  "url": "https://doi.org/10.1145/3747518",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3747518",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3747518",
+    "https://doi.org/10.1145/3747518"
+  ],
+  "abstract": "Multi-stage programming is a popular approach to typed meta-programming, reducing abstraction overhead and producing performant programs. However, the traditional quote-and-splice staging syntax, as introduced by Rowan Davies in 1996, can introduce complexities in managing expression evaluation, and also often necessitates sophisticated mechanisms for advanced features such as code pattern matching. This paper introduces λ ○▷, a novel staging calculus featuring let-splice bindings, a construct that explicitly binds splice expressions to splice variables, providing flexibility in managing, sharing, and reusing splice computations. Inspired by contextual modal type theory, our type system associates types with a typing context to capture variables dependencies of splice variables. We demonstrate that this mechanism seamlessly scales to features like code pattern matching, by formalizing λ ○▷ pat, an extension of λ ○▷ with code pattern matching and rewriting. We establish the syntactic type soundness of both calculi. Furthermore, we define a denotational semantics using a Kripke-style model, and prove adequacy results. All proofs have been fully mechanized using the Agda proof assistant.",
+  "is_oa": true,
+  "key": "doi:10.1145/3747518",
+  "paper_id": "1dfb10e32f9c",
+  "discovered_at": "2026-12-07T23:20:35.500360+00:00"
+}

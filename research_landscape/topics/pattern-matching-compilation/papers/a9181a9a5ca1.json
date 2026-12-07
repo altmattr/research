@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2056608406",
+  "openalex_id": "W2056608406",
+  "title": "Link-time binary rewriting techniques for program compaction",
+  "authors": [
+    "Bjorn De Sutter",
+    "Bruno De Bus",
+    "Koen De Bosschere"
+  ],
+  "year": 2005,
+  "published_date": "2005-09-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1086642.1086645",
+  "url": "https://doi.org/10.1145/1086642.1086645",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1086642.1086645",
+  "source_urls": [
+    "http://hdl.handle.net/1854/LU-360916",
+    "https://dl.acm.org/doi/pdf/10.1145/1086642.1086645",
+    "https://doi.org/10.1145/1086642.1086645"
+  ],
+  "abstract": "Small program size is an important requirement for embedded systems with limited amounts of memory. We describe how link-time compaction through binary rewriting can achieve code size reductions of up to 62% for statically bound languages such as C, C++, and Fortran, without compromising on performance. We demonstrate how the limited amount of information about a program at link time can be exploited to overcome overhead resulting from separate compilation. This is done with scalable, cost-effective, whole-program analyses, optimizations, and duplicate code and data elimination techniques. The discussed techniques are evaluated and their cost-effectiveness is quantified with Squeeze++, a prototype link-time compactor.",
+  "is_oa": true,
+  "key": "doi:10.1145/1086642.1086645",
+  "paper_id": "a9181a9a5ca1",
+  "discovered_at": "2026-12-07T23:20:35.507879+00:00"
+}

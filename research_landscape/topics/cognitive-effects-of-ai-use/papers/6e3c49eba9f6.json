@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7231283059",
+  "openalex_id": "W7231283059",
+  "title": "Generative AI empowered contextual educational games as facilitators of elementary school students' computational thinking tendencies",
+  "authors": [
+    "Wen‐Li Zhou",
+    "Qing-Ke Fu",
+    "Jian-Wen Fang",
+    "Gwo‐Jen Hwang"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-13",
+  "venue": "British Journal of Educational Technology",
+  "doi": "10.1111/bjet.70101",
+  "url": "https://doi.org/10.1111/bjet.70101",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Computational thinking (CT) is a critical skill for the 21st century. To enhance students' engagement in CT‐related learning activities, educational games are considered an effective tool, especially for younger students. However, the absence of individualized feedback may limit their potential. To address this challenge, a generative artificial intelligence (GenAI)‐empowered contextual gaming environment was developed. A quasi‐experimental study was conducted with two intact fifth‐grade classes at an elementary school in eastern China. After controlling for pretest scores, the experimental group showed a modest but statistically significant advantage in self‐reported CT tendencies compared with the control group, whereas no significant between‐group difference was found in algorithmic knowledge. Students in the experimental group valued the opportunity to ask questions of GenAI‐powered non‐player characters (NPCs). The qualitative findings suggest that GenAI primarily functioned as motivational and cognitive scaffolding by encouraging inquiry, supporting problem clarification and sustaining engagement, rather than as a direct mechanism for improving algorithmic knowledge during the short intervention. These findings should be interpreted cautiously because CT tendencies were measured through self‐report, the intervention lasted 3 instructional weeks, and the sample was drawn from a single school. The study therefore provides preliminary evidence regarding the potential of GenAI‐supported contextual games to foster CT‐related tendencies and inquiry behaviours among elementary school students. Practitioner notes What is already known about this topic Game‐based learning (GBL) has been shown to support student development, particularly in enhancing primary school students' CT‐related tendencies and problem‐solving orientations. Generative AI (GenAI) has the potential to support personalized learning support within a GBL environment to facilitate learning. What this paper adds After adjustment for pretest scores, students in the GenAI‐enhanced condition showed a modest but statistically significant advantage in self‐reported CT tendencies compared with those in the conventional GBL condition. Interaction with GenAI‐powered NPCs in a GBL environment can stimulate students' inquiry, engagement and problem‐solving awareness. Implications for practice and/or policy: This study highlights the importance of engaging students in exploration, dialogue, reflection and repeated practice for fostering CT tendencies. Role‐playing contextual educational games, when integrated with GenAI, can effectively nurture students' CT tendencies while sustaining their motivation and engagement.",
+  "is_oa": false,
+  "key": "doi:10.1111/bjet.70101",
+  "paper_id": "6e3c49eba9f6",
+  "discovered_at": "2026-12-07T07:10:23.272268+00:00",
+  "updated_at": "2026-12-07T07:29:30.112002+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

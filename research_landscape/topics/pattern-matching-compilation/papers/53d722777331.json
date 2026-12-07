@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4391958331",
+  "openalex_id": "W4391958331",
+  "title": "Clog: A Declarative Language for C Static Code Checkers",
+  "authors": [
+    "Alexandru Dura",
+    "Christoph Reichenbach"
+  ],
+  "year": 2024,
+  "published_date": "2024-02-17",
+  "venue": "ACM SIGPLAN International Conference on Compiler Construction (CC)",
+  "venue_id": "S7407086238",
+  "doi": "10.1145/3640537.3641579",
+  "url": "https://doi.org/10.1145/3640537.3641579",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3640537.3641579",
+  "source_urls": [
+    "https://lup.lub.lu.se/record/99e3fdd2-8a10-4910-9e63-e1bf0eb5fcb7",
+    "https://dl.acm.org/doi/pdf/10.1145/3640537.3641579",
+    "https://doi.org/10.1145/3640537.3641579"
+  ],
+  "abstract": "We present Clog, a declarative language for describing static code checkers for C. Unlike other extensible state-of-the-art checker frameworks, Clog enables powerful interprocedural checkers without exposing the underlying program representation: Clog checkers consist of Datalog-style recursive rules that access the program under analysis via syntactic pattern matching and control flow edges only. We have implemented Clog on top of Clang, using a custom Datalog evaluation strategy that piggy-backs on Clang's AST matching facilities while working around Clang's limitations to achieve our design goal of representation independence. Our experiments demonstrate that Clog can concisely express a wide variety of checkers for different security vulnerabilities, with performance that is similar to Clang's own analyses and highly competitive on real-world programs.",
+  "is_oa": true,
+  "key": "doi:10.1145/3640537.3641579",
+  "paper_id": "53d722777331",
+  "discovered_at": "2026-12-07T23:20:35.504014+00:00"
+}

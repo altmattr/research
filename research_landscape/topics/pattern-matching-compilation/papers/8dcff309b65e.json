@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W4415007673",
+  "openalex_id": "W4415007673",
+  "title": "Validating Soundness and Completeness in Pattern-Match Coverage Analyzers",
+  "authors": [
+    "Cyril Flurin Moser",
+    "Thodoris Sotiropoulos",
+    "Chengyu Zhang",
+    "Zhendong Su"
+  ],
+  "year": 2025,
+  "published_date": "2025-10-09",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3763171",
+  "url": "https://doi.org/10.1145/3763171",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3763171",
+  "source_urls": [
+    "http://hdl.handle.net/20.500.11850/786323",
+    "https://repository.lboro.ac.uk/articles/journal_contribution/Validating_soundness_and_completeness_in_pattern-match_coverage_analyzers/30800171",
+    "https://doi.org/10.3929/ethz-c-000786323",
+    "https://dl.acm.org/doi/pdf/10.1145/3763171",
+    "https://doi.org/10.1145/3763171"
+  ],
+  "abstract": "Pattern matching is a powerful mechanism for writing safe and expressive conditional logic. Once primarily associated with functional programming, it has become a common paradigm even in non-functional languages, such as Java. Languages that support pattern matching include specific analyzers, known as pattern-match coverage analyzers, to ensure its correct and efficient use by statically verifying properties such as exhaustiveness and redundancy. However, these analyzers can suffer from soundness and completeness issues, leading to false negatives (unsafe patterns mistakenly accepted) or false positives (valid patterns incorrectly rejected). In this work, we present a systematic approach for validating soundness and completeness in pattern-match coverage analyzers. The approach consists of a novel generator for algebraic data types and pattern-matching statements, supporting features that increase the complexity of coverage analysis, such as generalized algebraic data types. To establish the test oracle without building a reference implementation from scratch, the approach generates both exhaustive and inexhaustive pattern-matching cases, either by construction or by encoding them as SMT formulas. The latter leads to a universal test oracle that cross-checks coverage analysis results against a constraint solver, exposing soundness and completeness bugs in case of inconsistencies. We implement this approach in Ikaros, which we evaluate on three major compilers: Scala, Java, and Haskell. Despite pattern-match coverage analyzers being only a small part of these compilers, Ikaros has uncovered 16 bugs, of which 12 have been fixed. Notably, 7 instances were important soundness bugs that could lead to unexpected runtime errors. Additionally, Ikaros provides a scalable framework for extending it to any language with ML-like pattern matching.",
+  "is_oa": true,
+  "key": "doi:10.1145/3763171",
+  "paper_id": "8dcff309b65e",
+  "discovered_at": "2026-12-07T23:20:35.450011+00:00"
+}

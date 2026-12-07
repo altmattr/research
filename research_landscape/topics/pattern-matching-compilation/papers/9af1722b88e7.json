@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2965108653",
+  "openalex_id": "W2965108653",
+  "title": "Making a faster Curry with extensional types",
+  "authors": [
+    "Paul Downen",
+    "Zachary J. Sullivan",
+    "Zena M. Ariola",
+    "Simon Jones"
+  ],
+  "year": 2019,
+  "published_date": "2019-08-08",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/3331545.3342594",
+  "url": "https://doi.org/10.1145/3331545.3342594",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3331545.3342594",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3331545.3342594",
+    "https://doi.org/10.1145/3331545.3342594"
+  ],
+  "abstract": "Curried functions apparently take one argument at a time, which is slow. So optimizing compilers for higher-order languages invariably have some mechanism for working around currying by passing several arguments at once, as many as the function can handle, which is known as its arity. But such mechanisms are often ad-hoc, and do not work at all in higher-order functions. We show how extensional, call-by-name functions have the correct behavior for directly expressing the arity of curried functions. And these extensional functions can stand side-by-side with functions native to practical programming languages, which do not use call-by-name evaluation. Integrating call-by-name with other evaluation strategies in the same intermediate language expresses the arity of a function in its type and gives a principled and compositional account of multi-argument curried functions. An unexpected, but significant, bonus is that our approach is equally suitable for a call-by-value language and a call-by-need language, and it can be readily integrated into an existing compilation framework.",
+  "is_oa": true,
+  "key": "doi:10.1145/3331545.3342594",
+  "paper_id": "9af1722b88e7",
+  "discovered_at": "2026-12-07T23:20:35.435241+00:00"
+}

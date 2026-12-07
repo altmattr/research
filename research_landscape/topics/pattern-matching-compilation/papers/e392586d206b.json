@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4238344930",
+  "openalex_id": "W4238344930",
+  "title": "Design, implementation and evaluation of the FNC-2 attribute grammar system",
+  "authors": [
+    "Martin Jourdan",
+    "Didier Parigot",
+    "Catherine Julié",
+    "Olivier Durin",
+    "Carole Le Bellec"
+  ],
+  "year": 1990,
+  "published_date": "1990-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/93548.93568",
+  "url": "https://doi.org/10.1145/93548.93568",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/93548.93568",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/93548.93568",
+    "https://doi.org/10.1145/93548.93568"
+  ],
+  "abstract": "FNC-2 is a new attribute grammar processing system aiming at expressive power, efficiency, ease of use and versatility. Its development at INRIA started in 1986, and a first running prototype is available since early 1989. Its most important features are: efficient exhaustive and incremental visit-sequence-based evaluation of strongly (absolutely) non-circular AGs; extensive space optimizations; a specially-designed AG-description language, with provisions for true modularity; portability and versatility of the generated evaluators; complete environment for application development. This paper briefly describes the design and implementation of FNC-2 and its peripherals. Then preliminary experience with the system is reported.",
+  "is_oa": true,
+  "key": "doi:10.1145/93548.93568",
+  "paper_id": "e392586d206b",
+  "discovered_at": "2026-12-07T23:20:35.460235+00:00"
+}

@@ -6,6 +6,6 @@ Wants=network-online.target
 [Service]
 Type=oneshot
 WorkingDirectory=/home/klipper/repos/research/research_landscape
-Environment=PATH=/home/klipper/.opencode/bin:/usr/local/bin:/usr/bin:/bin
-ExecStart=/usr/bin/python3 /home/klipper/repos/research/research_landscape/scripts/update.py
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/make update
 Nice=10

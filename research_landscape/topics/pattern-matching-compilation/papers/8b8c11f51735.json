@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W1975808766",
+  "openalex_id": "W1975808766",
+  "title": "The bedrock structured programming system: combining generative metaprogramming and hoare logic in an extensible program verifier",
+  "authors": [
+    "Adam J. Chlipala"
+  ],
+  "year": 2013,
+  "published_date": "2013-09-25",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2500365.2500592",
+  "url": "https://doi.org/10.1145/2500365.2500592",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/2500365.2500592",
+  "source_urls": [
+    "https://dspace.mit.edu/bitstream/1721.1/86042/1/Chlipala_The%20bedrock.pdf",
+    "http://hdl.handle.net/1721.1/86042",
+    "https://hdl.handle.net/1721.1/135766",
+    "https://hdl.handle.net/1721.1/135766.2",
+    "https://dl.acm.org/doi/pdf/10.1145/2500365.2500592",
+    "https://doi.org/10.1145/2500365.2500592"
+  ],
+  "abstract": "We report on the design and implementation of an extensible programming language and its intrinsic support for formal verification. Our language is targeted at low-level programming of infrastructure like operating systems and runtime systems. It is based on a cross-platform core combining characteristics of assembly languages and compiler intermediate languages. From this foundation, we take literally the saying that C is a \"macro assembly language\": we introduce an expressive notion of certified low-level macros, sufficient to build up the usual features of C and beyond as macros with no special support in the core. Furthermore, our macros have integrated support for strongest postcondition calculation and verification condition generation, so that we can provide a high-productivity formal verification environment within Coq for programs composed from any combination of macros. Our macro interface is expressive enough to support features that low-level programs usually only access through external tools with no formal guarantees, such as declarative parsing or SQL-inspired querying. The abstraction level of these macros only imposes a compile-time cost, via the execution of functional Coq programs that compute programs in our intermediate language; but the run-time cost is not substantially greater than for more conventional C code. We describe our experiences constructing a full C-like language stack using macros, with some experiments on the verifiability and performance of individual programs running on that stack.",
+  "is_oa": true,
+  "key": "doi:10.1145/2500365.2500592",
+  "paper_id": "8b8c11f51735",
+  "discovered_at": "2026-12-07T23:20:35.480973+00:00"
+}

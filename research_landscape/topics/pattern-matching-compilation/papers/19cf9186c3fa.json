@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4386317008",
+  "openalex_id": "W4386317008",
+  "title": "Dependently-Typed Programming with Logical Equality Reflection",
+  "authors": [
+    "Yiyun Liu",
+    "Stephanie Weirich"
+  ],
+  "year": 2023,
+  "published_date": "2023-08-30",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3607852",
+  "url": "https://doi.org/10.1145/3607852",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3607852",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3607852",
+    "https://doi.org/10.1145/3607852"
+  ],
+  "abstract": "In dependently-typed functional programming languages that allow general recursion, programs used as proofs must be evaluated to retain type soundness. As a result, programmers must make a trade-off between performance and safety. To address this problem, we propose System DE, an explicitly-typed, moded core calculus that supports termination tracking and equality reflection. Programmers can write inductive proofs about potentially diverging programs in a logical sublanguage and reflect those proofs to the type checker, while knowing that such proofs will be erased by the compiler before execution. A key feature of System DE is its use of modes for both termination and relevance tracking, which not only simplifies the design but also leaves it open for future extension. System DE is suitable for use in the Glasgow Haskell Compiler, but could serve as the basis for any general purpose dependently-typed language.",
+  "is_oa": true,
+  "key": "doi:10.1145/3607852",
+  "paper_id": "19cf9186c3fa",
+  "discovered_at": "2026-12-07T23:20:35.420668+00:00"
+}

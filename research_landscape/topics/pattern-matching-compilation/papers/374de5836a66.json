@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W1976704523",
+  "openalex_id": "W1976704523",
+  "title": "Channel-based coordination via constraint satisfaction",
+  "authors": [
+    "Dave Clarke",
+    "José Proença",
+    "Alexander Lazovik",
+    "Farhad Arbab"
+  ],
+  "year": 2010,
+  "published_date": "2010-06-10",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2010.05.004",
+  "url": "https://doi.org/10.1016/j.scico.2010.05.004",
+  "pdf_url": "",
+  "source_urls": [
+    "https://ir.cwi.nl/pub/19299/19299D.pdf",
+    "https://lirias.kuleuven.be/handle/123456789/288820",
+    "https://research.rug.nl/en/publications/e3ad62bf-b9fe-4a03-81b7-b9ae99f75b03",
+    "https://ir.cwi.nl/pub/19299",
+    "https://doi.org/10.1016/j.scico.2010.05.004"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2010.05.004",
+  "paper_id": "374de5836a66",
+  "discovered_at": "2026-12-07T23:20:35.445111+00:00"
+}

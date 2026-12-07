@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7154511826",
+  "openalex_id": "W7154511826",
+  "title": "Decoupling Data Layouts from Bounding Volume Hierarchies",
+  "authors": [
+    "Christophe Gyurgyik",
+    "Alexander J Root",
+    "Fredrik Kjølstad"
+  ],
+  "year": 2026,
+  "published_date": "2026-06-08",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3808253",
+  "url": "https://doi.org/10.1145/3808253",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/2511.15028",
+    "https://arxiv.org/abs/2511.15028",
+    "https://doi.org/10.1145/3808253"
+  ],
+  "abstract": "Bounding volume hierarchies are ubiquitous acceleration structures in graphics, scientific computing, and data analytics. Their performance depends critically on data layout choices that affect cache utilization, memory bandwidth, and vectorization—increasingly dominant factors in modern computing. Yet, in most programming systems, these layout choices are hopelessly entangled with the traversal logic. This entanglement prevents developers from independently optimizing data layouts and algorithms across different contexts, perpetuating a false dichotomy between performance and portability. We introduce Scion, a domain-specific language and compiler for specifying the data layouts of bounding volume hierarchies independent of tree traversal algorithms. We show that Scion can express a broad spectrum of layout optimizations used in high-performance computing while remaining architecture-agnostic. We demonstrate empirically that Pareto-optimal layouts (along performance and memory footprint axes) vary across algorithms, architectures, and workload characteristics. Through systematic design exploration, we also identify a novel ray tracing layout that combines optimization techniques from prior work, achieving Pareto-optimality across diverse architectures and scenes.",
+  "is_oa": true,
+  "key": "doi:10.1145/3808253",
+  "paper_id": "8abab3570b06",
+  "discovered_at": "2026-12-07T23:20:35.418003+00:00"
+}

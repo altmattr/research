@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1993807037",
+  "openalex_id": "W1993807037",
+  "title": "Rigi—An environment for software reverse engineering, exploration, visualization, and redocumentation",
+  "authors": [
+    "Holger M. Kienle",
+    "Hausi A. Müller"
+  ],
+  "year": 2009,
+  "published_date": "2009-11-12",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2009.10.007",
+  "url": "https://doi.org/10.1016/j.scico.2009.10.007",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S016764230900149X/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S016764230900149X/pdf",
+    "https://doi.org/10.1016/j.scico.2009.10.007"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2009.10.007",
+  "paper_id": "1af990ff4eb5",
+  "discovered_at": "2026-12-07T23:20:35.436461+00:00"
+}

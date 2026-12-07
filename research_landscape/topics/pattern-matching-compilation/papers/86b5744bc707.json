@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W4210995425",
+  "openalex_id": "W4210995425",
+  "title": "Revisiting occurrence typing",
+  "authors": [
+    "Giuseppe Castagna",
+    "Victor Lanvin",
+    "Mickaël Laurent",
+    "Kim Ngoc Nguyen"
+  ],
+  "year": 2022,
+  "published_date": "2022-02-11",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2022.102781",
+  "url": "https://doi.org/10.1016/j.scico.2022.102781",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/1907.05590",
+    "https://hal.archives-ouvertes.fr/hal-02181137/file/main.pdf",
+    "http://arxiv.org/abs/1907.05590",
+    "https://hal.archives-ouvertes.fr/hal-02181137",
+    "https://hal.science/hal-02181137",
+    "https://doi.org/10.1016/j.scico.2022.102781"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2022.102781",
+  "paper_id": "86b5744bc707",
+  "discovered_at": "2026-12-07T23:20:35.503528+00:00"
+}

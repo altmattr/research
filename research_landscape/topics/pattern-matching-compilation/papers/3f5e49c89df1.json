@@ -18,6 +18,12 @@
   "key": "doi:10.1145/351159.351178",
   "paper_id": "3f5e49c89df1",
   "discovered_at": "2026-12-07T01:41:12.528444+00:00",
-  "updated_at": "2026-12-07T01:41:12.528452+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:34.349198+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/351159.351178",
+    "https://doi.org/10.1145/351159.351178"
+  ],
+  "arxiv_id": "",
+  "venue_id": "S148324379"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2500959965",
+  "openalex_id": "W2500959965",
+  "title": "Safe zero-cost coercions for Haskell",
+  "authors": [
+    "Joachim Breitner",
+    "Richard A. Eisenberg",
+    "Simon Jones",
+    "Stephanie Weirich"
+  ],
+  "year": 2016,
+  "published_date": "2016-07-28",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796816000150",
+  "url": "https://doi.org/10.1017/s0956796816000150",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FFB002A34C6B40EF150B5F357AA865DC/S0956796816000150a.pdf/div-class-title-safe-zero-cost-coercions-for-haskell-div.pdf",
+  "source_urls": [
+    "https://repository.brynmawr.edu/compsci_pubs/11",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FFB002A34C6B40EF150B5F357AA865DC/S0956796816000150a.pdf/div-class-title-safe-zero-cost-coercions-for-haskell-div.pdf",
+    "https://doi.org/10.1017/s0956796816000150"
+  ],
+  "abstract": "Generative type abstractions – present in Haskell, OCaml, and other languages – are useful concepts to help prevent programmer errors. They serve to create new types that are distinct at compile time but share a run-time representation with some base type. We present a new mechanism that allows for zero-cost conversions between generative type abstractions and their representations, even when such types are deeply nested. We prove type safety in the presence of these conversions and have implemented our work in GHC.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796816000150",
+  "paper_id": "1823b719c97b",
+  "discovered_at": "2026-12-07T23:20:35.424765+00:00"
+}

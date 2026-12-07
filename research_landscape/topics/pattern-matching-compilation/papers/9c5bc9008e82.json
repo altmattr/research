@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2044926733",
+  "openalex_id": "W2044926733",
+  "title": "Static safety guarantees for a low-level multithreaded language with regions",
+  "authors": [
+    "Prodromos Gerakios",
+    "Nikolaos Papaspyrou",
+    "Konstantinos Sagonas"
+  ],
+  "year": 2013,
+  "published_date": "2013-07-23",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2013.06.005",
+  "url": "https://doi.org/10.1016/j.scico.2013.06.005",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642313001433/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642313001433/pdf",
+    "https://doi.org/10.1016/j.scico.2013.06.005"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2013.06.005",
+  "paper_id": "9c5bc9008e82",
+  "discovered_at": "2026-12-07T23:20:35.433810+00:00"
+}

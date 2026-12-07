@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7237359217",
+  "openalex_id": "W7237359217",
+  "title": "Exploring Cognitive Synergy Framework on Computing Students Epistemic Agency in Robotics Education",
+  "authors": [
+    "Christian Basil Omeh",
+    "Elias Oupa Mashile"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-21",
+  "venue": "Journal of Educational Computing Research",
+  "doi": "10.1177/07356331261511181",
+  "url": "https://doi.org/10.1177/07356331261511181",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doi.org/10.1177/07356331261511181"
+  ],
+  "abstract": "Generative AI can support robotics programming, but students must still evaluate suggestions and justify design decisions. This study examined changes in grit-related learning dispositions and patterns of epistemic activity during instruction using the Cognitive Synergy Framework (CSF). In a mixed-methods study across six West African universities, we randomly allocated 410 undergraduates to CSF-supported or comparison instruction. A categorical-time mixed-effects model analysed 848 Grit in Robotics Programming scores from 351 students across Weeks 11, 13, and 15. Epistemic network analysis examined coded actions from 30 collaborative groups. The reported GRP condition-by-time interaction was significant, Wald χ 2 (2) = 15.02, p < .001. Relative to Week 11, estimated gains were 0.167 points greater under CSF at Week 13 (95% CI [0.059, 0.274]) and 0.213 points greater at Week 15 (95% CI [0.093, 0.333]). With a 0.20-point downward adjustment to imputed CSF scores at both follow-ups, the joint test yielded p = .103. Group-level network trajectories differed by condition (β = 0.09, 95% CI [0.03, 0.15], p = .004). Gains in independent epistemic agency remained untested. Future studies should match instructional support across conditions and assess individual reasoning, evaluative judgement, and knowledge construction on tasks completed without scaffolding.",
+  "is_oa": true,
+  "key": "doi:10.1177/07356331261511181",
+  "paper_id": "834facedae77",
+  "discovered_at": "2026-12-07T07:08:23.416737+00:00",
+  "updated_at": "2026-12-07T07:28:22.999268+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

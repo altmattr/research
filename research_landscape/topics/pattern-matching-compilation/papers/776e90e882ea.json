@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W1967089853",
+  "openalex_id": "W1967089853",
+  "title": "Reflection without remorse: revealing a hidden sequence to speed up monadic reflection",
+  "authors": [
+    "Atze van der Ploeg",
+    "Oleg Kiselyov"
+  ],
+  "year": 2014,
+  "published_date": "2014-09-03",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/2633357.2633360",
+  "url": "https://doi.org/10.1145/2633357.2633360",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/2633357.2633360?download=true",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/2633357.2633360?download=true",
+    "https://dl.acm.org/doi/epdf/10.1145/2633357.2633360",
+    "https://ir.cwi.nl/pub/22680",
+    "https://ir.cwi.nl/pub/31554",
+    "https://inria.hal.science/hal-01110936"
+  ],
+  "abstract": "A series of list appends or monadic binds for many monads performs algorithmically worse when left-associated. Continuation-passing style (CPS) is well-known to cure this severe dependence of performance on the association pattern. The advantage of CPS dwindles or disappears if we have to examine or modify the intermediate result of a series of appends or binds, before continuing the series. Such examination is frequently needed, for example, to control search in non-determinism monads. We present an alternative approach that is just as general as CPS but more robust: it makes series of binds and other such operations efficient regardless of the association pattern-- and also provides efficient access to intermediate results. The key is to represent such a conceptual sequence as an efficient sequence data structure. Efficient sequence data structures from the literature are homogeneous and cannot be applied as they are in a type-safe way to series of monadic binds. We generalize them to type aligned sequences and show how to construct their (assuredly order-preserving) implementations. We demonstrate that our solution solves previously undocumented, severe performance problems in iteratees, LogicT transformers, free monads and extensible effects.",
+  "is_oa": true,
+  "key": "doi:10.1145/2633357.2633360",
+  "paper_id": "776e90e882ea",
+  "discovered_at": "2026-12-07T23:20:35.524644+00:00"
+}

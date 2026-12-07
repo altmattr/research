@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W2979985440",
+  "openalex_id": "W2979985440",
+  "title": "Seq: a high-performance language for bioinformatics",
+  "authors": [
+    "Ariya Shajii",
+    "Ibrahim Numanagić",
+    "Riyadh Baghdadi",
+    "Bonnie Berger",
+    "Saman P. Amarasinghe"
+  ],
+  "year": 2019,
+  "published_date": "2019-10-10",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3360551",
+  "url": "https://doi.org/10.1145/3360551",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3360551",
+  "source_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/35775031",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9241673/",
+    "https://hdl.handle.net/1721.1/132251",
+    "https://hdl.handle.net/1721.1/132251.2",
+    "https://dl.acm.org/doi/pdf/10.1145/3360551",
+    "https://doi.org/10.1145/3360551"
+  ],
+  "abstract": "The scope and scale of biological data are increasing at an exponential rate, as technologies like next-generation sequencing are becoming radically cheaper and more prevalent. Over the last two decades, the cost of sequencing a genome has dropped from $100 million to nearly $100-a factor of over 106-and the amount of data to be analyzed has increased proportionally. Yet, as Moore's Law continues to slow, computational biologists can no longer rely on computing hardware to compensate for the ever-increasing size of biological datasets. In a field where many researchers are primarily focused on biological analysis over computational optimization, the unfortunate solution to this problem is often to simply buy larger and faster machines. Here, we introduce Seq, the first language tailored specifically to bioinformatics, which marries the ease and productivity of Python with C-like performance. Seq starts with a subset of Python-and is in many cases a drop-in replacement-yet also incorporates novel bioinformatics- and computational genomics-oriented data types, language constructs and optimizations. Seq enables users to write high-level, Pythonic code without having to worry about low-level or domain-specific optimizations, and allows for the seamless expression of the algorithms, idioms and patterns found in many genomics or bioinformatics applications. We evaluated Seq on several standard computational genomics tasks like reverse complementation, k-mer manipulation, sequence pattern matching and large genomic index queries. On equivalent CPython code, Seq attains a performance improvement of up to two orders of magnitude, and a 160× improvement once domain-specific language features and optimizations are used. With parallelism, we demonstrate up to a 650× improvement. Compared to optimized C++ code, which is already difficult for most biologists to produce, Seq frequently attains up to a 2× improvement, and with shorter, cleaner code. Thus, Seq opens the door to an age of democratization of highly-optimized bioinformatics software.",
+  "is_oa": true,
+  "key": "doi:10.1145/3360551",
+  "paper_id": "d88291810495",
+  "discovered_at": "2026-12-07T23:20:35.506927+00:00"
+}

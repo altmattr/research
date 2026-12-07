@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2017944894",
+  "openalex_id": "W2017944894",
+  "title": "Using types as search keys in function libraries",
+  "authors": [
+    "Mikael Rittri"
+  ],
+  "year": 1991,
+  "published_date": "1991-01-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s095679680000006x",
+  "url": "https://doi.org/10.1017/s095679680000006x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BA56BB3061DB73396847E37048544E19/S095679680000006Xa.pdf/div-class-title-using-types-as-search-keys-in-function-libraries-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BA56BB3061DB73396847E37048544E19/S095679680000006Xa.pdf/div-class-title-using-types-as-search-keys-in-function-libraries-div.pdf",
+    "https://doi.org/10.1017/s095679680000006x"
+  ],
+  "abstract": "A method is proposed to search for an identifier in a functional program library by using its Hindley–Milner type as a key. This can be seen as an approximation of using the specification as a key. Functions that only differ in their argument order or currying are essentially the same, which is expressed by a congruence relation on types. During a library search, congruent types are identified. If a programmer is not satisfied with the type of a found value, he can use a conversion function (like curry), which must exist between congruent types, to convert the value into the type of his choice. Types are congruent if they are isomorphic in all cartesian closed categories. To put it more simply, types are congruent if they are equal under an arithmetical interpretation, with cartesian product as multiplication and function space as exponentiation. This congruence relation is characterized by seven equational axioms. There is a simple term-rewriting algorithm to decide congruence, using which a search system has been implemented for the functional language Lazy ML, with good performance. The congruence relation can also be used as a basis for other search strategies, e.g. searching for identifiers of a more general type, modulo congruence or allowing free type variables in queries.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679680000006x",
+  "paper_id": "2da500cee5e0",
+  "discovered_at": "2026-12-07T23:20:35.481226+00:00"
+}

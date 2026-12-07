@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2158830522",
+  "openalex_id": "W2158830522",
+  "title": "Pattern matching without K",
+  "authors": [
+    "Jesper Cockx",
+    "Dominique Devriese",
+    "Frank Piessens"
+  ],
+  "year": 2014,
+  "published_date": "2014-08-19",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2628136.2628139",
+  "url": "https://doi.org/10.1145/2628136.2628139",
+  "pdf_url": "https://lirias.kuleuven.be/retrieve/aa9ba1ee-69bb-4f28-a668-7161af8091a2",
+  "source_urls": [
+    "https://lirias.kuleuven.be/retrieve/aa9ba1ee-69bb-4f28-a668-7161af8091a2",
+    "https://lirias.kuleuven.be/handle/123456789/452283",
+    "https://biblio.vub.ac.be/vubir/pattern-matching-without-k(18a28a64-734e-44cf-8e3a-9d8b5aa1b098).html",
+    "https://biblio.vub.ac.be/vubir/pattern-matching-without-k(6a986436-878e-4a7b-b1f8-441186fa1cc4).html"
+  ],
+  "abstract": "Dependent pattern matching is an intuitive way to write programs and proofs in dependently typed languages. It is reminiscent of both pattern matching in functional languages and case analysis in on-paper mathematics. However, in general it is incompatible with new type theories such as homotopy type theory (HoTT). As a consequence, proofs in such theories are typically harder to write and to understand. The source of this incompatibility is the reliance of dependent pattern matching on the so-called K axiom - also known as the uniqueness of identity proofs - which is inadmissible in HoTT. The Agda language supports an experimental criterion to detect definitions by pattern matching that make use of the K axiom, but so far it lacked a formal correctness proof. In this paper, we propose a new criterion for dependent pattern matching without K, and prove it correct by a translation to eliminators in the style of Goguen et al. (2006). Our criterion both allows more good definitions than existing proposals, and solves a previously undetected problem in the criterion offered by Agda. It has been implemented in Agda and is the first to be supported by a formal proof. Thus it brings the benefits of dependent pattern matching to contexts where we cannot assume K, such as HoTT. It also points the way to new forms of dependent pattern matching, for example on higher inductive types.",
+  "is_oa": true,
+  "key": "doi:10.1145/2628136.2628139",
+  "paper_id": "74cd8737e5bc",
+  "discovered_at": "2026-12-07T23:20:35.452537+00:00"
+}

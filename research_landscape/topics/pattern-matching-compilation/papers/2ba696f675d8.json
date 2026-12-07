@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2169761811",
+  "openalex_id": "W2169761811",
+  "title": "Unboxed objects and polymorphic typing",
+  "authors": [
+    "Xavier Leroy"
+  ],
+  "year": 1992,
+  "published_date": "1992-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/143165.143205",
+  "url": "https://doi.org/10.1145/143165.143205",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/143165.143205",
+  "source_urls": [
+    "https://hal.inria.fr/hal-01499973/file/unboxed-polymorphism.pdf",
+    "https://inria.hal.science/hal-01499973",
+    "https://dl.acm.org/doi/pdf/10.1145/143165.143205",
+    "https://doi.org/10.1145/143165.143205"
+  ],
+  "abstract": "This paper presents a program transformation that allows languages with polymorphic typing (e.g. ML) to be implemented with unboxed, multi-word data representations. The transformation introduces coercions between various representations, based on a typing derivation. A prototype ML compiler utilizing this transformation demonstrates important speedups.",
+  "is_oa": true,
+  "key": "doi:10.1145/143165.143205",
+  "paper_id": "2ba696f675d8",
+  "discovered_at": "2026-12-07T23:20:35.413928+00:00"
+}

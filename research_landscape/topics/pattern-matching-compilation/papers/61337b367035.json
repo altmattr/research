@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2152891587",
+  "openalex_id": "W2152891587",
+  "title": "The Under-Performing Unfold: A new approach to optimising corecursive programs",
+  "authors": [
+    "Jennifer Hackett",
+    "Graham Hutton",
+    "Mauro Jaskelioff"
+  ],
+  "year": 2013,
+  "published_date": "2013-08-28",
+  "venue": "Implementation and Application of Functional Languages",
+  "venue_id": "S4306418865",
+  "doi": "10.1145/2620678.2620679",
+  "url": "https://doi.org/10.1145/2620678.2620679",
+  "pdf_url": "https://eprints.nottingham.ac.uk/28183/",
+  "source_urls": [
+    "https://eprints.nottingham.ac.uk/28183/",
+    "http://dl.acm.org/citation.cfm?doid=2620678.2620679",
+    "https://nottingham-repository.worktribe.com/output/1004333"
+  ],
+  "abstract": "This paper presents a new approach to optimising corecursive programs by factorisation. In particular, we focus on programs written using the corecursion operator unfold. We use and expand upon the proof techniques of guarded coinduction and unfold fusion, capturing a pattern of generalising coinductive hypotheses by means of abstraction and representation functions. The pattern we observe is simple, has not been observed before, and is widely applicable. We develop a general program factorisation theorem from this pattern, demonstrating its utility with a range of practical examples.",
+  "is_oa": true,
+  "key": "doi:10.1145/2620678.2620679",
+  "paper_id": "61337b367035",
+  "discovered_at": "2026-12-07T23:20:35.526975+00:00"
+}

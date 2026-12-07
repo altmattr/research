@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2751258960",
+  "openalex_id": "W2751258960",
+  "title": "Scaling up functional programming education: under the hood of the OCaml MOOC",
+  "authors": [
+    "Benjamin Canou",
+    "Roberto Di Cosmo",
+    "Grégoire Henry"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3110248",
+  "url": "https://doi.org/10.1145/3110248",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110248&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=3110248&type=pdf",
+    "https://doi.org/10.1145/3110248"
+  ],
+  "abstract": "This article describes the key innovations used in the massive open online course ``Introduction to Functional Programming using OCaml'' that has run since the fall semester of 2015. A fully in-browser development environment with an integrated grader provides an exceptional level of feedback to the learners. A functional library of grading combinators greatly simplifies the notoriously complex task of writing test suites for the exercises, and provides static type-safety guarantees on the tested user code. Even the error-prone manual process of importing the course content in the learning platform has been replaced by a functional program that describes the course and statically checks its contents. A detailed statistical analysis of the data collected during and after the course assesses the effectiveness of these innovations.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110248",
+  "paper_id": "4fc11cf848d1",
+  "discovered_at": "2026-12-07T23:20:35.466537+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2761091821",
+  "openalex_id": "W2761091821",
+  "title": "Copattern matching and first-class observations in OCaml, with a macro",
+  "authors": [
+    "Paul Laforgue",
+    "Yann Régis-Gianas"
+  ],
+  "year": 2017,
+  "published_date": "2017-10-09",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/3131851.3131869",
+  "url": "https://doi.org/10.1145/3131851.3131869",
+  "pdf_url": "https://inria.hal.science/hal-01653261/document",
+  "source_urls": [
+    "https://inria.hal.science/hal-01653261/document",
+    "https://inria.hal.science/hal-01653261"
+  ],
+  "abstract": "Infinite data structures are elegantly defined by means of copattern matching, a dual construction to pattern matching that expresses the outcomes of the observations of an infinite structure. We extend the OCaml programming language with copatterns, exploiting the duality between pattern matching and copattern matching. Provided that a functional programming language has GADTs, every copattern matching can be transformed into a pattern matching via a purely local syntactic transformation, a macro. The development of this extension leads us to a generalization of previous calculus of copatterns: the introduction of first-class observation queries. We study this extension both from a formal and practical point of view.",
+  "is_oa": true,
+  "key": "doi:10.1145/3131851.3131869",
+  "paper_id": "fa821944dba4",
+  "discovered_at": "2026-12-07T23:20:35.450505+00:00"
+}

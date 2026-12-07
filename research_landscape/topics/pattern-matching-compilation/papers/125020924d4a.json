@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2011941456",
+  "openalex_id": "W2011941456",
+  "title": "A new look at pattern matching in abstract data types",
+  "authors": [
+    "Pedro Palao-Gostanza",
+    "Ricardo Peña",
+    "Manuel A. Nunez"
+  ],
+  "year": 1996,
+  "published_date": "1996-06-15",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/232627.232641",
+  "url": "https://doi.org/10.1145/232627.232641",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/232629.232641",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/232629.232641",
+    "https://doi.org/10.1145/232627.232641"
+  ],
+  "abstract": "In this paper we present a construction smoothly integrating pattern matching with abstract data types. We review some previous proposals [19, 23, 20, 6, 1] and their drawbacks, and show how our proposal can solve them. In particular we pay attention to equational reasoning about programs containing this new facility. We also give its formal syntax and semantics, as well as some guidelines in order to compile the construction efficiently.",
+  "is_oa": true,
+  "key": "doi:10.1145/232627.232641",
+  "paper_id": "125020924d4a",
+  "discovered_at": "2026-12-07T23:20:35.364012+00:00",
+  "arxiv_id": ""
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2161139886",
+  "openalex_id": "W2161139886",
+  "title": "π-RED + An interactive compiling graph reduction system for an applied λ-calculus",
+  "authors": [
+    "Dietmar Gärtner",
+    "Werner E. Kluge"
+  ],
+  "year": 1996,
+  "published_date": "1996-09-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796800001957",
+  "url": "https://doi.org/10.1017/s0956796800001957",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/62EC6AD594AB3E2892594304C5F9B032/S0956796800001957a.pdf/div-class-title-red-span-class-sup-span-an-interactive-compiling-graph-reduction-system-for-an-applied-calculus-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/62EC6AD594AB3E2892594304C5F9B032/S0956796800001957a.pdf/div-class-title-red-span-class-sup-span-an-interactive-compiling-graph-reduction-system-for-an-applied-calculus-div.pdf",
+    "https://doi.org/10.1017/s0956796800001957"
+  ],
+  "abstract": "This paper describes a compiling graph reduction system which realizes the reduction semantics of a fully-fledged applied λ-calculus. High-level functional programs are conceptually executed as sequences of program transformations governed by full β-reductions. They may be carried out step-by-step, and intermediate programs may be displayed in high-level notation, rendering the system suitable for interactive program design, high-level debugging, and also for teaching basic programming language concepts and language interpretation. Run-time efficiency for production runs is achieved by means of an abstract stack machine ASM which serves as an intermediate level of code generation. It employs multiple stacks for reasonably fast function calls, optimized tail-end recursions, and earliest possible releases of subgraphs that are no longer needed. The ASM involves an interpreter if and only if potential naming conflicts need to be resolved when reducing partial function applications.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800001957",
+  "paper_id": "bb4944aff3f2",
+  "discovered_at": "2026-12-07T23:20:35.525039+00:00"
+}

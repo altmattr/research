@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2057455870",
+  "openalex_id": "W2057455870",
+  "title": "Code generation using tree matching and dynamic programming",
+  "authors": [
+    "Alfred V. Aho",
+    "Mahadevan Ganapathi",
+    "Steven W. K. Tjiang"
+  ],
+  "year": 1989,
+  "published_date": "1989-10-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/69558.75700",
+  "url": "https://doi.org/10.1145/69558.75700",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/69558.75700",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/69558.75700",
+    "https://doi.org/10.1145/69558.75700"
+  ],
+  "abstract": "Compiler-component generators, such as lexical analyzer generators and parser generators, have long been used to facilitate the construction of compilers. A tree-manipulation language called twig has been developed to help construct efficient code generators. Twig transforms a tree-translation scheme into a code generator that combines a fast top-down tree-pattern matching algorithm with dynamic programming. Twig has been used to specify and construct code generators for several experimental compilers targeted for different machines.",
+  "is_oa": true,
+  "key": "doi:10.1145/69558.75700",
+  "paper_id": "5e4720bcc1b3",
+  "discovered_at": "2026-12-07T23:20:35.397960+00:00",
+  "arxiv_id": ""
+}

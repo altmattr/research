@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2136875258",
+  "openalex_id": "W2136875258",
+  "title": "Sparse matrix representations in a functional language",
+  "authors": [
+    "Philip W. Grant",
+    "J. A. Sharp",
+    "M.F. Webster",
+    "X. Zhang"
+  ],
+  "year": 1996,
+  "published_date": "1996-01-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s095679680000160x",
+  "url": "https://doi.org/10.1017/s095679680000160x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/669431E9C12EDC16F02603D833FAC31B/S095679680000160Xa.pdf/div-class-title-sparse-matrix-representations-in-a-functional-language-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/669431E9C12EDC16F02603D833FAC31B/S095679680000160Xa.pdf/div-class-title-sparse-matrix-representations-in-a-functional-language-div.pdf",
+    "https://doi.org/10.1017/s095679680000160x"
+  ],
+  "abstract": "This paper investigates several sparse matrix representation schemes and associated algorithms in Haskell for solving linear systems of equations arising from solving realistic computational fluid dynamics problems using a finite element algorithm. This work complements that of Wainwright and Sexton (1992) in that a Choleski direct solver (with an emphasis on its forward/backward substitution steps) is examined. Experimental evidence comparing time and space efficiency of these matrix representation schemes is reported, together with associated forward/backward substitution implementations. Our results are in general agreement with Wainwright and Sexton's.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679680000160x",
+  "paper_id": "98ab007ee668",
+  "discovered_at": "2026-12-07T23:20:35.523212+00:00"
+}

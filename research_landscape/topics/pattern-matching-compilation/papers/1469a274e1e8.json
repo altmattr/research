@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2145738007",
+  "openalex_id": "W2145738007",
+  "title": "Type-indexed data types",
+  "authors": [
+    "Ralf Thomas Walter Hinze",
+    "Johan T. Jeuring",
+    "Andres Löh"
+  ],
+  "year": 2004,
+  "published_date": "2004-03-29",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2003.07.001",
+  "url": "https://doi.org/10.1016/j.scico.2003.07.001",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642304000152/pdf",
+  "source_urls": [
+    "https://dspace.library.uu.nl/handle/1874/20865",
+    "http://dspace.library.uu.nl:8080/handle/1874/2593",
+    "https://www.sciencedirect.com/science/article/pii/S0167642304000152/pdf",
+    "https://doi.org/10.1016/j.scico.2003.07.001"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2003.07.001",
+  "paper_id": "1469a274e1e8",
+  "discovered_at": "2026-12-07T23:20:35.513663+00:00"
+}

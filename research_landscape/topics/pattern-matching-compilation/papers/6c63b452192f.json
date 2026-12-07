@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4414990075",
+  "openalex_id": "W4414990075",
+  "title": "Total Type Classes",
+  "authors": [
+    "Robert Weingart",
+    "Nicolas Wu"
+  ],
+  "year": 2025,
+  "published_date": "2025-10-09",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/3759164.3759349",
+  "url": "https://doi.org/10.1145/3759164.3759349",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3759164.3759349",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3759164.3759349",
+    "https://doi.org/10.1145/3759164.3759349"
+  ],
+  "abstract": "In Haskell, type classes can act like functions from types to terms. However, unlike for functions, there is no way for the programmer to ask the compiler to verify that classes pattern-match exhaustively on their arguments, and their usage must always be marked by a constraint even when they are exhaustive. This paper introduces the notion of total type classes and, more generally, total constraints , which allow the programmer to describe a set of instances whose existence can be verified by inspecting the instance declarations of the class, instead of on a case-by-case basis when a specific instance is demanded. To achieve this functionality, our implementation records the missing constraints during typechecking and then modifies the typechecked program, rewriting it as though the programmer had included the constraints.",
+  "is_oa": true,
+  "key": "doi:10.1145/3759164.3759349",
+  "paper_id": "6c63b452192f",
+  "discovered_at": "2026-12-07T23:20:35.456560+00:00"
+}

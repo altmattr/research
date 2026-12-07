@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2088006200",
+  "openalex_id": "W2088006200",
+  "title": "Implementing monads for C++ template metaprograms",
+  "authors": [
+    "Ábel Sinkovics",
+    "Zoltán Porkoláb"
+  ],
+  "year": 2013,
+  "published_date": "2013-01-23",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2013.01.002",
+  "url": "https://doi.org/10.1016/j.scico.2013.01.002",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642313000051/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642313000051/pdf",
+    "https://doi.org/10.1016/j.scico.2013.01.002"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2013.01.002",
+  "paper_id": "3cc5a412a30a",
+  "discovered_at": "2026-12-07T23:20:35.433366+00:00"
+}

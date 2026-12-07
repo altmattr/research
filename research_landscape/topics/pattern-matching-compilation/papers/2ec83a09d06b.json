@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2043140003",
+  "openalex_id": "W2043140003",
+  "title": "SeByte: Scalable clone and similarity search for bytecode",
+  "authors": [
+    "Iman Keivanloo",
+    "Chanchal Kumar Roy",
+    "Juergen Rilling"
+  ],
+  "year": 2013,
+  "published_date": "2013-11-11",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2013.10.006",
+  "url": "https://doi.org/10.1016/j.scico.2013.10.006",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642313002773/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642313002773/pdf",
+    "https://doi.org/10.1016/j.scico.2013.10.006"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2013.10.006",
+  "paper_id": "2ec83a09d06b",
+  "discovered_at": "2026-12-07T23:20:35.434284+00:00"
+}

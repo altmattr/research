@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W3003972248",
+  "openalex_id": "W3003972248",
+  "title": "Optimizing direct threaded code by selective inlining",
+  "authors": [
+    "Ian Piumarta",
+    "Fabio Riccardi"
+  ],
+  "year": 1998,
+  "published_date": "1998-05-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/277652.277743",
+  "url": "https://doi.org/10.1145/277652.277743",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/277652.277743",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/277652.277743",
+    "https://doi.org/10.1145/277652.277743"
+  ],
+  "abstract": "Achieving good performance in bytecoded language interpreters is difficult without sacrificing both simplicity and portability. This is due to the complexity of dynamic translation (\"just-in-time compilation\") of bytecodes into native code, which is the mechanism employed universally by high-performance interpreters. We demonstrate that a few simple techniques make it possible to create highly-portable dynamic translators that can attain as much as 70% the performance of optimized C for certain numerical computations. Translators based on such techniques can offer respectable performance without sacrificing either the simplicity or portability of much slower \"pure\" bytecode interpreters.",
+  "is_oa": true,
+  "key": "doi:10.1145/277652.277743",
+  "paper_id": "9f56b75f093c",
+  "discovered_at": "2026-12-07T23:20:35.509209+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2003868390",
+  "openalex_id": "W2003868390",
+  "title": "ALGORITHMS, Robert Sedgewick, Addison‐Wesley Publishing Company, 1983. No. of pages: 552. Price: £13·95",
+  "authors": [
+    "L. B. Wilson"
+  ],
+  "year": 1984,
+  "published_date": "1984-05-01",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.4380140510",
+  "url": "https://doi.org/10.1002/spe.4380140510",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.4380140510",
+  "source_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.4380140510",
+    "https://doi.org/10.1002/spe.4380140510"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.4380140510",
+  "paper_id": "441180417898",
+  "discovered_at": "2026-12-07T23:20:35.478772+00:00"
+}

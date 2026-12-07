@@ -1,5 +1,19 @@
 #!/usr/bin/env python3
-"""Shared helpers for the research landscape generator."""
+"""Shared helpers for the research landscape generator.
+
+Storage, per topic (`topics/<topic>/`):
+
+  topic.yaml           search terms, venues, filters, fields
+  guidance.md          the researcher's guidance
+  papers/<id>.json     paper metadata from discovery
+  reviews/<id>.md      the agent's review: the source of truth for decisions
+  cache/<id>.txt|pdf   fetched full text (git-ignored, disposable)
+  cache/<id>.missing   the last automatic fetch found no full text
+
+Everything else is derived: a paper is pending until it has a final review,
+and it needs a source (a human download) when it needs full text, none is
+cached, and an automatic fetch has already failed.
+"""
 
 from __future__ import annotations
 
@@ -7,18 +21,15 @@ import hashlib
 import json
 import os
 import re
-import sys
 import tempfile
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Optional
+from typing import Any, Dict, List, Optional
 
-try:
-    import yaml  # type: ignore
-except Exception as exc:  # pragma: no cover - environment guard
-    raise SystemExit("PyYAML is required. Install with: pip install pyyaml") from exc
+import yaml
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+LIBRARY = PROJECT_ROOT / "library"
 
 DEFAULT_SITE_CONFIG = {
     "site": {
@@ -28,37 +39,17 @@ DEFAULT_SITE_CONFIG = {
         "contact_email": "",
     },
     "discovery": {
-        "providers": ["openalex", "semantic_scholar", "crossref"],
         "timeout_seconds": 30,
         "retries": 2,
-        "overlap_days": 14,
-        "max_results_per_topic": 50,
-        "user_agent": "research-landscape-generator/1.0",
+        "max_results_per_term": 200,
     },
     "review": {
-        "agent": "review",
-        "profile": "",
         "max_papers_per_run": 10,
-        "delay_seconds": 1,
-        "prompt_version": "1",
-        "max_text_chars": 15000,
-        "timeout_seconds": 600,
-        "model": "",
-        "abstract_screen": {
-            "enabled": True,
-            "agent": "screen",
-            "profile": "",
-            "model": "",
-            "min_abstract_chars": 200,
-            "max_abstract_chars": 5000,
-        },
+        "min_abstract_chars": 200,
+        "max_abstract_chars": 5000,
     },
     "narrative": {
-        "agent": "summarise",
-        "profile": "",
-        "model": "",
         "max_papers": 30,
-        "stale_days": 30,
     },
 }
 
@@ -67,12 +58,11 @@ class ConfigError(RuntimeError):
     """Raised when a project configuration file is invalid."""
 
 
+# ---------------------------------------------------------------- files
+
+
 def now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
-
-
-def today_iso() -> str:
-    return date.today().isoformat()
 
 
 def ensure_dir(path: Path) -> Path:
@@ -80,72 +70,18 @@ def ensure_dir(path: Path) -> Path:
     return path
 
 
-def deep_merge(base: Dict[str, Any], override: Dict[str, Any]) -> Dict[str, Any]:
-    out = dict(base)
-    for key, value in override.items():
-        if isinstance(value, dict) and isinstance(out.get(key), dict):
-            out[key] = deep_merge(out[key], value)
-        else:
-            out[key] = value
-    return out
-
-
 def load_yaml(path: Path, default: Any = None) -> Any:
     if not path.exists():
         return default
-    text = path.read_text(encoding="utf-8")
-    if not text.strip():
-        return default
-    data = yaml.safe_load(text)
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
     return default if data is None else data
-
-
-def load_env_file(path: Optional[Path] = None) -> Dict[str, str]:
-    """Load simple KEY=VALUE pairs without overriding the real environment."""
-    env_path = path or PROJECT_ROOT / ".env"
-    if not env_path.exists():
-        return {}
-    loaded: Dict[str, str] = {}
-    for raw_line in env_path.read_text(encoding="utf-8", errors="replace").splitlines():
-        line = raw_line.strip()
-        if not line or line.startswith("#"):
-            continue
-        if line.startswith("export "):
-            line = line[7:].lstrip()
-        key, separator, value = line.partition("=")
-        key = key.strip()
-        value = value.strip()
-        if not separator or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", key):
-            continue
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in {"'", '"'}:
-            quote = value[0]
-            value = value[1:-1]
-            if quote == '"':
-                value = (
-                    value.replace("\\n", "\n")
-                    .replace("\\r", "\r")
-                    .replace("\\t", "\t")
-                    .replace('\\"', '"')
-                    .replace("\\\\", "\\")
-                )
-        else:
-            value = value.split(" #", 1)[0].strip()
-        loaded[key] = value
-        os.environ.setdefault(key, value)
-    return loaded
-
-
-ENV_FILE = PROJECT_ROOT / ".env"
-load_env_file(ENV_FILE)
 
 
 def load_json(path: Path, default: Any = None) -> Any:
     if not path.exists():
         return default
     text = path.read_text(encoding="utf-8")
-    if not text.strip():
-        return default
-    return json.loads(text)
+    return json.loads(text) if text.strip() else default
 
 
 def atomic_write_text(path: Path, text: str) -> None:
@@ -166,38 +102,46 @@ def atomic_write_json(path: Path, data: Any) -> None:
     atomic_write_text(path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
-def atomic_write_yaml(path: Path, data: Any) -> None:
-    atomic_write_text(path, yaml.safe_dump(data, allow_unicode=True, sort_keys=False))
+def rel(path: Path) -> str:
+    """Path relative to the project root when possible, for printing."""
+    try:
+        return path.resolve().relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        return str(path)
+
+
+# ---------------------------------------------------------------- config
+
+
+def _deep_merge(base: Dict[str, Any], override: Dict[str, Any]) -> Dict[str, Any]:
+    out = dict(base)
+    for key, value in override.items():
+        out[key] = _deep_merge(out[key], value) if isinstance(value, dict) and isinstance(out.get(key), dict) else value
+    return out
 
 
 def load_site_config() -> Dict[str, Any]:
-    raw = load_yaml(PROJECT_ROOT / "config" / "site.yaml", {}) or {}
-    return deep_merge(DEFAULT_SITE_CONFIG, raw)
+    return _deep_merge(DEFAULT_SITE_CONFIG, load_yaml(PROJECT_ROOT / "config" / "site.yaml", {}) or {})
 
 
 def load_global_config() -> Dict[str, Any]:
     data = load_yaml(PROJECT_ROOT / "config" / "global.yaml", {}) or {}
-    if not isinstance(data.get("fields"), list):
-        raise ConfigError("config/global.yaml must contain a 'fields' list")
-    if not isinstance(data.get("filters"), list):
-        raise ConfigError("config/global.yaml must contain a 'filters' list")
+    for key in ("fields", "filters"):
+        if not isinstance(data.get(key), list):
+            raise ConfigError(f"config/global.yaml must contain a '{key}' list")
     return data
 
 
-def load_venues() -> Dict[str, Any]:
-    data = load_yaml(PROJECT_ROOT / "config" / "venues.yaml", {}) or {}
-    return data if isinstance(data, dict) else {}
-
-
-def topics_dir() -> Path:
-    return PROJECT_ROOT / "topics"
-
-
 def iter_topic_dirs() -> List[Path]:
-    root = topics_dir()
-    if not root.exists():
-        return []
-    return sorted([p for p in root.iterdir() if p.is_dir() and (p / "topic.yaml").exists()])
+    root = PROJECT_ROOT / "topics"
+    return sorted(p for p in root.iterdir() if (p / "topic.yaml").exists()) if root.exists() else []
+
+
+def get_topic_dir(topic_id: str) -> Path:
+    path = PROJECT_ROOT / "topics" / topic_id
+    if not (path / "topic.yaml").exists():
+        raise ConfigError(f"Unknown topic: {topic_id}")
+    return path
 
 
 def load_topic(topic_dir: Path) -> Dict[str, Any]:
@@ -206,61 +150,61 @@ def load_topic(topic_dir: Path) -> Dict[str, Any]:
         raise ConfigError(f"{topic_dir / 'topic.yaml'} must contain a mapping")
     data.setdefault("id", topic_dir.name)
     data.setdefault("title", data["id"].replace("-", " ").title())
-    data.setdefault("providers", [])
-    data.setdefault("preferred_venues", [])
-    data.setdefault("search_terms", [])
-    data.setdefault("topic_filters", [])
-    data.setdefault("subquestions", [])
-    if "specific_guidance" not in data and "important_questions" in data:
-        data["specific_guidance"] = data["important_questions"]
-    data.setdefault("specific_guidance", [])
-    guidance_path = topic_dir / "guidance.md"
-    if guidance_path.exists():
-        guidance = guidance_path.read_text(encoding="utf-8", errors="replace").strip()
-        if guidance:
-            data["specific_guidance"] = guidance
-    data.setdefault("display_fields", [])
+    for key in ("search_terms", "preferred_venues", "topic_filters", "topic_fields", "subquestions"):
+        data[key] = data.get(key) or []
+    guidance = topic_dir / "guidance.md"
+    data["guidance"] = guidance.read_text(encoding="utf-8").strip() if guidance.exists() else ""
     return data
 
 
+def _substitute(text: str, **values: Any) -> str:
+    return re.sub(r"\{\{\s*(\w+)\s*\}\}", lambda m: str(values.get(m.group(1), m.group(0))), text)
+
+
 def build_filters(topic: Dict[str, Any], global_cfg: Dict[str, Any]) -> List[Dict[str, str]]:
-    topic_name = str(topic.get("title") or topic.get("id"))
-    filters: List[Dict[str, str]] = []
-    for item in global_cfg.get("filters", []) or []:
-        filters.append(
-            {
-                "id": str(item.get("id")),
-                "question": substitute(str(item.get("question") or ""), topic=topic_name),
-                "instruction": str(item.get("instruction") or ""),
-            }
-        )
-    for item in topic.get("topic_filters", []) or []:
-        filters.append(
-            {
-                "id": str(item.get("id")),
-                "question": substitute(str(item.get("question") or ""), topic=topic_name),
-                "instruction": str(item.get("instruction") or ""),
-            }
-        )
-    return filters
+    """Global filters followed by the topic's own `topic_filters`."""
+    name = str(topic.get("title") or topic.get("id"))
+    return [
+        {
+            "id": str(item.get("id")),
+            "question": _substitute(str(item.get("question") or ""), topic=name),
+            "instruction": str(item.get("instruction") or ""),
+        }
+        for item in list(global_cfg.get("filters") or []) + list(topic["topic_filters"])
+    ]
 
 
-def get_topic_dir(topic_id: str) -> Path:
-    path = topics_dir() / topic_id
-    if not (path / "topic.yaml").exists():
-        raise ConfigError(f"Unknown topic: {topic_id}")
-    return path
+def build_fields(topic: Dict[str, Any], global_cfg: Dict[str, Any]) -> List[Dict[str, str]]:
+    """Global core fields followed by the topic's own `topic_fields`."""
+    out: List[Dict[str, str]] = []
+    seen = set()
+    for item in list(global_cfg.get("fields") or []) + list(topic["topic_fields"]):
+        field_id = str(item.get("id") or "").strip()
+        if field_id and field_id not in seen:
+            seen.add(field_id)
+            out.append({"id": field_id, "label": str(item.get("label") or field_id), "instruction": str(item.get("instruction") or "")})
+    return out
 
 
-def slugify(value: str) -> str:
-    value = value.lower().strip()
-    value = re.sub(r"[^a-z0-9]+", "-", value)
-    return value.strip("-") or "item"
+def topic_indexes(topic: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Index declarations from topic.yaml (`indexes:`); empty for most topics."""
+    return [
+        {
+            "id": str(item["id"]),
+            "file": str(item.get("file") or f"{item['id']}.yaml"),
+            "question": str(item.get("question") or ""),
+            "values": [str(value) for value in item.get("values") or []],
+        }
+        for item in topic.get("indexes") or []
+        if item.get("id")
+    ]
+
+
+# ---------------------------------------------------------------- papers
 
 
 def normalize_title(value: str) -> str:
-    value = (value or "").lower()
-    value = re.sub(r"[^a-z0-9\s]", " ", value)
+    value = re.sub(r"[^a-z0-9\s]", " ", (value or "").lower())
     return re.sub(r"\s+", " ", value).strip()
 
 
@@ -268,492 +212,205 @@ def canonical_key(paper: Dict[str, Any]) -> str:
     doi = str(paper.get("doi") or "").strip().lower()
     if doi:
         return f"doi:{doi}"
-    for field in ("source_id", "openalex_id", "semantic_scholar_id", "arxiv_id"):
+    for field in ("source_id", "openalex_id"):
         value = str(paper.get(field) or "").strip()
         if value:
             return f"{field}:{value.lower()}"
-    title = normalize_title(str(paper.get("title") or ""))
-    year = paper.get("year") or "unknown"
-    if title:
-        return f"title:{title}|year:{year}"
-    url = str(paper.get("url") or "").strip().lower()
-    if url:
-        return f"url:{url}"
-    return "unknown:" + hashlib.sha1(json.dumps(paper, sort_keys=True).encode()).hexdigest()[:16]
-
-
-def stable_id(*parts: Any, length: int = 12) -> str:
-    raw = "|".join(str(part) for part in parts)
-    return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:length]
-
-
-PAPER_ID_LENGTH = 12
-HUMAN_REVIEW_PLACEHOLDER = (
-    "<!-- Freeform notes. This section is preserved when the auto review is regenerated, "
-    "and takes precedence in the narrative. -->"
-)
+    return f"title:{normalize_title(str(paper.get('title') or ''))}|year:{paper.get('year') or 'unknown'}"
 
 
 def paper_id(value: Any) -> str:
     if isinstance(value, dict):
-        existing = str(value.get("paper_id") or "").strip()
-        if existing:
-            return existing
-        key = str(value.get("key") or canonical_key(value))
-    else:
-        key = str(value or "")
-    return stable_id(key, length=PAPER_ID_LENGTH)
-
-
-def papers_dir(topic_dir: Path) -> Path:
-    return topic_dir / "papers"
+        if value.get("paper_id"):
+            return str(value["paper_id"])
+        value = value.get("key") or canonical_key(value)
+    return hashlib.sha1(str(value or "").encode("utf-8")).hexdigest()[:12]
 
 
 def paper_path(topic_dir: Path, value: Any) -> Path:
-    return papers_dir(topic_dir) / f"{paper_id(value)}.json"
+    return topic_dir / "papers" / f"{paper_id(value)}.json"
 
 
 def review_path(topic_dir: Path, value: Any) -> Path:
     return topic_dir / "reviews" / f"{paper_id(value)}.md"
 
 
-def screen_path(topic_dir: Path, value: Any) -> Path:
-    return topic_dir / "cache" / f"{paper_id(value)}.screen.json"
+def text_path(topic_dir: Path, value: Any) -> Path:
+    return topic_dir / "cache" / f"{paper_id(value)}.txt"
+
+
+def cached_pdf_path(topic_dir: Path, value: Any) -> Path:
+    return topic_dir / "cache" / f"{paper_id(value)}.pdf"
+
+
+def missing_marker(topic_dir: Path, value: Any) -> Path:
+    return topic_dir / "cache" / f"{paper_id(value)}.missing"
+
+
+def library_pdf_path(value: Any) -> Path:
+    """A PDF downloaded by hand: kept in git, shared by every topic."""
+    return LIBRARY / f"{paper_id(value)}.pdf"
+
+
+def has_text(topic_dir: Path, value: Any) -> bool:
+    path = text_path(topic_dir, value)
+    return path.exists() and path.stat().st_size > 200
 
 
 def load_papers(topic_dir: Path) -> List[Dict[str, Any]]:
-    folder = papers_dir(topic_dir)
-    if not folder.exists():
-        return []
-    papers: List[Dict[str, Any]] = []
-    for path in sorted(folder.glob("*.json")):
+    """Every paper in the topic, oldest discovery first."""
+    papers = []
+    for path in sorted((topic_dir / "papers").glob("*.json")):
         data = load_json(path, None)
-        if not isinstance(data, dict):
-            continue
-        data.setdefault("paper_id", path.stem)
-        data.setdefault("key", "")
-        papers.append(data)
+        if isinstance(data, dict):
+            data.setdefault("paper_id", path.stem)
+            papers.append(data)
+    papers.sort(key=lambda paper: str(paper.get("discovered_at") or ""))
     return papers
 
 
-def save_paper(topic_dir: Path, paper: Dict[str, Any]) -> Path:
+def save_paper(topic_dir: Path, paper: Dict[str, Any]) -> None:
     paper["paper_id"] = paper_id(paper)
-    path = paper_path(topic_dir, paper)
-    atomic_write_json(path, paper)
-    return path
+    atomic_write_json(paper_path(topic_dir, paper), paper)
 
 
 def find_paper(papers: List[Dict[str, Any]], value: str) -> Optional[Dict[str, Any]]:
-    needle = str(value or "").strip()
-    if not needle:
-        return None
-    for paper in papers:
-        if needle in {str(paper.get("paper_id") or ""), str(paper.get("key") or "")}:
-            return paper
-    return None
+    return next((p for p in papers if value in {str(p.get("paper_id") or ""), str(p.get("key") or "")}), None)
 
 
-def load_queue(topic_dir: Path) -> List[Dict[str, Any]]:
-    data = load_json(topic_dir / "queue.json", [])
-    return data if isinstance(data, list) else []
+def venue_shortener(venues: List[Dict[str, Any]]):
+    """Short display name for a paper's venue: the topic's configured `short`
+    (matched by OpenAlex source id, then by name), else an acronym in trailing
+    brackets, else the name itself."""
+    by_name = {normalize_title(str(v.get("name") or "")): str(v["short"]) for v in venues if v.get("short")}
+    by_id = {str(i): str(v["short"]) for v in venues if v.get("short") for i in v.get("openalex_ids") or []}
+
+    def short(venue: str, venue_id: str = "") -> str:
+        venue = str(venue or "").strip()
+        found = by_id.get(str(venue_id or "")) or by_name.get(normalize_title(venue))
+        if found:
+            return found
+        bracket = re.search(r"\(([A-Za-z][A-Za-z0-9&.+\- ]{1,15})\)\s*$", venue)
+        return bracket.group(1) if bracket else venue
+
+    return short
 
 
-def save_queue(topic_dir: Path, queue: List[Dict[str, Any]]) -> None:
-    atomic_write_json(topic_dir / "queue.json", queue)
+# ---------------------------------------------------------------- reviews
+
+REVIEW_SCHEMA = 3
+FINAL_DECISIONS = {"accepted_for_human_review", "desk_rejected"}
+ANSWERS = {"yes", "no", "uncertain"}
+FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n?(.*)\Z", re.S)
+SECTION_RE = re.compile(r"(?m)^#[ \t]+(.+?)[ \t]*$")
 
 
-def queue_entry(queue: List[Dict[str, Any]], value: Any) -> Optional[Dict[str, Any]]:
-    pid = paper_id(value)
-    return next((item for item in queue if item.get("paper_id") == pid), None)
+def derive_decision(stage: str, filters: Dict[str, Any]) -> str:
+    """Any "no" desk-rejects. An abstract-stage review with no "no" has only
+    passed screening and still needs a full-text review. A file with a missing
+    or malformed answer is "invalid": the paper stays pending until it is fixed."""
+    answers = [str(item.get("answer", "")).lower() if isinstance(item, dict) else "" for item in filters.values()]
+    if not answers or any(answer not in ANSWERS for answer in answers):
+        return "invalid"
+    if "no" in answers:
+        return "desk_rejected"
+    return "screen_passed" if stage == "abstract" else "accepted_for_human_review"
 
 
-def enqueue(
-    queue: List[Dict[str, Any]],
-    value: Any,
-    *,
-    action: str = "review",
-    reason: str = "new",
-    error: str = "",
-) -> Dict[str, Any]:
-    pid = paper_id(value)
-    entry = queue_entry(queue, value)
-    if entry is None:
-        entry = {
-            "paper_id": pid,
-            "action": action,
-            "reason": reason,
-            "attempts": 0,
-            "last_error": "",
-            "added_at": now_iso(),
-        }
-        queue.append(entry)
-    entry["action"] = action
-    entry["reason"] = reason
-    entry["last_error"] = error
-    entry["updated_at"] = now_iso()
-    return entry
+def top_level_sections(body: str) -> Dict[str, str]:
+    """Split Markdown into `# Heading` sections (lower-cased heading -> text)."""
+    matches = list(SECTION_RE.finditer(body or ""))
+    return {
+        match.group(1).strip().lower(): body[match.end() : matches[i + 1].start() if i + 1 < len(matches) else len(body)].strip()
+        for i, match in enumerate(matches)
+    }
 
 
-def dequeue(queue: List[Dict[str, Any]], value: Any) -> bool:
-    pid = paper_id(value)
-    before = len(queue)
-    queue[:] = [item for item in queue if item.get("paper_id") != pid]
-    return len(queue) != before
-
-
-def strip_human_placeholder(text: str) -> str:
+def strip_comments(text: str) -> str:
     return re.sub(r"(?s)<!--.*?-->", "", text or "").strip()
 
 
-FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n?(.*)\Z", re.S)
-AUTO_REVIEW_RE = re.compile(r"(?m)^#\s+Auto Review\s*$")
-HUMAN_REVIEW_RE = re.compile(r"(?m)^#\s+Human Review\s*$")
-
-
-def parse_review_document(text: str) -> Dict[str, Any]:
-    meta: Dict[str, Any] = {}
-    body = text or ""
-    match = FRONT_MATTER_RE.match(body)
-    if match:
-        try:
-            parsed = yaml.safe_load(match.group(1))
-            if isinstance(parsed, dict):
-                meta = parsed
-        except Exception:
-            meta = {}
-        body = match.group(2)
-    auto_match = AUTO_REVIEW_RE.search(body)
-    human_match = HUMAN_REVIEW_RE.search(body)
-    auto = ""
-    human = ""
-    if auto_match:
-        end = human_match.start() if human_match and human_match.start() > auto_match.end() else len(body)
-        auto = body[auto_match.end() : end].strip()
-    if human_match:
-        human = body[human_match.end() :].strip()
-    return {
-        "meta": meta,
-        "auto": auto,
-        "human": human,
-        "human_text": strip_human_placeholder(human),
-    }
-
-
-def _markdown_section(text: str, heading: str, next_heading: Optional[str]) -> str:
-    end = rf"(?=^##[ \t]+{re.escape(next_heading)}[ \t]*$|\Z)" if next_heading else r"\Z"
-    match = re.search(
-        rf"(?ms)^##[ \t]+{re.escape(heading)}[ \t]*$\n?(.*?){end}",
-        text or "",
-    )
-    return match.group(1).strip() if match else ""
-
-
-def parse_auto_review(text: str) -> Dict[str, Any]:
-    summary = _markdown_section(text, "Summary", "Filters")
-    if summary == "(none)":
-        summary = ""
-    filter_text = _markdown_section(text, "Filters", "Extracted fields")
-    field_text = _markdown_section(text, "Extracted fields", None)
-
-    filters: List[Dict[str, str]] = []
-    current: Optional[Dict[str, str]] = None
-    for raw in filter_text.splitlines():
-        line = raw.rstrip()
-        match = re.match(r"^-\s+\*\*(YES|NO|UNCERTAIN)\*\*\s*(?:\[([^\]]+)\]\s*)?(.*)$", line, re.I)
-        if match:
-            current = {
-                "id": (match.group(2) or "").strip(),
-                "question": match.group(3).strip(),
-                "answer": match.group(1).lower(),
-                "rationale": "",
-            }
-            filters.append(current)
-        elif current is not None and line.startswith("  "):
-            piece = line.strip()
-            if piece:
-                current["rationale"] = (current["rationale"] + "\n" + piece).strip()
-
-    fields: Dict[str, str] = {}
-    current_field: Optional[str] = None
-    for raw in field_text.splitlines():
-        line = raw.rstrip()
-        match = re.match(r"^-\s+\*\*(.+?):\*\*\s*(.*)$", line)
-        if match:
-            current_field = match.group(1).strip()
-            fields[current_field] = match.group(2).strip()
-        elif current_field is not None and line.strip():
-            fields[current_field] = (fields[current_field] + "\n" + line.strip()).strip()
-
-    return {"summary": summary, "filters": filters, "fields": fields}
-
-
 def load_review_record(topic_dir: Path, value: Any) -> Optional[Dict[str, Any]]:
+    """The parsed review file (see scripts/review.md), or None."""
     path = review_path(topic_dir, value)
     if not path.exists():
         return None
-    doc = parse_review_document(path.read_text(encoding="utf-8", errors="replace"))
-    meta = dict(doc["meta"])
-    if not meta:
+    match = FRONT_MATTER_RE.match(path.read_text(encoding="utf-8", errors="replace"))
+    if not match:
         return None
-    parsed = parse_auto_review(doc["auto"])
-    if parsed["summary"]:
-        meta["summary"] = parsed["summary"]
-    if parsed["filters"]:
-        meta["filters"] = parsed["filters"]
-    if parsed["fields"]:
-        meta["fields"] = parsed["fields"]
-    meta.setdefault("summary", "")
-    meta.setdefault("filters", [])
-    meta.setdefault("fields", {})
-    meta["failed_filters"] = [item.get("id") for item in meta["filters"] if item.get("answer") == "no"]
-    meta["uncertain_filters"] = [item.get("id") for item in meta["filters"] if item.get("answer") == "uncertain"]
-    meta["human"] = doc["human_text"]
-    meta["human_raw"] = doc["human"]
-    meta["auto"] = doc["auto"]
-    meta["review_file"] = path.relative_to(topic_dir).as_posix()
-    return meta
-
-
-def render_auto_review(paper: Dict[str, Any], review: Dict[str, Any]) -> str:
-    lines = [
-        f"**{paper.get('title') or paper.get('key') or 'Untitled'}**",
-        "",
-        f"- **Decision:** {review.get('decision', '')}",
-        f"- **Stage:** {review.get('stage') or 'full_text'}",
-        f"- **Confidence:** {review.get('confidence', '')}",
-        f"- **Model:** {review.get('model') or 'unknown'}",
-    ]
-    if review.get("agent_profile"):
-        lines.append(f"- **Agent profile:** {review['agent_profile']}")
-    lines += [
-        f"- **Year:** {paper.get('year', '')}",
-        f"- **Venue:** {paper.get('venue', '')}",
-        f"- **DOI:** {paper.get('doi', '')}",
-        f"- **URL:** {paper.get('url', '')}",
-        f"- **Reviewed:** {review.get('reviewed_at', '')}",
-        "",
-        "## Summary",
-        "",
-        str(review.get("summary") or "(none)"),
-        "",
-        "## Filters",
-        "",
-    ]
-    for item in review.get("filters", []) or []:
-        filter_id = f"[{item.get('id')}] " if item.get("id") else ""
-        lines.append(f"- **{str(item.get('answer', '')).upper()}** {filter_id}{item.get('question', '')}")
-        if item.get("rationale"):
-            lines.extend(f"  {line}" for line in str(item["rationale"]).splitlines())
-    lines += ["", "## Extracted fields", ""]
-    for key, value in (review.get("fields") or {}).items():
-        lines.append(f"- **{key}:** {value}")
-    return "\n".join(lines).rstrip() + "\n"
-
-
-def write_review_record(
-    topic_dir: Path,
-    paper: Dict[str, Any],
-    review: Dict[str, Any],
-    *,
-    model: str = "",
-    human_override: Optional[str] = None,
-) -> Path:
-    path = review_path(topic_dir, paper)
-    previous = parse_review_document(path.read_text(encoding="utf-8", errors="replace")) if path.exists() else {}
-    if human_override is not None:
-        human = human_override
-    else:
-        human = str(previous.get("human") or "")
-    if not human.strip():
-        human = HUMAN_REVIEW_PLACEHOLDER
-
-    content = dict(review)
-    content["model"] = str(content.get("model") or model or "unknown")
-    content["reviewed_at"] = content.get("reviewed_at") or now_iso()
-    content.setdefault("stage", "full_text")
-    content.setdefault("summary", "")
-    content.setdefault("filters", [])
-    content.setdefault("fields", {})
-    stored: Dict[str, Any] = {
-        "schema_version": 2,
-        "paper_id": paper_id(paper),
-        "paper_key": str(paper.get("key") or ""),
-        "title": str(paper.get("title") or ""),
-        "year": paper.get("year"),
-        "venue": paper.get("venue"),
-        "doi": paper.get("doi"),
-        "url": paper.get("url"),
-        "decision": content.get("decision", ""),
-        "stage": content.get("stage"),
-        "confidence": content.get("confidence", ""),
-        "model_decision": content.get("model_decision", ""),
-        "model": content["model"],
-        "reviewed_at": content["reviewed_at"],
-    }
-    front_matter = yaml.safe_dump(stored, allow_unicode=True, sort_keys=False).strip()
-    text = (
-        "---\n"
-        f"{front_matter}\n"
-        "---\n\n"
-        "# Auto Review\n\n"
-        f"{render_auto_review(paper, content)}"
-        "\n# Human Review\n\n"
-        f"{human.strip()}\n"
+    try:
+        meta = yaml.safe_load(match.group(1))
+    except yaml.YAMLError:
+        return None
+    if not isinstance(meta, dict) or not isinstance(meta.get("filters"), dict):
+        return None
+    sections = top_level_sections(match.group(2))
+    stage = str(meta.get("stage") or "full_text")
+    fields = meta.get("fields") if isinstance(meta.get("fields"), dict) else {}
+    record = dict(meta)
+    record.update(
+        {
+            "stage": stage,
+            "decision": derive_decision(stage, meta["filters"]),
+            "filters": [
+                {
+                    "id": str(key),
+                    "answer": str(item.get("answer", "")).lower() if isinstance(item, dict) else "",
+                    "rationale": str(item.get("rationale", "")).strip() if isinstance(item, dict) else "",
+                }
+                for key, item in meta["filters"].items()
+            ],
+            "fields": {str(k): "" if v is None else str(v).strip() for k, v in fields.items()},
+            "indexes": meta.get("indexes") if isinstance(meta.get("indexes"), dict) else {},
+            "summary": sections.get("summary", ""),
+            "review": sections.get("review", ""),
+            "human": strip_comments(sections.get("human review", "")),
+            "review_file": path.relative_to(topic_dir).as_posix(),
+        }
     )
-    atomic_write_text(path, text)
-    return path
+    return record
 
 
-def load_screen_cache(topic_dir: Path, value: Any) -> Dict[str, Any]:
-    data = load_json(screen_path(topic_dir, value), {})
-    return data if isinstance(data, dict) else {}
+# ---------------------------------------------------------------- derived status
 
 
-def save_screen_cache(topic_dir: Path, value: Any, screen: Dict[str, Any]) -> None:
-    atomic_write_json(screen_path(topic_dir, value), screen)
+def needs_full_text(paper: Dict[str, Any], review: Optional[Dict[str, Any]], site_cfg: Dict[str, Any]) -> bool:
+    """A pending paper needs full text once its abstract has passed screening,
+    or straight away if there is no usable abstract to screen."""
+    if review is not None:
+        return review["decision"] == "screen_passed" or review["stage"] == "full_text"
+    return len(str(paper.get("abstract") or "").strip()) < int(site_cfg["review"]["min_abstract_chars"])
 
 
-def substitute(text: str, **values: Any) -> str:
-    def repl(match: re.Match[str]) -> str:
-        return str(values.get(match.group(1), match.group(0)))
+def paper_status(topic_dir: Path, paper: Dict[str, Any], site_cfg: Dict[str, Any]) -> Dict[str, Any]:
+    """{review, decision, pending, needs_text, needs_source} for one paper.
+    needs_source means a human download: the worklist tried and failed."""
+    review = load_review_record(topic_dir, paper)
+    decision = review["decision"] if review else ""
+    pending = decision not in FINAL_DECISIONS
+    needs_text = pending and needs_full_text(paper, review, site_cfg)
+    return {
+        "review": review,
+        "decision": decision,
+        "pending": pending,
+        "needs_text": needs_text,
+        "needs_source": needs_text and missing_marker(topic_dir, paper).exists()
+        and not has_text(topic_dir, paper) and not library_pdf_path(paper).is_file(),
+    }
 
-    return re.sub(r"\{\{\s*([a-zA-Z0-9_]+)\s*\}\}", repl, text)
+
+# ---------------------------------------------------------------- rendering
 
 
 def render_markdown(text: str) -> str:
-    if not text or not text.strip():
-        return ""
-    text = re.sub(r"(?s)<!--.*?-->", "", text).strip()
-    if not text:
-        return ""
-    try:
-        import markdown  # type: ignore
+    import markdown
 
-        return markdown.markdown(
-            text,
-            extensions=["fenced_code", "tables", "sane_lists"],
-            output_format="html5",
-        )
-    except Exception:
-        import html
-
-        blocks = []
-        for block in re.split(r"\n\s*\n", text.strip()):
-            lines = [line for line in block.splitlines() if line.strip()]
-            if lines and all(re.match(r"^\s*[-*+]\s+", line) for line in lines):
-                items = [re.sub(r"^\s*[-*+]\s+", "", line) for line in lines]
-                blocks.append("<ul>\n" + "\n".join(f"<li>{html.escape(item)}</li>" for item in items) + "\n</ul>")
-            elif lines and all(re.match(r"^\s*\d+[.)]\s+", line) for line in lines):
-                items = [re.sub(r"^\s*\d+[.)]\s+", "", line) for line in lines]
-                blocks.append("<ol>\n" + "\n".join(f"<li>{html.escape(item)}</li>" for item in items) + "\n</ol>")
-            else:
-                blocks.append(f"<p>{html.escape(block).replace(chr(10), '<br>')}</p>")
-        return "\n".join(blocks)
-
-
-def strip_code_fences(text: str) -> str:
-    text = text.strip()
-    if text.startswith("```"):
-        lines = text.splitlines()
-        if lines and lines[0].startswith("```"):
-            lines = lines[1:]
-        if lines and lines[-1].strip() == "```":
-            lines = lines[:-1]
-        text = "\n".join(lines).strip()
-    return text
-
-
-def extract_json_object(text: str) -> Dict[str, Any]:
-    """Extract the first complete JSON object from model output."""
-    cleaned = strip_code_fences(text)
-    try:
-        data = json.loads(cleaned)
-        if isinstance(data, dict):
-            return data
-    except json.JSONDecodeError:
-        pass
-    start = cleaned.find("{")
-    if start < 0:
-        raise ValueError("no JSON object found")
-    depth = 0
-    in_string = False
-    escaped = False
-    for index in range(start, len(cleaned)):
-        char = cleaned[index]
-        if in_string:
-            if escaped:
-                escaped = False
-            elif char == "\\":
-                escaped = True
-            elif char == '"':
-                in_string = False
-            continue
-        if char == '"':
-            in_string = True
-        elif char == "{":
-            depth += 1
-        elif char == "}":
-            depth -= 1
-            if depth == 0:
-                candidate = cleaned[start : index + 1]
-                data = json.loads(candidate)
-                if isinstance(data, dict):
-                    return data
-                break
-    raise ValueError("could not parse a JSON object")
-
+    text = strip_comments(text)
+    return markdown.markdown(text, extensions=["fenced_code", "tables", "sane_lists"], output_format="html5") if text else ""
 
 
 def head_tail_text(text: str, max_chars: int) -> str:
     if max_chars <= 0 or len(text) <= max_chars:
         return text
     head = max(1, int(max_chars * 0.65))
-    tail = max(1, max_chars - head)
-    return text[:head] + "\n\n[... middle omitted ...]\n\n" + text[-tail:]
-
-
-def read_text(path: Path) -> str:
-    try:
-        return path.read_text(encoding="utf-8", errors="replace")
-    except FileNotFoundError:
-        return ""
-
-
-def write_log(name: str, message: str) -> None:
-    log_dir = PROJECT_ROOT / "state" / "logs"
-    ensure_dir(log_dir)
-    stamp = datetime.now().strftime("%Y-%m-%d")
-    line = f"{now_iso()} {message}\n"
-    with (log_dir / f"{name}-{stamp}.log").open("a", encoding="utf-8") as handle:
-        handle.write(line)
-
-
-def eprint(*args: Any) -> None:
-    print(*args, file=sys.stderr)
-
-
-def chunked(items: Iterable[Any], size: int) -> List[List[Any]]:
-    chunk: List[Any] = []
-    out: List[List[Any]] = []
-    for item in items:
-        chunk.append(item)
-        if len(chunk) >= size:
-            out.append(chunk)
-            chunk = []
-    if chunk:
-        out.append(chunk)
-    return out
-
-
-def paper_label(paper: Dict[str, Any]) -> str:
-    title = paper.get("title") or paper.get("key") or "Untitled"
-    year = paper.get("year")
-    return f"{title} ({year})" if year else str(title)
-
-
-def as_list(value: Optional[Any]) -> List[Any]:
-    if value is None:
-        return []
-    if isinstance(value, list):
-        return value
-    return [value]
+    return text[:head] + "\n\n[... middle omitted ...]\n\n" + text[-max(1, max_chars - head):]

@@ -20,6 +20,11 @@
   "key": "doi:10.1017/s0956796897002669",
   "paper_id": "7ce8532f7c04",
   "discovered_at": "2026-12-07T01:41:12.529194+00:00",
-  "updated_at": "2026-12-07T01:41:12.529202+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:42.190730+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/80E1A2C835A01963E05B125B41A7AC9E/S0956796897002669a.pdf/div-class-title-e-span-class-sc-quals-span-a-fast-parallel-implementation-of-a-lazy-language-div.pdf",
+    "https://doi.org/10.1017/s0956796897002669"
+  ],
+  "venue_id": "S12266929"
 }

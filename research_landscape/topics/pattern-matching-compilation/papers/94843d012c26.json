@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2953958793",
+  "openalex_id": "W2953958793",
+  "title": "Lazy counterfactual symbolic execution",
+  "authors": [
+    "William T. Hallahan",
+    "Anton Xue",
+    "Maxwell Troy Bland",
+    "Ranjit Jhala",
+    "Ružica Piskač"
+  ],
+  "year": 2019,
+  "published_date": "2019-06-08",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/3314221.3314618",
+  "url": "https://doi.org/10.1145/3314221.3314618",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314618",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3314221.3314618",
+    "https://doi.org/10.1145/3314221.3314618"
+  ],
+  "abstract": "We present counterfactual symbolic execution, a new approach that produces counterexamples that localize the causes of failure of static verification. First, we develop a notion of symbolic weak head normal form and use it to define lazy symbolic execution reduction rules for non-strict languages like Haskell. Second, we introduce counterfactual branching, a new method to identify places where verification fails due to imprecise specifications (as opposed to incorrect code). Third, we show how to use counterfactual symbolic execution to localize refinement type errors, by translating refinement types into assertions. We implement our approach in a new Haskell symbolic execution engine, G2, and evaluate it on a corpus of 7550 errors gathered from users of the LiquidHaskell refinement type system. We show that for 97.7% of these errors, G2 is able to quickly find counterexamples that show how the code or specifications must be fixed to enable verification.",
+  "is_oa": true,
+  "key": "doi:10.1145/3314221.3314618",
+  "paper_id": "94843d012c26",
+  "discovered_at": "2026-12-07T23:20:35.479444+00:00"
+}

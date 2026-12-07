@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2008369469",
+  "openalex_id": "W2008369469",
+  "title": "Incremental concrete syntax for embedded languages with support for separate compilation",
+  "authors": [
+    "Tom Dinkelaker",
+    "Michael Eichberg",
+    "Mira Mezini"
+  ],
+  "year": 2012,
+  "published_date": "2012-12-06",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2012.12.002",
+  "url": "https://doi.org/10.1016/j.scico.2012.12.002",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642312002134/pdf",
+  "source_urls": [
+    "http://tubiblio.ulb.tu-darmstadt.de/60795/",
+    "https://www.sciencedirect.com/science/article/pii/S0167642312002134/pdf",
+    "https://doi.org/10.1016/j.scico.2012.12.002"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2012.12.002",
+  "paper_id": "29195ece1f71",
+  "discovered_at": "2026-12-07T23:20:35.497955+00:00"
+}

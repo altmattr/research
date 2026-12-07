@@ -1,0 +1,35 @@
+{
+  "source": "openalex",
+  "source_id": "W3121932930",
+  "openalex_id": "W3121932930",
+  "title": "Progressive Raising in Multi-level IR",
+  "authors": [
+    "Lorenzo Chelini",
+    "Andi Drebes",
+    "Oleksandr Zinenko",
+    "Albert Cohen",
+    "Nicolas Vasilache",
+    "Tobias Grosser",
+    "Henk Corporaal"
+  ],
+  "year": 2021,
+  "published_date": "2021-02-27",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1109/cgo51591.2021.9370332",
+  "url": "https://doi.org/10.1109/cgo51591.2021.9370332",
+  "pdf_url": "https://inria.hal.science/hal-03139764v1/file/dd32563bc520e040f16d3ab1e369d6467ee2796e.pdf",
+  "source_urls": [
+    "https://inria.hal.science/hal-03139764v1/file/dd32563bc520e040f16d3ab1e369d6467ee2796e.pdf",
+    "https://research.tue.nl/en/publications/f0319beb-26a3-4797-849b-4b4b9d5b6cb0",
+    "https://inria.hal.science/hal-03139764",
+    "https://zenodo.org/record/4459184",
+    "https://doi.org/10.5281/zenodo.4459183",
+    "https://doi.org/10.5281/zenodo.4459184"
+  ],
+  "abstract": "Multi-level intermediate representations (IR) show great promise for lowering the design costs for domain-specific compilers by providing a reusable, extensible, and non-opini-onated framework for expressing domain-specific and high-level abstractions directly in the IR. But, while such frameworks support the progressive lowering of high-level representations to low-level IR, they do not raise in the opposite direction. Thus, the entry point into the compilation pipeline defines the highest level of abstraction for all subsequent transformations, limiting the set of applicable optimizations, in particular for general-purpose languages that are not semantically rich enough to model the required abstractions. We propose Progressive Raising, a complementary approach to the progressive lowering in multi-level IRs that raises from lower to higher-level abstractions to leverage domain-specific transformations for low-level representations. We further introduce Multilevel Tactics, our declarative approach for progressive raising, implemented on top of the MLIR framework, and demonstrate the progressive raising from affine loop nests specified in a general-purpose language to high-level linear algebra operations. Our raising paths leverage subsequent high-level domain-specific transformations with significant performance improvements.",
+  "is_oa": true,
+  "key": "doi:10.1109/cgo51591.2021.9370332",
+  "paper_id": "25f7b2d9608f",
+  "discovered_at": "2026-12-07T23:20:35.533057+00:00"
+}

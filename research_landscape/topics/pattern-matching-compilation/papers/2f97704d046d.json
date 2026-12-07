@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2168315159",
+  "openalex_id": "W2168315159",
+  "title": "Optimal code generation for expression trees: an application BURS theory",
+  "authors": [
+    "Eduardo Pelegri-Llopart",
+    "S. L. Graham"
+  ],
+  "year": 1988,
+  "published_date": "1988-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/73560.73586",
+  "url": "https://doi.org/10.1145/73560.73586",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/73560.73586",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/73560.73586",
+    "https://doi.org/10.1145/73560.73586"
+  ],
+  "abstract": "A Rewrite System is a collection of rewrite rules of the form α β where α and β are tree patterns. A rewrite system can be extended by associating a cost with each rewrite rule, and by defining the cost of a rewrite sequence as the sum of the costs of all the rewrite rules in the sequence. The REACHABILITY problem for a rewrite system R is, given an input tree T and a fixed goal tree G, to determine if there exists a rewrite sequence in R, rewriting T into G and, if so, to obtain one such sequence. The C-REACHABILITY problem is similar except that the obtained sequence must have minimal cost among all those sequences writing T into G. This paper introduces a class of rewrite systems called Bottom-Up Rewrite Systems (BURS), and a table-driven algorithm to solve REACHABILITY for member of the class. This algorithm is then modified to solve C-REACHABILITY and specialized for a subclass of BURS so that all cost manipulation is encoded into the tables and is not performed explicitly at solving time. The subclass extends the simple machine grammars [AGH84], rewrite systems used to describe target machine architectures for code generation, by allowing additional types of rewrite rules such as commutativity transformations. A table-driven code generator based on solving C-REACHABILITY has been implemented and tested with several machine descriptions. The code generator solves C-REACHABILITY faster than a comparable solver based on Graham-Glanville techniques [AGH84] (a non-optimal technique), yet requires only slightly larger tables. The code generator runs much faster than recent proposals to solve C-REACHABILITY that use pattern matching and deal with costs explicitly at solving time [AGT86, HeD87, WeW86]. The BURS theory generalizes and unifies the bottom-up approaches of Henry/Damron [HeD87] and Weisgerber/Wilhelm [WeW86].",
+  "is_oa": true,
+  "key": "doi:10.1145/73560.73586",
+  "paper_id": "2f97704d046d",
+  "discovered_at": "2026-12-07T23:20:35.403675+00:00"
+}

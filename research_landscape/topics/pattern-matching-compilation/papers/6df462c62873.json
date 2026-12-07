@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W3012366501",
+  "openalex_id": "W3012366501",
+  "title": "Effect handlers via generalised continuations",
+  "authors": [
+    "Daniel Hillerström",
+    "Sam Lindley",
+    "Robert Atkey"
+  ],
+  "year": 2020,
+  "published_date": "2020-03-16",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796820000040",
+  "url": "https://doi.org/10.1017/s0956796820000040",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DF590482FEE2F6888CD68B4B446E31D5/S0956796820000040a.pdf/div-class-title-effect-handlers-via-generalised-continuations-div.pdf",
+  "source_urls": [
+    "https://strathprints.strath.ac.uk/71892/1/Hillerstrom_etal_JFP_2020_Effect_handlers_via_generalised_continuations.pdf",
+    "https://www.research.ed.ac.uk/files/140406466/handlers.pdf",
+    "https://strathprints.strath.ac.uk/71892/",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DF590482FEE2F6888CD68B4B446E31D5/S0956796820000040a.pdf/div-class-title-effect-handlers-via-generalised-continuations-div.pdf",
+    "https://doi.org/10.1017/s0956796820000040"
+  ],
+  "abstract": "Plotkin and Pretnar’s effect handlers offer a versatile abstraction for modular programming with user-defined effects. This paper focuses on foundations for implementing effect handlers, for the three different kinds of effect handlers that have been proposed in the literature: deep, shallow, and parameterised. Traditional deep handlers are defined by folds over computation trees and are the original construct proposed by Plotkin and Pretnar. Shallow handlers are defined by case splits (rather than folds) over computation trees. Parameterised handlers are deep handlers extended with a state value that is threaded through the folds over computation trees. We formulate the extensions both directly and via encodings in terms of deep handlers and illustrate how the direct implementations avoid the generation of unnecessary closures. We give two distinct foundational implementations of all the kinds of handlers we consider: a continuation-passing style (CPS) transformation and a CEK-style abstract machine. In both cases, the key ingredient is a generalisation of the notion of continuation to accommodate stacks of effect handlers. We obtain our CPS translation through a series of refinements as follows. We begin with a first-order CPS translation into untyped lambda calculus which manages a stack of continuations and handlers as a curried sequence of arguments. We then refine the initial CPS translation by uncurrying it to yield a properly tail-recursive translation and then moving towards more and more intensional representations of continuations in order to support different kinds of effect handlers. Finally, we make the translation higher order in order to contract administrative redexes at translation time. Our abstract machine design then uses the same generalised continuation representation as the CPS translation. We have implemented both the abstract machine and the CPS transformation (plus extensions) as backends for the Links web programming language.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796820000040",
+  "paper_id": "6df462c62873",
+  "discovered_at": "2026-12-07T23:20:35.425773+00:00"
+}

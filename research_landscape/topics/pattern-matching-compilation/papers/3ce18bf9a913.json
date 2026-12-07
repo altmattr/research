@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4414990077",
+  "openalex_id": "W4414990077",
+  "title": "A Clash Course in Solving Sudoku (Functional Pearl)",
+  "authors": [
+    "Gergő Érdi"
+  ],
+  "year": 2025,
+  "published_date": "2025-10-09",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/3759164.3759345",
+  "url": "https://doi.org/10.1145/3759164.3759345",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3759164.3759345",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3759164.3759345",
+    "https://doi.org/10.1145/3759164.3759345"
+  ],
+  "abstract": "Clash is a compiler from Haskell to hardware description. We explore a \"Haskell-first\" approach to hardware design by building an FPGA Sudoku solver based on a well-known software implementation, showing the step-by-step process of adapting it to hardware. The final code still exhibits the benefits of Haskell's powerful tools for abstraction.",
+  "is_oa": true,
+  "key": "doi:10.1145/3759164.3759345",
+  "paper_id": "3ce18bf9a913",
+  "discovered_at": "2026-12-07T23:20:35.423615+00:00"
+}

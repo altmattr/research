@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2094080019",
+  "openalex_id": "W2094080019",
+  "title": "Compiling language definitions: the ASF+SDF compiler",
+  "authors": [
+    "Mark van den Brand",
+    "Jan Heering",
+    "Paul Klint",
+    "P.A. (Pieter) Olivier"
+  ],
+  "year": 2002,
+  "published_date": "2002-07-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/567097.567099",
+  "url": "https://doi.org/10.1145/567097.567099",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/567097.567099",
+  "source_urls": [
+    "https://handle.uba.uva.nl/personal/pure/en/publications/compiling-language-definitions-the-asf--sdf-compiler(4c02f978-cea6-4268-ab00-17c2e1d88307).html",
+    "https://research.tue.nl/en/publications/995d0b1b-5e80-4ebb-9ff2-cf595e424e9b",
+    "https://inria.hal.science/inria-00101029",
+    "https://dl.acm.org/doi/pdf/10.1145/567097.567099",
+    "https://doi.org/10.1145/567097.567099"
+  ],
+  "abstract": "The ASF+SDF Meta-Environment is an interactive language development environment whose main application areas are definition and implementation of domain-specific languages, generation of program analysis and transformation tools, and production of software renovation tools. It uses conditional rewrite rules to define the dynamic semantics and other tool-oriented aspects of languages, so the effectiveness of the generated tools is critically dependent on the quality of the rewrite rule implementation. The ASF+SDF rewrite rule compiler generates C code, thus taking advantage of C's portability and the sophisticated optimization capabilities of current C compilers as well as avoiding potential abstract machine interface bottlenecks. It can handle large (10,000+ rule) language definitions and uses an efficient run-time storage scheme capable of handling large (1,000,000+ node) terms. Term storage uses maximal subterm sharing (hash-consing), which turns out to be more effective in the case of ASF+SDF than in Lisp or SML. Extensive benchmarking has shown the time and space performance of the generated code to be as good as or better than that of the best current rewrite rule and functional language compilers.",
+  "is_oa": true,
+  "key": "doi:10.1145/567097.567099",
+  "paper_id": "dea10d3b83f7",
+  "discovered_at": "2026-12-07T23:20:35.400450+00:00",
+  "arxiv_id": "cs/0007008v1"
+}

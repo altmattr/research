@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2111843034",
+  "openalex_id": "W2111843034",
+  "title": "Modelling and simulation of asynchronous real-time systems using Timed Rebeca",
+  "authors": [
+    "Árni Hermann Reynisson",
+    "Marjan Sirjani",
+    "Luca Aceto",
+    "Matteo Cimini",
+    "Ali Jafari",
+    "Anna Ingólfsdóttir",
+    "Steinar Hugi Sigurdarson"
+  ],
+  "year": 2014,
+  "published_date": "2014-01-25",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2014.01.008",
+  "url": "https://doi.org/10.1016/j.scico.2014.01.008",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642314000239/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642314000239/pdf",
+    "https://doi.org/10.1016/j.scico.2014.01.008"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2014.01.008",
+  "paper_id": "d4de18cc8243",
+  "discovered_at": "2026-12-07T23:20:35.465600+00:00"
+}

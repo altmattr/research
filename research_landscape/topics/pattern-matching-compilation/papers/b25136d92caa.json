@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2087929260",
+  "openalex_id": "W2087929260",
+  "title": "In search of a program generator to implement generic transformations for high-performance computing",
+  "authors": [
+    "Albert Cohen",
+    "Sébastien Donadio",
+    "María Jesús Garzarán",
+    "Christoph A. Herrmann",
+    "Oleg Kiselyov",
+    "David Padua"
+  ],
+  "year": 2006,
+  "published_date": "2006-07-04",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2005.10.013",
+  "url": "https://doi.org/10.1016/j.scico.2005.10.013",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642306000724/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642306000724/pdf",
+    "https://doi.org/10.1016/j.scico.2005.10.013"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2005.10.013",
+  "paper_id": "b25136d92caa",
+  "discovered_at": "2026-12-07T23:20:35.435001+00:00"
+}

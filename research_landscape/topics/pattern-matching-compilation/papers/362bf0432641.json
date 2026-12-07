@@ -17,6 +17,12 @@
   "key": "doi:10.1145/1836089.1836119",
   "paper_id": "362bf0432641",
   "discovered_at": "2026-12-07T01:41:12.526707+00:00",
-  "updated_at": "2026-12-07T01:41:12.526715+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:20.716226+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://hal.science/hal-00508393/document",
+    "https://hal.science/hal-00508393",
+    "https://hal.science/hal-00527824"
+  ],
+  "venue_id": "S7407088704"
 }

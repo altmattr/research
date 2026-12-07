@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2886472010",
+  "openalex_id": "W2886472010",
+  "title": "Ready, set, verify! applying hs-to-coq to real-world Haskell code (experience report)",
+  "authors": [
+    "Joachim Breitner",
+    "Antal Spector-Zabusky",
+    "Yao Li",
+    "Christine Rizkallah",
+    "John Wiegley",
+    "Stephanie Weirich"
+  ],
+  "year": 2018,
+  "published_date": "2018-07-30",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3236784",
+  "url": "https://doi.org/10.1145/3236784",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3236784",
+  "source_urls": [
+    "https://arxiv.org/pdf/1803.06960",
+    "http://arxiv.org/abs/1803.06960",
+    "https://dl.acm.org/doi/pdf/10.1145/3236784",
+    "https://doi.org/10.1145/3236784"
+  ],
+  "abstract": "Good tools can bring mechanical verification to programs written in mainstream functional languages. We use hs-to-coq to translate significant portions of Haskell’s containers library into Coq, and verify it against specifications that we derive from a variety of sources including type class laws, the library’s test suite, and interfaces from Coq’s standard library. Our work shows that it is feasible to verify mature, widely-used, highly optimized, and unmodified Haskell code. We also learn more about the theory of weight-balanced trees, extend hs-to-coq to handle partiality, and – since we found no bugs – attest to the superb quality of well-tested functional code.",
+  "is_oa": true,
+  "key": "doi:10.1145/3236784",
+  "paper_id": "a9fa88005311",
+  "discovered_at": "2026-12-07T23:20:35.432820+00:00"
+}

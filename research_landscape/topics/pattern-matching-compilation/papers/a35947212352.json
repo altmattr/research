@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4401596976",
+  "openalex_id": "W4401596976",
+  "title": "Grokking the Sequent Calculus (Functional Pearl)",
+  "authors": [
+    "David Binder",
+    "Marco Tzschentke",
+    "Marius Müller",
+    "Klaus Ostermann"
+  ],
+  "year": 2024,
+  "published_date": "2024-08-15",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3674639",
+  "url": "https://doi.org/10.1145/3674639",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/2406.14719",
+    "http://arxiv.org/abs/2406.14719",
+    "https://doi.org/10.1145/3674639"
+  ],
+  "abstract": "The sequent calculus is a proof system which was designed as a more symmetric alternative to natural deduction. The λμμ˜-calculus is a term assignment system for the sequent calculus and a great foundation for compiler intermediate languages due to its first-class representation of evaluation contexts. Unfortunately, only experts of the sequent calculus can appreciate its beauty. To remedy this, we present the first introduction to the λμμ˜-calculus which is not directed at type theorists or logicians but at compiler hackers and programming-language enthusiasts. We do this by writing a compiler from a small but interesting surface language to the λμμ˜-calculus as a compiler intermediate language.",
+  "is_oa": true,
+  "key": "doi:10.1145/3674639",
+  "paper_id": "a35947212352",
+  "discovered_at": "2026-12-07T23:20:35.518921+00:00"
+}

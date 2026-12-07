@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W3183513857",
+  "openalex_id": "W3183513857",
+  "title": "Validating Formal Semantics by Property-Based Cross-Testing",
+  "authors": [
+    "Péter Bereczky",
+    "Dániel Horpácsi",
+    "Judit Köszegi",
+    "Soma Szeier",
+    "Simon Thompson"
+  ],
+  "year": 2020,
+  "published_date": "2020-09-02",
+  "venue": "Implementation and Application of Functional Languages",
+  "venue_id": "S4306418865",
+  "doi": "10.1145/3462172.3462200",
+  "url": "https://doi.org/10.1145/3462172.3462200",
+  "pdf_url": "https://kar.kent.ac.uk/89480/1/PUBLISHED.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/89480/1/PUBLISHED.pdf",
+    "https://kar.kent.ac.uk/89480/"
+  ],
+  "abstract": "To describe the behaviour of programs in a programming language we can define a formal semantics for the language, and formalise it in a proof assistant. From this semantics we can derive the behaviour of each particular program in the language. But there remains the question of validating the formal semantics: have we got the formalisation right? Our approach is to use property-based cross-testing of formal semantics, which is based on the combination of a number of existing approaches to validation. In particular, we give a concrete implementation of our ideas for a set of formalisations of Erlang and Core Erlang. We describe the adjustments that need to be made to execute these semantics, then we present and evaluate property-based testing in the context of cross-checking semantics, including random program generation and counterexample shrinking.",
+  "is_oa": true,
+  "key": "doi:10.1145/3462172.3462200",
+  "paper_id": "417722acb86e",
+  "discovered_at": "2026-12-07T23:20:35.466771+00:00"
+}

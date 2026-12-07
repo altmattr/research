@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3108199096",
+  "openalex_id": "W3108199096",
+  "title": "Polymorphic types and effects with Boolean unification",
+  "authors": [
+    "Magnus Madsen",
+    "Jaco van de Pol"
+  ],
+  "year": 2020,
+  "published_date": "2020-11-13",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3428222",
+  "url": "https://doi.org/10.1145/3428222",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3428222",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3428222",
+    "https://doi.org/10.1145/3428222",
+    "https://pure.au.dk/portal/en/publications/6547816a-6c62-49ad-be8f-c88c596ea3a3"
+  ],
+  "abstract": "We present a simple, practical, and expressive type and effect system based on Boolean constraints. The effect system extends the Hindley-Milner type system, supports parametric polymorphism, and preserves principal types modulo Boolean equivalence. We show how to support type inference by extending Algorithm W with Boolean unification based on the successive variable elimination algorithm. We implement the type and effect system in the Flix programming language. We perform an in-depth evaluation on the impact of Boolean unification on type inference time and end-to-end compilation time. While the computational complexity of Boolean unification is NP-hard, the experimental results demonstrate that it works well in practice. We find that the impact on type inference time is on average a 1.4x slowdown and the overall impact on end-to-end compilation time is a 1.1x slowdown.",
+  "is_oa": true,
+  "key": "doi:10.1145/3428222",
+  "paper_id": "f3dcc5d0ec79",
+  "discovered_at": "2026-12-07T23:20:35.505219+00:00"
+}

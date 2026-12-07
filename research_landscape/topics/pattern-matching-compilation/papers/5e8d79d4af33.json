@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W3165564340",
+  "openalex_id": "W3165564340",
+  "title": "Proof-directed program transformation: A functional account of efficient regular expression matching",
+  "authors": [
+    "Andrzej Filinski"
+  ],
+  "year": 2021,
+  "published_date": "2021-05-24",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796820000295",
+  "url": "https://doi.org/10.1017/s0956796820000295",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/454BB5CD9B0B056FA91957F2F9CC3EC5/S0956796820000295a.pdf/div-class-title-proof-directed-program-transformation-a-functional-account-of-efficient-regular-expression-matching-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/454BB5CD9B0B056FA91957F2F9CC3EC5/S0956796820000295a.pdf/div-class-title-proof-directed-program-transformation-a-functional-account-of-efficient-regular-expression-matching-div.pdf",
+    "https://www.cambridge.org/core/product/identifier/S0956796820000295/type/journal_article"
+  ],
+  "abstract": "We show how to systematically derive an efficient regular expression (regex) matcher using a variety of program transformation techniques, but very little specialized formal language and automata theory. Starting from the standard specification of the set-theoretic semantics of regular expressions, we proceed via a continuation-based backtracking matcher, to a classical, table-driven state machine. All steps of the development are supported by self-contained (and machine-verified) equational correctness proofs.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796820000295",
+  "paper_id": "5e8d79d4af33",
+  "discovered_at": "2026-12-07T23:20:35.438841+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2122192036",
+  "openalex_id": "W2122192036",
+  "title": "Revisiting actor programming in C++",
+  "authors": [
+    "Dominik Charousset",
+    "Raphael Hiesgen",
+    "Thomas C. Schmidt"
+  ],
+  "year": 2016,
+  "published_date": "2016-01-18",
+  "venue": "Computer Languages",
+  "venue_id": "S181974911",
+  "doi": "10.1016/j.cl.2016.01.002",
+  "url": "https://doi.org/10.1016/j.cl.2016.01.002",
+  "pdf_url": "https://arxiv.org/pdf/1505.07368",
+  "source_urls": [
+    "https://arxiv.org/pdf/1505.07368",
+    "http://arxiv.org/abs/1505.07368"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.cl.2016.01.002",
+  "paper_id": "2efab49349c8",
+  "discovered_at": "2026-12-07T23:20:35.491402+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2072137506",
+  "openalex_id": "W2072137506",
+  "title": "Regular expression types for XML",
+  "authors": [
+    "Haruo Hosoya",
+    "Jérôme Vouillon",
+    "Benjamin C. Pierce"
+  ],
+  "year": 2000,
+  "published_date": "2000-09-01",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/351240.351242",
+  "url": "https://doi.org/10.1145/351240.351242",
+  "pdf_url": "https://repository.upenn.edu/bitstreams/8133b71b-ea72-4ace-9212-6c3b6d933889/download",
+  "source_urls": [
+    "https://repository.upenn.edu/bitstreams/8133b71b-ea72-4ace-9212-6c3b6d933889/download",
+    "https://repository.upenn.edu/cgi/viewcontent.cgi?article=1089&context=cis_papers",
+    "https://repository.upenn.edu/handle/20.500.14332/6897"
+  ],
+  "abstract": "We propose regular expression types as a foundation for XML processing languages. Regular expression types are a natural generalization of Document Type Definitions (DTDs), describing structures in XML documents using regular expression operators (i.e., *, ?, |, etc.) and supporting a simple but powerful notion of subtyping. The decision problem for the subtype relation is EXPTIME-hard, but it can be checked quite efficiently in many cases of practical interest. The subtyping algorithm developed here is a variant of Aiken and Murphy's set-inclusion constraint solver, to which are added several optimizations and two new properties: (1) our algorithm is provably complete, and (2) it allows a useful \"subtagging\" relation between nodes with different labels in XML trees.",
+  "is_oa": true,
+  "key": "doi:10.1145/351240.351242",
+  "paper_id": "175016cafc41",
+  "discovered_at": "2026-12-07T23:20:35.412051+00:00"
+}

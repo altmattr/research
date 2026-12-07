@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W4390603485",
+  "openalex_id": "W4390603485",
+  "title": "On Model-Checking Higher-Order Effectful Programs",
+  "authors": [
+    "Ugo Dal Lago",
+    "Alexis Ghyselen"
+  ],
+  "year": 2024,
+  "published_date": "2024-01-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3632929",
+  "url": "https://doi.org/10.1145/3632929",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3632929",
+  "source_urls": [
+    "https://arxiv.org/pdf/2308.16542",
+    "https://inria.hal.science/hal-04835921v1/document",
+    "https://cris.unibo.it/bitstream/11585/966797/1/popl2024.pdf",
+    "http://arxiv.org/abs/2308.16542",
+    "https://inria.hal.science/hal-04835921v1/file/popl2024.pdf",
+    "https://dl.acm.org/doi/pdf/10.1145/3632929",
+    "https://doi.org/10.1145/3632929"
+  ],
+  "abstract": "Model-checking is one of the most powerful techniques for verifying systems and programs, which since the pioneering results by Knapik et al., Ong, and Kobayashi, is known to be applicable to functional programs with higher-order types against properties expressed by formulas of monadic second-order logic. What happens when the program in question, in addition to higher-order functions, also exhibits algebraic effects such as probabilistic choice or global store? The results in the literature range from those, mostly positive, about nondeterministic effects, to those about probabilistic effects, in the presence of which even mere reachability becomes undecidable. This work takes a fresh and general look at the problem, first of all showing that there is an elegant and natural way of viewing higher-order programs producing algebraic effects as ordinary higher-order recursion schemes. We then move on to consider effect handlers, showing that in their presence the model checking problem is bound to be undecidable in the general case, while it stays decidable when handlers have a simple syntactic form, still sufficient to capture so-called generic effects. Along the way, we hint at how a general specification language could look like, this way justifying some of the results in the literature, and deriving new ones.",
+  "is_oa": true,
+  "key": "doi:10.1145/3632929",
+  "paper_id": "55cb6531ea1d",
+  "discovered_at": "2026-12-07T23:20:35.454555+00:00"
+}

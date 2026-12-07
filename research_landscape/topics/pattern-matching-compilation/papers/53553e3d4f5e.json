@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2535463558",
+  "openalex_id": "W2535463558",
+  "title": "A generic algorithm for checking exhaustivity of pattern matching (short paper)",
+  "authors": [
+    "Fengyun Liu"
+  ],
+  "year": 2016,
+  "published_date": "2016-10-30",
+  "venue": "Symposium on Scala",
+  "venue_id": "S4306420996",
+  "doi": "10.1145/2998392.2998401",
+  "url": "https://doi.org/10.1145/2998392.2998401",
+  "pdf_url": "https://infoscience.epfl.ch/bitstreams/7c5bca70-6f9e-428d-8c4a-a593b46699e3/download",
+  "source_urls": [
+    "https://infoscience.epfl.ch/bitstreams/7c5bca70-6f9e-428d-8c4a-a593b46699e3/download",
+    "http://infoscience.epfl.ch/record/225497",
+    "http://infoscience.epfl.ch/record/225268"
+  ],
+  "abstract": "Algebraic data types and pattern matching are key features of functional programming languages. Exhaustivity checking of pattern matching is a safety belt that defends against unmatched exceptions at runtime and boosts type safety. However, the presence of language features like inheritance, typecase, traits, GADTs, path- dependent types and union types makes the checking difficult and the algorithm complex. In this paper we propose a generic algorithm that decouples the checking algorithm from specific type theories. The decoupling makes the algorithm simple and enables easy customization for specific type systems.",
+  "is_oa": true,
+  "key": "doi:10.1145/2998392.2998401",
+  "paper_id": "53553e3d4f5e",
+  "discovered_at": "2026-12-07T23:20:35.448772+00:00"
+}

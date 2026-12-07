@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W4411267033",
+  "openalex_id": "W4411267033",
+  "title": "Stochastic Lazy Knowledge Compilation for Inference in Discrete Probabilistic Programs",
+  "authors": [
+    "Maddy Bowers",
+    "Alexander K. Lew",
+    "Joshua B. Tenenbaum",
+    "Armando Solar-Lezama",
+    "Vikash K. Mansinghka"
+  ],
+  "year": 2025,
+  "published_date": "2025-06-10",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3729325",
+  "url": "https://doi.org/10.1145/3729325",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3729325",
+  "source_urls": [
+    "https://dspace.mit.edu/bitstream/1721.1/164737/1/3729325.pdf",
+    "https://hdl.handle.net/1721.1/164737",
+    "https://dl.acm.org/doi/pdf/10.1145/3729325",
+    "https://doi.org/10.1145/3729325"
+  ],
+  "abstract": "We present new techniques for exact and approximate inference in discrete probabilistic programs, based on two new ways of exploiting lazy evaluation. First, we show how knowledge compilation, a state-of-the art technique for exact inference in discrete probabilistic programs, can be made lazy, enabling asymptotic speed-ups. Second, we show how a probabilistic program’s lazy semantics naturally give rise to a division of its random choices into subproblems, which can be solved in sequence by sequential Monte Carlo with locallyoptimal proposals automatically computed via lazy knowledge compilation. We implement our approach in a new tool, Pluck, and evaluate its performance against state-of-the-art approaches to inference in discrete probabilistic languages. We !nd that on a suite of inference benchmarks, lazy knowledge compilation can be faster than state-of-the-art approaches, sometimes by orders of magnitude.",
+  "is_oa": true,
+  "key": "doi:10.1145/3729325",
+  "paper_id": "127eb9acb2d8",
+  "discovered_at": "2026-12-07T23:20:35.498423+00:00"
+}

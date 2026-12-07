@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W4412989696",
+  "openalex_id": "W4412989696",
+  "title": "Formal Semantics and Program Logics for a Fragment of OCaml",
+  "authors": [
+    "Remy Seassau",
+    "Irene Yoon",
+    "Jean-Marie Madiot",
+    "François Pottier"
+  ],
+  "year": 2025,
+  "published_date": "2025-08-05",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3747509",
+  "url": "https://doi.org/10.1145/3747509",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3747509",
+  "source_urls": [
+    "https://inria.hal.science/hal-05423292",
+    "https://dl.acm.org/doi/pdf/10.1145/3747509",
+    "https://doi.org/10.1145/3747509"
+  ],
+  "abstract": "This paper makes a first step towards a formal definition of OCaml and a foundational program verification environment for OCaml. We present a formal definition of OLang, a nontrivial sequential fragment of OCaml, which includes first-class functions, ordinary and extensible algebraic data types, pattern matching, references, exceptions, and effect handlers. We define the dynamic semantics of OLang as a monadic interpreter. This interpreter runs atop a custom monad where computations are internally represented as trees of operations and equipped with a small-step semantics. We define two program logics for OLang. A stateless Hoare Logic allows reasoning about so-called “pure” programs; an Iris-based Separation Logic allows reasoning about arbitrary programs. We present the construction of the two logics as well as some examples of their use.",
+  "is_oa": true,
+  "key": "doi:10.1145/3747509",
+  "paper_id": "ccbe47a978d7",
+  "discovered_at": "2026-12-07T23:20:35.396988+00:00",
+  "arxiv_id": ""
+}

@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2402424078",
+  "openalex_id": "W2402424078",
+  "title": "A simple library implementation of binary sessions",
+  "authors": [
+    "Luca Padovani"
+  ],
+  "year": 2016,
+  "published_date": "2016-12-21",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796816000289",
+  "url": "https://doi.org/10.1017/s0956796816000289",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D4F6DF42D95358937A5269A60193AAE6/S0956796816000289a.pdf/div-class-title-a-simple-library-implementation-of-binary-sessions-a-href-fn01-ref-type-fn-a-div.pdf",
+  "source_urls": [
+    "https://iris.unito.it/bitstream/2318/1634956/2/main.pdf",
+    "http://hdl.handle.net/2318/1634956",
+    "https://hal.science/hal-01216310",
+    "https://hdl.handle.net/11585/997787",
+    "https://hdl.handle.net/11581/467822",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D4F6DF42D95358937A5269A60193AAE6/S0956796816000289a.pdf/div-class-title-a-simple-library-implementation-of-binary-sessions-a-href-fn01-ref-type-fn-a-div.pdf",
+    "https://doi.org/10.1017/s0956796816000289"
+  ],
+  "abstract": "Inspired by the continuation-passing encoding of binary sessions, we describe a simple approach to embed a hybrid form of session type checking into any programming language that supports parametric polymorphism. The approach combines static protocol analysis with dynamic linearity checks. To demonstrate the effectiveness of the technique, we implement a well-integrated OCaml module for session communications. For free, OCaml provides us with equirecursive session types, parametric behavioural polymorphism, complete session type inference, and session subtyping.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796816000289",
+  "paper_id": "ae257880413e",
+  "discovered_at": "2026-12-07T23:20:35.456785+00:00"
+}

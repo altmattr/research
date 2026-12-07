@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2070620189",
+  "openalex_id": "W2070620189",
+  "title": "On compiling embedded languages in LISP",
+  "authors": [
+    "Pär Emanuelson",
+    "Anders Haraldsson"
+  ],
+  "year": 1980,
+  "published_date": "1980-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "venue_id": "S7407104572",
+  "doi": "10.1145/800087.802808",
+  "url": "https://doi.org/10.1145/800087.802808",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "In INTERLISP we find a number of embedded languages such as the iterative statement and the pattern match facility in the CLISP package, the editor and makefile languages and so forth. We will in this paper concentrate on the problem of extending the LISP language and discuss a method to compile such extensions. We propose the language to be implemented through an interpreter (written in LISP) and that compilation of statements in such an embedded language is done through partial evaluation. The interpreter is partially evaluated with respect to the actual statements, and an object program in LISP is obtained. This LISP code can further be compiled to machine code by the standard LISP compiler. We have implemented the iterative statement and a CLISP-like pattern matcher and used a program manipulation system to generate object programs in LISP. Comparisons will be made with the corresponding INTERLISP implementations, which use special purpose compilers in order to generate the LISP code.",
+  "is_oa": false,
+  "key": "doi:10.1145/800087.802808",
+  "paper_id": "d737b58d8a8e",
+  "discovered_at": "2026-12-07T23:20:35.492306+00:00"
+}

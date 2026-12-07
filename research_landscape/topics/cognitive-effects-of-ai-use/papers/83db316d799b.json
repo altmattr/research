@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W7236249453",
+  "openalex_id": "W7236249453",
+  "title": "Habit over intention: Generative-AI use and the displacement of human help-seeking in Philippine engineering education",
+  "authors": [
+    "Jeanette C. Pao",
+    "Mark Justine Domingo",
+    "Ezekiel L. Bernardo"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-19",
+  "venue": "Computers and Education Artificial Intelligence",
+  "doi": "10.1016/j.caeai.2026.100696",
+  "url": "https://doi.org/10.1016/j.caeai.2026.100696",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doaj.org/article/4c6f650147ac4f1a81795b6f08b4bb3d",
+    "https://doi.org/10.1016/j.caeai.2026.100696"
+  ],
+  "abstract": "Generative artificial intelligence (GenAI) has become routine in engineering classrooms, yet acceptance research treats use behaviour as the terminal outcome of adoption and cannot ask what it displaces. This study extends UTAUT2 with four education-specific constructs (academic integrity concern, AI trust, personal innovativeness, learning self-efficacy) and adds a second endogenous outcome absent from the acceptance canon: human-help displacement, the contraction in how often a respondent turns to another person for help, not a measure of help quality or learning impairment. Partial least squares structural equation modelling was applied to N = 392 engineering students and educators at Philippine higher-education institutions (n = 347 for the displacement model), complemented by necessary condition and multi-group analyses. Displacement was the best-explained construct (R 2 = 0.73) and was associated overwhelmingly with habit ( = 0.71), not intention (direct = 0.04, ns; the total association is small but non-zero), although intention was associated with use behaviour ( = 0.32; = 0.28). This path was negligible-to-small rather than null, and an ordered-logit specification reproduced the pattern. Academic integrity concern was the only factor inversely associated with displacement ( = 0.33). An exploratory necessary condition analysis showed a ceiling pattern consistent with habit acting as a threshold, and no corrected structural difference was detected between students and educators, though the educator subsample is underpowered to establish equivalence. Because habit and displacement were measured contemporaneously, causal direction cannot be established. The findings identify a correlate of adoption that intention-based models cannot see, and motivate habit-aware institutional intervention as a hypothesis for future evaluation.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.caeai.2026.100696",
+  "paper_id": "83db316d799b",
+  "discovered_at": "2026-12-07T07:10:23.270081+00:00",
+  "updated_at": "2026-12-07T07:28:25.779053+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

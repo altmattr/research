@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W7131132728",
+  "openalex_id": "W7131132728",
+  "title": "FHEFusion: Enabling Operator Fusion in FHE Compilers for Depth-Efficient DNN Inference",
+  "authors": [
+    "Tianxiang Sui",
+    "JianXin Lai",
+    "Long Li",
+    "Peng Yuan",
+    "Yan Liu",
+    "Qing Zhu",
+    "Xiaojing Zhang",
+    "Linjie Xiao",
+    "Mingzhe Zhang",
+    "Jingling Xue"
+  ],
+  "year": 2026,
+  "published_date": "2026-01-31",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1109/cgo68049.2026.11395213",
+  "url": "https://doi.org/10.1109/cgo68049.2026.11395213",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Operator fusion is essential for accelerating FHE-based DNN inference because it reduces multiplicative depth and, in turn, lowers the cost of ciphertext operations by keeping them at lower ciphertext levels. Existing approaches either rely on manual optimizations, which miss cross-operator opportunities, or on compiler pattern matching, which lacks generality. Standard DNN graphs omit FHE-specific behaviors, while fully lowering to primitive FHE operations introduces excessive granularity and obstructs effective optimization. We present FHEFusion, a compiler framework for the CKKS scheme that enables fusion through a new IR. This IR preserves high-level DNN semantics while introducing FHE-aware operators—masking and compaction (Strided_Slice)—that are central to CKKS, thereby exposing broader fusion opportunities. Guided by algebraic rules and an FHE-aware cost model, FHEFusion reduces multiplicative depth and identifies profitable fusions. Integrated into ANT-ACE, a state-of-the-art FHE compiler, FHEFusion outperforms NGRAPH, the only framework with graph-level fusion, achieving up to 3.02× (average 1.40×) speedup across seven DNNs (13 variants from different RELU approximations) on CPUs, while maintaining inference accuracy.",
+  "is_oa": false,
+  "key": "doi:10.1109/cgo68049.2026.11395213",
+  "paper_id": "52d338b94803",
+  "discovered_at": "2026-12-07T23:20:35.355965+00:00",
+  "arxiv_id": ""
+}

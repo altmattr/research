@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W218874624",
+  "openalex_id": "W218874624",
+  "title": "Programming language RIGAL as a compiler writing tool",
+  "authors": [
+    "Mikhail Auguston"
+  ],
+  "year": 1990,
+  "published_date": "1990-12-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/122193.122198",
+  "url": "https://doi.org/10.1145/122193.122198",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "A new programming language for compiler writing is described briefly in this paper. The main data structures are atoms, lists and trees. The control structures are based on a advanced pattern matching. All phases of compilation, including parsing, optimization and code generation, can be programmed in this language in short and readable form.",
+  "is_oa": false,
+  "key": "doi:10.1145/122193.122198",
+  "paper_id": "f1eb11557527",
+  "discovered_at": "2026-12-07T23:20:35.489452+00:00"
+}

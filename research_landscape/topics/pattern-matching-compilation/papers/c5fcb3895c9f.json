@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W1586230214",
+  "openalex_id": "W1586230214",
+  "title": "Implementing an embedded compiler using program transformation rules",
+  "authors": [
+    "Tegawendé François Bissyandé",
+    "Laurent Réveillère",
+    "Julia Lawall",
+    "Yérom-David Bromberg",
+    "Gilles Muller"
+  ],
+  "year": 2013,
+  "published_date": "2013-09-06",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.2225",
+  "url": "https://doi.org/10.1002/spe.2225",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.2225",
+  "source_urls": [
+    "https://orbilu.uni.lu/bitstream/10993/15355/1/spe2225.pdf",
+    "https://orbilu.uni.lu/handle/10993/15355",
+    "https://hal.science/hal-00844536",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.2225",
+    "https://doi.org/10.1002/spe.2225"
+  ],
+  "abstract": "SUMMARY Domain‐specific languages (DSLs) are well‐recognized to ease programming and improve robustness for a specific domain, by providing high‐level domain‐specific notations and checks of domain‐specific properties. The compiler of a DSL, however, is often difficult to develop and maintain, because of the need to define a specific treatment for a large and potentially increasing number of language constructs. To address this issue, we propose an approach for specifying a DSL compiler using control‐flow sensitive concrete‐syntax based matching rules. These rules either collect information about the source code to carry out checks or perform transformations to carry out compilation. Because rules only mention the relevant constructs, using their concrete syntax, and hide the complexity of control‐flow graph traversal, it is easy to understand the purpose of each rule. Furthermore, new compilation steps can be added using only a small number of lines of code. We explore this approach in the context of the z2z DSL for network gateway development and show that it is beneficial to implement the core of its compiler in this manner. Copyright © 2013 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.2225",
+  "paper_id": "c5fcb3895c9f",
+  "discovered_at": "2026-12-07T23:20:35.508081+00:00"
+}

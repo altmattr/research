@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3013521464",
+  "openalex_id": "W3013521464",
+  "title": "Compiling standard ML to Java bytecodes",
+  "authors": [
+    "Nick Benton",
+    "Andrew John Kennedy",
+    "George Russell"
+  ],
+  "year": 1998,
+  "published_date": "1998-09-29",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/291251.289435",
+  "url": "https://doi.org/10.1145/291251.289435",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/291251.289435",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/291251.289435",
+    "https://doi.org/10.1145/291251.289435"
+  ],
+  "abstract": "MLJ compiles SML'97 into verifier-compliant Java byte-codes. Its features include type-checked interlanguage working extensions which allow ML and Java code to call each other, automatic recompilation management, compact compiled code and runtime performance which, using a 'just in time' compiling Java virtual machine, usually exceeds that of existing specialised bytecode interpreters for ML. Notable features of the compiler itself include whole-program optimisation based on rewriting, compilation of polymorphism by specialisation, a novel monadic intermediate language which expresses effect information in the type system and some interesting data representation choices.",
+  "is_oa": true,
+  "key": "doi:10.1145/291251.289435",
+  "paper_id": "163d8492b6b8",
+  "discovered_at": "2026-12-07T23:20:35.510481+00:00"
+}

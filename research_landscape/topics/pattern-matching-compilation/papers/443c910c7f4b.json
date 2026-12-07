@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W3195831978",
+  "openalex_id": "W3195831978",
+  "title": "Skipping the binder bureaucracy with mixed embeddings in a semantics course (functional pearl)",
+  "authors": [
+    "Adam J. Chlipala"
+  ],
+  "year": 2021,
+  "published_date": "2021-08-19",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3473599",
+  "url": "https://doi.org/10.1145/3473599",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3473599",
+  "source_urls": [
+    "https://hdl.handle.net/1721.1/142933",
+    "https://dl.acm.org/doi/pdf/10.1145/3473599",
+    "https://doi.org/10.1145/3473599"
+  ],
+  "abstract": "Rigorous reasoning about programs calls for some amount of bureaucracy in managing details like variable binding, but, in guiding students through big ideas in semantics, we might hope to minimize the overhead. We describe our experiment introducing a range of such ideas, using the Coq proof assistant, without any explicit representation of variables, instead using a higher-order syntax encoding that we dub \"mixed embedding\": it is neither the fully explicit syntax of deep embeddings nor the syntax-free programming of shallow embeddings. Marquee examples include different takes on concurrency reasoning, including in the traditions of model checking (partial-order reduction), program logics (concurrent separation logic), and type checking (session types) -- all presented without any side conditions on variables.",
+  "is_oa": true,
+  "key": "doi:10.1145/3473599",
+  "paper_id": "443c910c7f4b",
+  "discovered_at": "2026-12-07T23:20:35.528388+00:00"
+}

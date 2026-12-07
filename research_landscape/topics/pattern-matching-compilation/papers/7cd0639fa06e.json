@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W4407863032",
+  "openalex_id": "W4407863032",
+  "title": "Combining MLIR Dialects with Domain-Specific Architecture for Efficient Regular Expression Matching",
+  "authors": [
+    "Andrea Somaini",
+    "Filippo Carloni",
+    "Giovanni Agosta",
+    "Marco Domenico Santambrogio",
+    "Davide Conficconi"
+  ],
+  "year": 2025,
+  "published_date": "2025-03-01",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1145/3696443.3708916",
+  "url": "https://doi.org/10.1145/3696443.3708916",
+  "pdf_url": "",
+  "source_urls": [
+    "https://re.public.polimi.it/bitstream/11311/1297542/1/cicero_simt_mlir_cgo25-1.pdf",
+    "https://hdl.handle.net/11311/1297542",
+    "https://doi.org/10.1145/3696443.3708916"
+  ],
+  "abstract": "Pattern matching based on Regular Expressions (REs) is a pervasive and challenging computational kernel used in several applications to identify critical information in a data stream. Due to the sequential data dependency of REs and the increasing data volume growth, hardware acceleration is gaining attention to address the limitation of general-purpose architectures. RE-oriented Domain-Specific Architectures (DSAs) combine the flexibility of translating REs into binary code with the efficiency of a specialized architecture, filling the gap between frozen hardware accelerators and the versatility of CPUs/GPUs. However, existing DSAs focus mainly on the efficiency execution challenge while missing the optimization opportunities that a structured compilation infrastructure can provide. This paper proposes a RE-tailored multi-level intermediate representation strategy embodied by the MLIR framework at the compiler level to exploit different abstraction optimizations via two domain-specific dialects, one targeting the abstract representation of REs and the other targeting the underlying domain-specific ISA. Moreover, this paper proposes a novel architectural organization of an open-source state-of-the-art DSA to maximize the parallelization capabilities. Overall, the proposed approach significantly improves execution time by up to 2.26×, energy efficiency by up to 2.30×, and resource usage.",
+  "is_oa": true,
+  "key": "doi:10.1145/3696443.3708916",
+  "paper_id": "7cd0639fa06e",
+  "discovered_at": "2026-12-07T23:20:35.501104+00:00"
+}

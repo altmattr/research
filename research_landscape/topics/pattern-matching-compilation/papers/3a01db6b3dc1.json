@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2000616678",
+  "openalex_id": "W2000616678",
+  "title": "Combinators for bidirectional tree transformations: A linguistic approach to the view-update problem",
+  "authors": [
+    "J. Nathan Foster",
+    "Michael B. Greenwald",
+    "Jonathan T. Moore",
+    "Benjamin C. Pierce",
+    "Alan Schmitt"
+  ],
+  "year": 2007,
+  "published_date": "2007-05-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1232420.1232424",
+  "url": "https://doi.org/10.1145/1232420.1232424",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1232420.1232424",
+  "source_urls": [
+    "https://inria.hal.science/inria-00484971",
+    "https://dl.acm.org/doi/pdf/10.1145/1232420.1232424",
+    "https://doi.org/10.1145/1232420.1232424"
+  ],
+  "abstract": "We propose a novel approach to the view-update problem for tree-structured data: a domain-specific programming language in which all expressions denote bidirectional transformations on trees. In one direction, these transformations---dubbed lenses ---map a concrete tree into a simplified abstract view; in the other, they map a modified abstract view, together with the original concrete tree, to a correspondingly modified concrete tree. Our design emphasizes both robustness and ease of use, guaranteeing strong well-behavedness and totality properties for well-typed lenses. We begin by identifying a natural space of well-behaved bidirectional transformations over arbitrary structures, studying definedness and continuity in this setting. We then instantiate this semantic framework in the form of a collection of lens combinators that can be assembled to describe bidirectional transformations on trees. These combinators include familiar constructs from functional programming (composition, mapping, projection, conditionals, recursion) together with some novel primitives for manipulating trees (splitting, pruning, merging, etc.). We illustrate the expressiveness of these combinators by developing a number of bidirectional list-processing transformations as derived forms. An extended example shows how our combinators can be used to define a lens that translates between a native HTML representation of browser bookmarks and a generic abstract bookmark format.",
+  "is_oa": true,
+  "key": "doi:10.1145/1232420.1232424",
+  "paper_id": "3a01db6b3dc1",
+  "discovered_at": "2026-12-07T23:20:35.408017+00:00"
+}

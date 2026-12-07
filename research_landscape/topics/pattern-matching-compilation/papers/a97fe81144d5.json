@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2650054517",
+  "openalex_id": "W2650054517",
+  "title": "Reverse engineering is reverse forward engineering",
+  "authors": [
+    "Ira D. Baxter",
+    "Michael Mehlich"
+  ],
+  "year": 2000,
+  "published_date": "2000-03-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/s0167-6423(99)00034-9",
+  "url": "https://doi.org/10.1016/s0167-6423(99)00034-9",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642399000349/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642399000349/pdf",
+    "https://doi.org/10.1016/s0167-6423(99)00034-9"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/s0167-6423(99)00034-9",
+  "paper_id": "a97fe81144d5",
+  "discovered_at": "2026-12-07T23:20:35.427916+00:00"
+}

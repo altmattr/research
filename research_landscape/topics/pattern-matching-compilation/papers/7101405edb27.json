@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4409311790",
+  "openalex_id": "W4409311790",
+  "title": "Efficient Algorithms for the Uniform Tokenization Problem",
+  "authors": [
+    "Wu Angela Li",
+    "Konstantinos Mamouras"
+  ],
+  "year": 2025,
+  "published_date": "2025-04-09",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3720498",
+  "url": "https://doi.org/10.1145/3720498",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3720498",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3720498",
+    "https://doi.org/10.1145/3720498"
+  ],
+  "abstract": "Tokenization (also known as scanning or lexing) is a computational task that has applications in the lexical analysis of programs during compilation and in data extraction and analysis for unstructured or semistructured data (e.g., data represented using the JSON and CSV data formats). We propose two algorithms for the tokenization problem that have linear time complexity (in the length of the input text) without using large amounts of memory. We also show that an optimized version of one of these algorithms performs well compared to prior approaches on practical tokenization workloads.",
+  "is_oa": true,
+  "key": "doi:10.1145/3720498",
+  "paper_id": "7101405edb27",
+  "discovered_at": "2026-12-07T23:20:35.442655+00:00"
+}

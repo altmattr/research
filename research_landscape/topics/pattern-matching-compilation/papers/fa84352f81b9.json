@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2020024606",
+  "openalex_id": "W2020024606",
+  "title": "The concept of a supercompiler",
+  "authors": [
+    "Valentin F. Turchin"
+  ],
+  "year": 1986,
+  "published_date": "1986-06-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/5956.5957",
+  "url": "https://doi.org/10.1145/5956.5957",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/5956.5957",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/5956.5957",
+    "https://doi.org/10.1145/5956.5957"
+  ],
+  "abstract": "A supercompiler is a program transformer of a certain type. It traces the possible generalized histories of computation by the original program, and compiles an equivalent program, reducing in the process the redundancy that could be present in the original program. The nature of the redundancy that can be eliminated by supercompilation may be various, e.g., some variables might have predefined values (as in partial evaluation), or the structure of control transfer could be made more efficient (as in lazy evaluation), or it could simply be the fact that the same variable is used more than once. The general principles of supercompilation are described and compared with the usual approach to program transformation as a stepwise application of a number of equivalence rules. It is argued that the language Refal serves the needs of supercompilation best. Refal is formally defined and compared with Prolog and other languages. Examples are given of the operation of a Refal supercompiler implemented at CCNY on an IBM/370.",
+  "is_oa": true,
+  "key": "doi:10.1145/5956.5957",
+  "paper_id": "fa84352f81b9",
+  "discovered_at": "2026-12-07T23:20:35.418444+00:00"
+}

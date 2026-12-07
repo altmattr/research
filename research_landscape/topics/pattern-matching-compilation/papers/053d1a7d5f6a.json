@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2021327849",
+  "openalex_id": "W2021327849",
+  "title": "Designing the automatic transformation of visual languages",
+  "authors": [
+    "Dániel Varró",
+    "Gergely Varró",
+    "András Pataricza"
+  ],
+  "year": 2002,
+  "published_date": "2002-08-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/s0167-6423(02)00039-4",
+  "url": "https://doi.org/10.1016/s0167-6423(02)00039-4",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642302000394/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642302000394/pdf",
+    "https://doi.org/10.1016/s0167-6423(02)00039-4"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/s0167-6423(02)00039-4",
+  "paper_id": "053d1a7d5f6a",
+  "discovered_at": "2026-12-07T23:20:35.454217+00:00"
+}

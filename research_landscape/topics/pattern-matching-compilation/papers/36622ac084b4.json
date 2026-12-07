@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2169325810",
+  "openalex_id": "W2169325810",
+  "title": "The programming languages REC and convert",
+  "authors": [
+    "Harold V. McIntosh",
+    "Gerardo Cisneros"
+  ],
+  "year": 1990,
+  "published_date": "1990-07-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/382076.382648",
+  "url": "https://doi.org/10.1145/382076.382648",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Two symbol manipulation languages are presented. REC (an acronym for Regular Expression Compiler) is a very compact language possessing a simple control structure. C ONVERT is a pattern matching and substitution language well suited to problems whose solution may conveniently be expressed in terms of transformation rules. REC is useful when conciseness is required. such as for microcomputers with limited memory, interactive programming via the keyboard, and so on. Its present form was carefully chosen to facilitate the compilation of C ONVERT programs while still preserving a universal appearance. In turn, C ONVERT is a natural alternative to consider for an application which is already expressed in terms of transformation rules, as are many compilers, assemblers and symbol manipulation systems. This article primarily describes the appearance of these two languages, but some of the applications which they have been given are mentioned.",
+  "is_oa": false,
+  "key": "doi:10.1145/382076.382648",
+  "paper_id": "36622ac084b4",
+  "discovered_at": "2026-12-07T23:20:35.491187+00:00"
+}

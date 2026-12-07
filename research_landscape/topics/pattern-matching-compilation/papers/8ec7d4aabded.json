@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2293874255",
+  "openalex_id": "W2293874255",
+  "title": "Operator precedence for data-dependent grammars",
+  "authors": [
+    "Ali Afroozeh",
+    "Anastasia Izmaylova"
+  ],
+  "year": 2016,
+  "published_date": "2016-01-11",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "venue_id": "S7407087554",
+  "doi": "10.1145/2847538.2847540",
+  "url": "https://doi.org/10.1145/2847538.2847540",
+  "pdf_url": "https://ir.cwi.nl/pub/25144/25144.pdf",
+  "source_urls": [
+    "https://ir.cwi.nl/pub/25144/25144.pdf",
+    "https://ir.cwi.nl/pub/25144"
+  ],
+  "abstract": "Constructing parsers based on declarative specification of operator precedence is a very old research topic, and there are various existing approaches. However, these approaches are either tied to a particular parsing technique, or cannot deal with all corner cases found in programming languages. In this paper we present an implementation of declarative specification of operator precedence for general parsing that (1) is independent of the underlying parsing algorithm, (2) does not require any grammar transformation that increases the size of the grammar, (3) preserves the shape of parse trees of the original, natural grammar, and (4) can deal with intricate cases of operator precedence found in functional programming languages such as OCaml. Our new approach to operator precedence is formulated using data-dependent grammars, which extend context-free grammars with arbitrary computation, variable binding and constraints. We implemented our approach using Iguana, a data-dependent parsing framework, and evaluated it by parsing Java and OCaml source files. The results show that our approach is practical for parsing programming languages with complicated operator precedence rules.",
+  "is_oa": true,
+  "key": "doi:10.1145/2847538.2847540",
+  "paper_id": "8ec7d4aabded",
+  "discovered_at": "2026-12-07T23:20:35.447234+00:00"
+}

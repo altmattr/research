@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7236129023",
+  "openalex_id": "W7236129023",
+  "title": "Performance without capability: generative AI and the validity of assessment in higher education",
+  "authors": [
+    "Sean Kearney"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-18",
+  "venue": "Assessment & Evaluation in Higher Education",
+  "doi": "10.1080/02602938.2026.2764204",
+  "url": "https://doi.org/10.1080/02602938.2026.2764204",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2026.2764204?needAccess=true",
+  "source_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2026.2764204?needAccess=true",
+    "https://doi.org/10.1080/02602938.2026.2764204"
+  ],
+  "abstract": "Generative artificial intelligence (GenAI) has altered how assessment supports learning and evidences achievement in higher education. Early institutional responses concentrated on academic integrity, detection, and task redesign, while a rapidly expanding empirical literature documents the contingent benefits and trade-offs of AI-mediated learning. This conceptual paper develops an assessment-specific framework organised around two dimensions: the distribution of learning-relevant cognitive responsibility and the visibility of student process. GenAI can operate as an engagement amplifier when it supports cognitive and metacognitive activity while preserving student responsibility for the intellectual work that matters, or as a cognitive substitute when it displaces that work while enabling successful task completion. The framework distinguishes immediate AI-supported performance from durable capability, whether demonstrated independently or with GenAI, and connects this distinction to the validity of inferences drawn from assessment evidence. Rather than proposing a universal solution to what has been called the wicked problem of AI and assessment, the framework offers an evaluative lens for judging how particular assessment configurations distribute cognitive responsibility and make student thinking visible, and whether the resulting evidence can support defensible claims about achievement. This reframing informs assessment judgements without prescribing a single model for all higher education contexts.",
+  "is_oa": true,
+  "key": "doi:10.1080/02602938.2026.2764204",
+  "paper_id": "9aacce3e6d08",
+  "discovered_at": "2026-12-07T07:10:23.270945+00:00",
+  "updated_at": "2026-12-07T07:28:27.078202+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

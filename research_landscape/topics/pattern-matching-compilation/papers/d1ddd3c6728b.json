@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2527797523",
+  "openalex_id": "W2527797523",
+  "title": "Optimising unicode regular expression evaluation with previews",
+  "authors": [
+    "Howard R. Chivers"
+  ],
+  "year": 2016,
+  "published_date": "2016-09-15",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.2436",
+  "url": "https://doi.org/10.1002/spe.2436",
+  "pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/109809/1/jsre_journal_accepted_author_manuscript.pdf",
+  "source_urls": [
+    "https://eprints.whiterose.ac.uk/id/eprint/109809/1/jsre_journal_accepted_author_manuscript.pdf",
+    "https://eprints.whiterose.ac.uk/id/eprint/109809/"
+  ],
+  "abstract": "Summary The jsre regular expression library was designed to provide fast matching of complex expressions over large input streams using user‐selectable character encodings. An established design approach was used: a simulated non‐deterministic automaton (NFA) implemented as a virtual machine, avoiding exponential cost functions in either space or time. A deterministic automaton (DFA) was chosen as a general dispatching mechanism for Unicode character classes, and this also provided the opportunity to use compact DFAs in various optimization strategies. The result was the development of a regular expression Preview which provides a summary of all the matches possible from a given point in a regular expression in a form that can be implemented as a compact DFA and can be used to further improve the performance of the standard NFA simulation algorithm. This paper formally defines a preview and describes and evaluates several optimizations using this construct. They provide significant speed improvements accrued from fast scanning of anchor positions, avoiding retesting of repeated strings in unanchored searches and efficient searching of multiple alternate expressions which in the case of keyword searching has a time complexity which is logarithmic in the number of words to be searched. Copyright © 2016 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.2436",
+  "paper_id": "d1ddd3c6728b",
+  "discovered_at": "2026-12-07T23:20:35.440772+00:00"
+}

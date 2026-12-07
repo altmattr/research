@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2087585770",
+  "openalex_id": "W2087585770",
+  "title": "Automatic Derivation of Code Generators from Machine Descriptions",
+  "authors": [
+    "R. G. G. Cattell"
+  ],
+  "year": 1980,
+  "published_date": "1980-04-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/357094.357097",
+  "url": "https://doi.org/10.1145/357094.357097",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/357094.357097",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/357094.357097",
+    "https://doi.org/10.1145/357094.357097"
+  ],
+  "abstract": "Work with compiler compilers has dealt principally with automatic generation of parsers and lexical analyzers. Until recently, little work has been done on formalizing and generating the back end of a compiler, particularly an optimizing compiler. This paper describes formalizations of machines and code generators and describes a scheme for the automatic derivation of code generators from machine descriptions. It was possible to separate all machine dependence from the code generation algorithms for a wide range of typical architectures (IBM-360, PDP-11, PDP-10, Intel 8080) while retaining good code quality. Heuristic search methods from work in artificial intelligence were found to be both fast and general enough for use in generation of code generators with the machine representation proposed. A scheme is proposed to perform as much analysis as possible at code generator generation time, resulting in a fast pattern-matching code generator. The algorithms and representations were implemented to test their practicality in use.",
+  "is_oa": true,
+  "key": "doi:10.1145/357094.357097",
+  "paper_id": "763c6389e20d",
+  "discovered_at": "2026-12-07T23:20:35.490072+00:00"
+}

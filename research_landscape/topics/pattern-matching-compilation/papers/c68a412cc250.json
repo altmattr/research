@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2799446534",
+  "openalex_id": "W2799446534",
+  "title": "Proof-relevant unification: Dependent pattern matching with only the axioms of your type theory",
+  "authors": [
+    "Jesper Cockx",
+    "Dominique Devriese"
+  ],
+  "year": 2018,
+  "published_date": "2018-05-10",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s095679681800014x",
+  "url": "https://doi.org/10.1017/s095679681800014x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E54D56DC3F5D5361CCDECA824030C38E/S095679681800014Xa.pdf/div-class-title-proof-relevant-unification-dependent-pattern-matching-with-only-the-axioms-of-your-type-theory-div.pdf",
+  "source_urls": [
+    "https://lirias.kuleuven.be/retrieve/9ad148db-b1d2-4a13-b093-8353f5efe592",
+    "https://lirias.kuleuven.be/handle/123456789/624151",
+    "https://biblio.vub.ac.be/vubir/proofrelevant-unification-dependent-pattern-matching-with-only-the-axioms-of-your-type-theory(ee2aecac-c31d-4b5b-9c5f-6c63ecd9c842).html",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E54D56DC3F5D5361CCDECA824030C38E/S095679681800014Xa.pdf/div-class-title-proof-relevant-unification-dependent-pattern-matching-with-only-the-axioms-of-your-type-theory-div.pdf",
+    "https://doi.org/10.1017/s095679681800014x"
+  ],
+  "abstract": "Dependently typed languages such as Agda, Coq, and Idris use a syntactic first-order unification algorithm to check definitions by dependent pattern matching. However, standard unification algorithms implicitly rely on principles such as uniqueness of identity proofs and injectivity of type constructors. These principles are inadmissible in many type theories, particularly in the new and promising branch known as homotopy type theory. As a result, programs and proofs in these new theories cannot make use of dependent pattern matching or other techniques relying on unification, and are as a result much harder to write, modify, and understand. This paper proposes a proof-relevant framework for reasoning formally about unification in a dependently typed setting. In this framework, unification rules compute not just a unifier but also a corresponding soundness proof in the form of an equivalence between two sets of equations. By rephrasing the standard unification rules in a proof-relevant manner, they are guaranteed to preserve soundness of the theory. In addition, it enables us to safely add new rules that can exploit the dependencies between the types of equations, such as rules for eta-equality of record types and higher dimensional unification rules for solving equations between equality proofs. Using our framework, we implemented a complete overhaul of the unification algorithm used by Agda. As a result, we were able to replace previous ad-hoc restrictions with formally verified unification rules, fixing a substantial number of bugs in the process. In the future, we may also want to integrate new principles with pattern matching, for example, the higher inductive types introduced by homotopy type theory. Our framework also provides a solid basis for such extensions to be built on.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679681800014x",
+  "paper_id": "c68a412cc250",
+  "discovered_at": "2026-12-07T23:20:35.494345+00:00"
+}

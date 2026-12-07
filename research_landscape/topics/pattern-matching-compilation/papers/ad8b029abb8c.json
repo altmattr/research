@@ -20,6 +20,15 @@
   "key": "doi:10.1145/3632893",
   "paper_id": "ad8b029abb8c",
   "discovered_at": "2026-12-07T01:41:12.523339+00:00",
-  "updated_at": "2026-12-07T01:41:12.523346+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T05:51:16.830989+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://arxiv.org/pdf/2311.07369",
+    "https://www.repository.cam.ac.uk/bitstreams/3fe565a8-9a14-4040-b5c4-9a294c5a9398/download",
+    "http://arxiv.org/abs/2311.07369",
+    "https://www.repository.cam.ac.uk/handle/1810/378879",
+    "https://dl.acm.org/doi/pdf/10.1145/3632893",
+    "https://doi.org/10.1145/3632893"
+  ],
+  "venue_id": "S4210216081"
 }

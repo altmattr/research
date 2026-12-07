@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7240226237",
+  "openalex_id": "W7240226237",
+  "title": "Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development",
+  "authors": [
+    "Jianxin Shang",
+    "Wei Wang",
+    "Jingwen Wang",
+    "Xiaohui Chen"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-26",
+  "venue": "British Journal of Educational Technology",
+  "doi": "10.1111/bjet.70103",
+  "url": "https://doi.org/10.1111/bjet.70103",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Generative artificial intelligence (GenAI) offers new opportunities for inclusive learning in special education. However, little is known about how deaf or hard of hearing (DHH) students engage with GenAI and how their engagement relates to digital literacy development. This study investigated the relationship between GenAI use behaviours and digital literacy gains among hearing‐impaired students following a four‐week blended learning intervention combining video‐based self‐directed learning and structured GenAI‐supported tasks. Twenty‐four hearing‐impaired students from a special needs secondary school participated in a single‐group quasi‐experimental study. Digital literacy and metacognitive awareness were assessed before the intervention, while post‐intervention measures examined digital literacy gains and AI use behaviours. Results showed that computational thinking was the only digital literacy dimension to improve significantly following the intervention. Cluster analysis identified three exploratory AI use profiles characterized primarily by differences in the extent to which students critically evaluated AI‐generated outputs. Reflective and cautious AI use were positively associated with overall digital literacy gains, whereas computational thinking gains appeared independent of behavioural profiles, suggesting that they were tied to the structure of the learning tasks rather than to patterns of AI engagement. Furthermore, metacognitive awareness appeared to moderate the relationship between collaborative AI use and computational thinking gains, indicating that collaborative engagement with GenAI was beneficial only for students with higher levels of metacognitive awareness. These findings suggest that GenAI‐supported learning can selectively support computational thinking in hearing‐impaired students, while broader digital literacy development was associated with students' critical engagement with AI outputs. The results point to the importance of metacognitive scaffolding when integrating GenAI into inclusive educational settings. Practitioner notes What is already known about this topic GenAI is increasingly promoted as a tool for inclusive learning in special education, but its use among DHH students remains underexplored. DHH students may have reduced opportunities for incidental development of self‐regulation strategies due to limited language‐mediated social interaction that supports executive function development. Different patterns of GenAI engagement may be differentially associated with learning outcomes, but empirical evidence on such behavioural profiles in special education remains limited. What this paper adds GenAI‐supported learning was not associated with uniform change across DHH students' digital literacy dimensions. Computational thinking emerged as the only dimension to improve significantly following the intervention. Three exploratory AI use profiles were identified among DHH students, characterized primarily by the degree of critical evaluation applied to AI‐generated outputs rather than by engagement frequency. Reflective and cautious AI use was positively associated with DHH students' overall digital literacy gains. Metacognitive awareness appeared to moderate the relationship between DHH students' collaborative AI use and computational thinking gains. Implications for practice and/or policy Learning tasks should be explicitly structured to elicit computational thinking processes for DHH students. For DHH students, instruction should emphasize the quality of engagement rather than increasing usage, particularly the ability to evaluate, verify and revise AI‐generated content. Collaborative GenAI activities should be accompanied by metacognitive scaffolding, which is particularly important for DHH students. GenAI integration that does not attend to metacognitive capacity may risk widening educational inequalities.",
+  "is_oa": false,
+  "key": "doi:10.1111/bjet.70103",
+  "paper_id": "201ae34519ba",
+  "discovered_at": "2026-12-07T07:08:23.413558+00:00",
+  "updated_at": "2026-12-07T07:28:18.401796+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W3207857196",
+  "openalex_id": "W3207857196",
+  "title": "Compilation of sparse array programming models",
+  "authors": [
+    "Rawn Henry",
+    "Olivia Hsu",
+    "Rohan Yadav",
+    "Stephen Chou",
+    "Kunle Olukotun",
+    "Saman P. Amarasinghe",
+    "Fredrik Kjølstad"
+  ],
+  "year": 2021,
+  "published_date": "2021-10-15",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3485505",
+  "url": "https://doi.org/10.1145/3485505",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3485505",
+  "source_urls": [
+    "https://hdl.handle.net/1721.1/142731",
+    "https://dl.acm.org/doi/pdf/10.1145/3485505",
+    "https://doi.org/10.1145/3485505"
+  ],
+  "abstract": "This paper shows how to compile sparse array programming languages. A sparse array programming language is an array programming language that supports element-wise application, reduction, and broadcasting of arbitrary functions over dense and sparse arrays with any fill value. Such a language has great expressive power and can express sparse and dense linear and tensor algebra, functions over images, exclusion and inclusion filters, and even graph algorithms. Our compiler strategy generalizes prior work in the literature on sparse tensor algebra compilation to support any function applied to sparse arrays, instead of only addition and multiplication. To achieve this, we generalize the notion of sparse iteration spaces beyond intersections and unions. These iteration spaces are automatically derived by considering how algebraic properties annotated onto functions interact with the fill values of the arrays. We then show how to compile these iteration spaces to efficient code. When compared with two widely-used Python sparse array packages, our evaluation shows that we generate built-in sparse array library features with a performance of 1.4× to 53.7× when measured against PyData/Sparse for user-defined functions and between 0.98× and 5.53× when measured against SciPy/Sparse for sparse array slicing. Our technique outperforms PyData/Sparse by 6.58× to 70.3×, and (where applicable) performs between 0.96× and 28.9× that of a dense NumPy implementation, on end-to-end sparse array applications. We also implement graph linear algebra kernels in our system with a performance of between 0.56× and 3.50× compared to that of the hand-optimized SuiteSparse:GraphBLAS library.",
+  "is_oa": true,
+  "key": "doi:10.1145/3485505",
+  "paper_id": "1d1cbf32251b",
+  "discovered_at": "2026-12-07T23:20:35.419102+00:00"
+}

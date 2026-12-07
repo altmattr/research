@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2165697584",
+  "openalex_id": "W2165697584",
+  "title": "FLIC—a functional language intermediate code",
+  "authors": [
+    "S. L. Peyton Jones"
+  ],
+  "year": 1988,
+  "published_date": "1988-08-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/47907.47910",
+  "url": "https://doi.org/10.1145/47907.47910",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/47907.47910",
+  "source_urls": [
+    "https://wrap.warwick.ac.uk/id/eprint/60848/7/WRAP_cs-rr-148.pdf",
+    "https://doi.org/10.82444/warw.33641401",
+    "https://dl.acm.org/doi/pdf/10.1145/47907.47910",
+    "https://doi.org/10.1145/47907.47910"
+  ],
+  "abstract": "FLIC is a Functional Language Intermediate Code, intended to provide a common intermediate language between diverse implementations of functional languages, including parallel ones. This paper gives a formal definition of FLIC's syntax and semantics, in the hope that its existence may encourage greater exchange of programs and benchmarks between research groups.",
+  "is_oa": true,
+  "key": "doi:10.1145/47907.47910",
+  "paper_id": "f89aa3f094bd",
+  "discovered_at": "2026-12-07T23:20:35.515821+00:00"
+}

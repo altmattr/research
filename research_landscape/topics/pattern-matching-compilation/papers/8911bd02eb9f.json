@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W3046990711",
+  "openalex_id": "W3046990711",
+  "title": "Staged selective parser combinators",
+  "authors": [
+    "Jamie Willis",
+    "Nicolas Wu",
+    "Matthew Pickering"
+  ],
+  "year": 2020,
+  "published_date": "2020-08-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3409002",
+  "url": "https://doi.org/10.1145/3409002",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3409002",
+  "source_urls": [
+    "http://hdl.handle.net/10044/1/85700",
+    "https://dl.acm.org/doi/pdf/10.1145/3409002",
+    "https://doi.org/10.1145/3409002"
+  ],
+  "abstract": "Parser combinators are a middle ground between the fine control of hand-rolled parsers and the high-level almost grammar-like appearance of parsers created via parser generators. They also promote a cleaner, compositional design for parsers. Historically, however, they cannot match the performance of their counterparts. This paper describes how to compile parser combinators into parsers of hand-written quality. This is done by leveraging the static information present in the grammar by representing it as a tree. However, in order to exploit this information, it will be necessary to drop support for monadic computation since this generates dynamic structure. Selective functors can help recover lost functionality in the absence of monads, and the parser tree can be partially evaluated with staging. This is implemented in a library called Parsley.",
+  "is_oa": true,
+  "key": "doi:10.1145/3409002",
+  "paper_id": "8911bd02eb9f",
+  "discovered_at": "2026-12-07T23:20:35.410317+00:00"
+}

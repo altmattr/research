@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2034340985",
+  "openalex_id": "W2034340985",
+  "title": "Formal Verification of an SSA-Based Middle-End for CompCert",
+  "authors": [
+    "Gilles Barthe",
+    "Delphine Demange",
+    "David Pichardie"
+  ],
+  "year": 2014,
+  "published_date": "2014-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/2579080",
+  "url": "https://doi.org/10.1145/2579080",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/2579080",
+  "source_urls": [
+    "https://hal.inria.fr/inria-00634702",
+    "https://inria.hal.science/inria-00634702",
+    "https://inria.hal.science/hal-01097677",
+    "https://dl.acm.org/doi/pdf/10.1145/2579080",
+    "https://doi.org/10.1145/2579080"
+  ],
+  "abstract": "CompCert is a formally verified compiler that generates compact and efficient code for a large subset of the C language. However, CompCert foregoes using SSA, an intermediate representation employed by many compilers that enables writing simpler, faster optimizers. In fact, it has remained an open problem to verify formally an SSA-based compiler. We report on a formally verified, SSA-based middle-end for CompCert. In addition to providing a formally verified SSA-based middle-end, we address two problems raised by Leroy in [2009]: giving an intuitive formal semantics to SSA, and leveraging its global properties to reason locally about program optimizations.",
+  "is_oa": true,
+  "key": "doi:10.1145/2579080",
+  "paper_id": "5af37b474081",
+  "discovered_at": "2026-12-07T23:20:35.519433+00:00"
+}

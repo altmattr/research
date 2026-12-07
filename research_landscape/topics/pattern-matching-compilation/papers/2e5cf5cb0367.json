@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2767557842",
+  "openalex_id": "W2767557842",
+  "title": "Foundations of dependent interoperability",
+  "authors": [
+    "Pierre-Évariste Dagand",
+    "Nicolas Tabareau",
+    "Éric Tanter"
+  ],
+  "year": 2018,
+  "published_date": "2018-03-13",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796818000011",
+  "url": "https://doi.org/10.1017/s0956796818000011",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/801E5D733DE9BC30B1A34A5FDC621242/S0956796818000011a.pdf/div-class-title-foundations-of-dependent-interoperability-div.pdf",
+  "source_urls": [
+    "https://hal.inria.fr/hal-01629909",
+    "https://hdl.handle.net/10533/252369",
+    "https://inria.hal.science/hal-01629909",
+    "https://repositorio.uchile.cl/handle/2250/150640",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/801E5D733DE9BC30B1A34A5FDC621242/S0956796818000011a.pdf/div-class-title-foundations-of-dependent-interoperability-div.pdf",
+    "https://doi.org/10.1017/s0956796818000011"
+  ],
+  "abstract": "Full-spectrum dependent types promise to enable the development of correct-by-construction software. However, even certified software needs to interact with simply-typed or untyped programs, be it to perform system calls, or to use legacy libraries. Trading static guarantees for runtime checks, the dependent interoperability framework provides a mechanism by which simply-typed values can safely be coerced to dependent types and, conversely, dependently-typed programs can defensively be exported to a simply-typed application. In this article, we give a semantic account of dependent interoperability. Our presentation relies on and is guided by a pervading notion of type equivalence, whose importance has been emphasized in recent work on homotopy type theory. Specifically, we develop the notions of type-theoretic partial Galois connections as a key foundation for dependent interoperability, which accounts for the partiality of the coercions between types. We explore the applicability of both type-theoretic Galois connections and anticonnections in the setting of dependent interoperability. A partial Galois connection enforces a translation of dependent types to runtime checks that are both sound and complete with respect to the invariants encoded by dependent types. Conversely, picking an anticonnection instead lets us induce weaker, sound conditions that can amount to more efficient runtime checks. Our framework is developed in Coq; it is thus constructive and verified in the strictest sense of the terms. Using our library, users can specify domain-specific partial connections between data structures. Our library then takes care of the (sometimes, heavy) lifting that leads to interoperable programs. It thus becomes possible, as we shall illustrate, to internalize and hand-tune the extraction of dependently-typed programs to interoperable OCaml programs within Coq itself.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796818000011",
+  "paper_id": "2e5cf5cb0367",
+  "discovered_at": "2026-12-07T23:20:35.461263+00:00"
+}

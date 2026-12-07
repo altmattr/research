@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2780807426",
+  "openalex_id": "W2780807426",
+  "title": "A principled approach to ornamentation in ML",
+  "authors": [
+    "Thomas Williams",
+    "Didier Rémy"
+  ],
+  "year": 2017,
+  "published_date": "2017-12-27",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3158109",
+  "url": "https://doi.org/10.1145/3158109",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3158109?download=true",
+  "source_urls": [
+    "https://hal.inria.fr/hal-01628060/file/ornaments-long.pdf",
+    "https://hal.inria.fr/hal-01666104/document",
+    "https://inria.hal.science/hal-01628060",
+    "https://inria.hal.science/hal-01666104",
+    "https://dl.acm.org/doi/pdf/10.1145/3158109?download=true",
+    "https://doi.org/10.1145/3158109"
+  ],
+  "abstract": "Ornaments are a way to describe changes in datatype definitions reorganizing, adding, or dropping some pieces of data so that functions operating on the bare definition can be partially and sometimes totally lifted into functions operating on the ornamented structure. We propose an extension of ML with higher-order ornaments, demonstrate its expressiveness with a few typical examples, including code refactoring, study the metatheoretical properties of ornaments, and describe their elaboration process. We formalize ornamentation via an a posteriori abstraction of the bare code, returning a generic term, which lives in a meta-language above ML. The lifted code is obtained by application of the generic term to well-chosen arguments, followed by staged reduction, and some remaining simplifications. We use logical relations to closely relate the lifted code to the bare code.",
+  "is_oa": true,
+  "key": "doi:10.1145/3158109",
+  "paper_id": "bf155314253d",
+  "discovered_at": "2026-12-07T23:20:35.480528+00:00"
+}

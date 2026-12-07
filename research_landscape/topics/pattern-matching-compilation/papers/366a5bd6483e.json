@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2885318094",
+  "openalex_id": "W2885318094",
+  "title": "Mtac2: typed tactics for backward reasoning in Coq",
+  "authors": [
+    "Jan-Oliver Kaiser",
+    "Beta Ziliani",
+    "Robbert Krebbers",
+    "Yann Régis-Gianas",
+    "Derek R. Dreyer"
+  ],
+  "year": 2018,
+  "published_date": "2018-07-30",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3236773",
+  "url": "https://doi.org/10.1145/3236773",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3236773",
+  "source_urls": [
+    "https://inria.hal.science/hal-01890511",
+    "http://hdl.handle.net/21.11116/0000-0003-2E8E-B",
+    "http://resolver.tudelft.nl/uuid:76e4c827-24ae-45c5-a57f-f902a6011fd8",
+    "https://dl.acm.org/doi/pdf/10.1145/3236773",
+    "https://doi.org/10.1145/3236773"
+  ],
+  "abstract": "Coq supports a range of built-in tactics, which are engineered primarily to support backward reasoning. Starting from a desired goal, the Coq programmer can use these tactics to manipulate the proof state interactively, applying axioms or lemmas to break the goal into subgoals until all subgoals have been solved. Additionally, it provides support for tactic programming via OCaml and Ltac, so that users can roll their own custom proof automation routines. Unfortunately, though, these tactic languages share a significant weakness. They do not offer the tactic programmer any static guarantees about the soundness of their custom tactics, making large tactic developments difficult to maintain. To address this limitation, Ziliani et al. previously proposed Mtac, a new typed approach to custom proof automation in Coq which provides the static guarantees that OCaml and Ltac are missing. However, despite its name, Mtac is really more of a metaprogramming language than it is a full-blown tactic language: it misses an essential feature of tactic programming, namely the ability to directly manipulate Coq’s proof state and perform backward reasoning on it. In this paper, we present Mtac2, a next-generation version of Mtac that combines its support for typed metaprogramming with additional support for the programming of backward-reasoning tactics in the style of Ltac. In so doing, Mtac2 introduces a novel feature in tactic programming languages—what we call typed backward reasoning. With this feature, Mtac2 is capable of statically ruling out several classes of errors that would otherwise remain undetected at tactic definition time. We demonstrate the utility of Mtac2’s typed tactics by porting several tactics from a large Coq development, the Iris Proof Mode, from Ltac to Mtac2.",
+  "is_oa": true,
+  "key": "doi:10.1145/3236773",
+  "paper_id": "366a5bd6483e",
+  "discovered_at": "2026-12-07T23:20:35.484655+00:00"
+}

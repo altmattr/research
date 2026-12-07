@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1988078510",
+  "openalex_id": "W1988078510",
+  "title": "Implementing a functional spreadsheet in clean",
+  "authors": [
+    "Walter A. C. A. J De Hoon",
+    "L.M.W.J. Rutten",
+    "M.C.J.D. van Eekelen"
+  ],
+  "year": 1995,
+  "published_date": "1995-07-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796800001404",
+  "url": "https://doi.org/10.1017/s0956796800001404",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B7355B606D0F77AD03C308C70B4FF9D/S0956796800001404a.pdf/div-class-title-implementing-a-functional-spreadsheet-in-clean-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B7355B606D0F77AD03C308C70B4FF9D/S0956796800001404a.pdf/div-class-title-implementing-a-functional-spreadsheet-in-clean-div.pdf",
+    "https://doi.org/10.1017/s0956796800001404"
+  ],
+  "abstract": "It has been claimed that recent developments in the research on the efficiency of code generation and on graphical input/output interfacing have made it possible to use a functional language to write efficient programs that can compete with industrial applications written in a traditional imperative language. As one of the early steps in verifying this claim, this paper describes a first attempt to implement a spreadsheet in a lazy, purely functional language. An interesting aspect of the design is that the language with which the user specifies the relations between the cells of the spreadsheet is itself a lazy, purely functional and higher order language as well, and not some special dedicated spreadsheet language. Another interesting aspect of the design is that the spreadsheet incorporates symbolic reduction and normalisation of symbolic expressions (including equations). This introduces the possibility of asking the system to prove equality of symbolic cell expressions: a property which can greatly enhance the reliability of a particular user-defined spreadsheet. The resulting application is by no means a fully mature product. It is not intended as a competitor to commercially available spreadsheets. However, with its higher order lazy functional language and its symbolic capabilities it may serve as an interesting candidate to fill the gap between calculators with purely functional expressions and full-featured spreadsheets with dedicated non-functional spreadsheet languages. This paper describes the global design and important implementation issues in the development of the application. The experience gained and lessons learnt during this project are discussed. Performance and use of the resulting application are compared with related work.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800001404",
+  "paper_id": "e1bd8dcab1bb",
+  "discovered_at": "2026-12-07T23:20:35.483134+00:00"
+}

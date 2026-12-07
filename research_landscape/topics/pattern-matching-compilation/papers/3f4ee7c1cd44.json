@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2082517951",
+  "openalex_id": "W2082517951",
+  "title": "A lean specification for GADTs: system F with first-class equality proofs",
+  "authors": [
+    "Arie Middelkoop",
+    "Atze Dijkstra",
+    "S. Doaitse Swierstra"
+  ],
+  "year": 2010,
+  "published_date": "2010-06-01",
+  "venue": "LISP and Symbolic Computation",
+  "venue_id": "S4210228303",
+  "doi": "10.1007/s10990-011-9065-0",
+  "url": "https://doi.org/10.1007/s10990-011-9065-0",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10990-011-9065-0.pdf",
+  "source_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s10990-011-9065-0.pdf",
+    "https://doi.org/10.1007/s10990-011-9065-0"
+  ],
+  "abstract": "Generalized Algebraic Data Types are a generalization of Algebraic Data Types with additional type equality constraints. These found their use in many functional programs, including the development of embedded domain specific programming languages and generic programming. Recently, several authors published novel inference algorithms and corresponding type system specifications. These approaches tend to be more algorithmic than declarative in nature, and tied to a given compiler infrastructure. This results in complex specifications. For a language implementor, adopting such a complex approach is hard, due to conflicting infrastructure and language features. Similarly, type inference is difficult to comprehend for a programmer when the specification is complex. To make the integration of GADTs in languages easier, we thus need a more orthogonal specification. We present an orthogonal specification for GADTs: the language System F ∼, consisting of System F augmented with first-class equality proofs. This specification exploits the Church encoding of data types to describe GADT matches in terms of conventional lambda abstractions.",
+  "is_oa": true,
+  "key": "doi:10.1007/s10990-011-9065-0",
+  "paper_id": "3f4ee7c1cd44",
+  "discovered_at": "2026-12-07T23:20:35.430593+00:00"
+}

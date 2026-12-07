@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2127490568",
+  "openalex_id": "W2127490568",
+  "title": "What is a purely functional language?",
+  "authors": [
+    "Amr Sabry"
+  ],
+  "year": 1998,
+  "published_date": "1998-01-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796897002943",
+  "url": "https://doi.org/10.1017/s0956796897002943",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3A39D50DA48F628D17D9A768A1FA39C3/S0956796897002943a.pdf/div-class-title-what-is-a-purely-functional-language-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3A39D50DA48F628D17D9A768A1FA39C3/S0956796897002943a.pdf/div-class-title-what-is-a-purely-functional-language-div.pdf",
+    "https://doi.org/10.1017/s0956796897002943"
+  ],
+  "abstract": "Functional programming languages are informally classified into pure and impure languages. The precise meaning of this distinction has been a matter of controversy. We therefore investigate a formal definition of purity. We begin by showing that some proposed definitions which rely on confluence, soundness of the beta axiom, preservation of pure observational equivalences and independence of the order of evaluation, do not withstand close scrutiny. We propose instead a definition based on parameter-passing independence. Intuitively, the definition implies that functions are pure mappings from arguments to results; the operational decision of how to pass the arguments is irrelevant. In the context of Haskell, our definition is consistent with the fact that the traditional call-by-name denotational semantics coincides with the traditional call-by-need implementation. Furthermore, our definition is compatible with the stream-based, continuation-based and monad-based integration of computational effects in Haskell. Finally, we observe that call-by-name reasoning principles are unsound in compilers for monadic Haskell.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796897002943",
+  "paper_id": "ec4b99280b34",
+  "discovered_at": "2026-12-07T23:20:35.413709+00:00"
+}

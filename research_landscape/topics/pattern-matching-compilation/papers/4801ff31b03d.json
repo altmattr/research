@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2020692742",
+  "openalex_id": "W2020692742",
+  "title": "Analysing the complexity of functional programs: higher-order meets first-order",
+  "authors": [
+    "Martin Avanzini",
+    "Ugo Dal Lago",
+    "Georg Moser"
+  ],
+  "year": 2015,
+  "published_date": "2015-08-29",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2784731.2784753",
+  "url": "https://doi.org/10.1145/2784731.2784753",
+  "pdf_url": "https://inria.hal.science/hal-01231809/document",
+  "source_urls": [
+    "https://inria.hal.science/hal-01231809/document",
+    "https://inria.hal.science/hal-01231809",
+    "http://hdl.handle.net/11585/543033"
+  ],
+  "abstract": "We show how the complexity of higher-order functional programs can be analysed automatically by applying program transformations to a defunctionalised versions of them, and feeding the result to existing tools for the complexity analysis of first-order term rewrite systems. This is done while carefully analysing complexity preservation and reflection of the employed transformations such that the complexity of the obtained term rewrite system reflects on the complexity of the initial program. Further, we describe suitable strategies for the application of the studied transformations and provide ample experimental data for assessing the viability of our method.",
+  "is_oa": true,
+  "key": "doi:10.1145/2784731.2784753",
+  "paper_id": "4801ff31b03d",
+  "discovered_at": "2026-12-07T23:20:35.479655+00:00"
+}

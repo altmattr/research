@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W3092988953",
+  "openalex_id": "W3092988953",
+  "title": "Towards a unified proof framework for automated fixpoint reasoning using matching logic",
+  "authors": [
+    "Xiaohong Chen",
+    "Minh-Thai Trinh",
+    "Nishant Rodrigues",
+    "Lucas Peña",
+    "Grigore Roşu"
+  ],
+  "year": 2020,
+  "published_date": "2020-11-13",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3428229",
+  "url": "https://doi.org/10.1145/3428229",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3428229",
+  "source_urls": [
+    "https://www.ideals.illinois.edu/items/115991/bitstreams/379210/data.pdf",
+    "http://hdl.handle.net/2142/108369",
+    "https://dl.acm.org/doi/pdf/10.1145/3428229",
+    "https://doi.org/10.1145/3428229",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202002242412834545"
+  ],
+  "abstract": "Automation of fixpoint reasoning has been extensively studied for various mathematical structures, logical formalisms, and computational domains, resulting in specialized fixpoint provers for heaps, for streams, for term algebras, for temporal properties, for program correctness, and for many other formal systems and inductive and coinductive properties. However, in spite of great theoretical and practical interest, there is no unified framework for automated fixpoint reasoning. Although several attempts have been made, there is no evidence that such a unified framework is possible, or practical. In this paper, we propose a candidate based on matching logic, a formalism recently shown to theoretically unify the above mentioned formal systems. Unfortunately, the (Knaster-Tarski) proof rule of matching logic, which enables inductive reasoning, is not syntax-driven. Worse, it can be applied at any step during a proof, making automation seem hopeless. Inspired by recent advances in automation of inductive proofs in separation logic, we propose an alternative proof system for matching logic, which is amenable for automation. We then discuss our implementation of it, which although not superior to specialized state-of-the-art automated provers for specific domains, we believe brings some evidence and hope that a unified framework for automated reasoning is not out of reach.",
+  "is_oa": true,
+  "key": "doi:10.1145/3428229",
+  "paper_id": "a0c4713d2c72",
+  "discovered_at": "2026-12-07T23:20:35.482917+00:00"
+}

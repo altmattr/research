@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7214047712",
+  "openalex_id": "W7214047712",
+  "title": "Compiling WebAssembly Concolic Execution with Staging, Continuations, and Snapshots",
+  "authors": [
+    "Dinghong Zhong",
+    "Anbin Bai",
+    "Mikail Khan",
+    "Guannan Wei"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-01",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3839498",
+  "url": "https://doi.org/10.1145/3839498",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/2608.18327",
+    "https://arxiv.org/abs/2608.18327",
+    "https://doi.org/10.5281/zenodo.22886998",
+    "https://doi.org/10.1145/3839498"
+  ],
+  "abstract": "Concolic execution is a variant of symbolic execution that runs a program simultaneously with concrete and symbolic inputs. It records the symbolic constraints encountered along a concrete execution path, then solves those constraints to generate inputs that explore new paths. Existing concolic engines generally follow one of two implementation strategies: Interpreter-based systems are comparatively simple to build but incur substantial interpretation overhead, while instrumentation-based systems avoid this overhead but typically re-execute the program from the beginning for each new input. In this paper, we develop a new approach that achieves the best of both worlds. Starting from the concrete semantics of the target language, we first develop a definitional concolic interpreter and stage it to compile away interpretation overhead while retaining the simplicity of an interpretation-based implementation. By expressing the staged interpreter in continuation-passing style, we can capture execution snapshots at branch points and resume from them when exploring alternative paths, avoiding repeated execution from the program entry. Because snapshot-reuse can itself incur overhead, we further develop a heuristic that favors snapshot-reuse only when it is expected to be beneficial. We instantiate this approach for WebAssembly and implement it in a new concolic-execution compiler GenWasym. Across 184 benchmarks, GenWasym with staging alone achieves a 29.4× average speedup over the interpreter-based WASP; heuristic snapshot-reuse further increases the speedup to 44.9×.",
+  "is_oa": true,
+  "key": "doi:10.1145/3839498",
+  "paper_id": "7ca01c220fd3",
+  "discovered_at": "2026-12-07T23:20:35.406872+00:00"
+}

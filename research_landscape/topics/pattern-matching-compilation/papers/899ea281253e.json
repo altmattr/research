@@ -19,6 +19,13 @@
   "key": "doi:10.1002/spe.4380240202",
   "paper_id": "899ea281253e",
   "discovered_at": "2026-12-07T01:41:12.532748+00:00",
-  "updated_at": "2026-12-07T01:41:12.532755+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:33:09.739229+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://dare.uva.nl/personal/pure/en/publications/compilation-of-functional-languages-using-flow-graph-analysis(bd29746c-411b-4cba-9c8e-c404435f6937).html",
+    "https://eprints.soton.ac.uk/253209/",
+    "https://research.utwente.nl/en/publications/2de4bb23-628b-44eb-907f-5165fdecade2"
+  ],
+  "arxiv_id": "",
+  "venue_id": "S122199241"
 }

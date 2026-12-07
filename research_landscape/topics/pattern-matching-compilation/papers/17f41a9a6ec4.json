@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W1986209010",
+  "openalex_id": "W1986209010",
+  "title": "Efficient automata-driven pattern-matching for equational programs",
+  "authors": [
+    "Nadia Nedjah",
+    "Colin D. Walter",
+    "Summer Eldridge"
+  ],
+  "year": 1999,
+  "published_date": "1999-07-25",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/(sici)1097-024x(19990725)29:9<793::aid-spe254>3.0.co;2-m",
+  "url": "https://doi.org/10.1002/(sici)1097-024x(19990725)29:9<793::aid-spe254>3.0.co;2-m",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "We propose a practical technique to compile left-to-right pattern-matching of prioritised overlapping function definitions in equational languages to a matching automaton from which efficient code can be derived. First, a matching table is constructed using a compilation method similar to the technique that YACC employs to generate parsing tables. The matching table obtained allows for the pattern-matching process to be performed without any backtracking. Then, the known information about right sides of the equations is inserted in the matching table in order to speed-up the pattern-matching process. Most of the discussion assumes that the processed pattern set is left-linear, the non-linear case being handled by an additional pass following the matching stage. Copyright © 1999 John Wiley & Sons, Ltd.",
+  "is_oa": false,
+  "key": "doi:10.1002/(sici)1097-024x(19990725)29:9<793::aid-spe254>3.0.co;2-m",
+  "paper_id": "17f41a9a6ec4",
+  "discovered_at": "2026-12-07T23:20:35.437014+00:00"
+}

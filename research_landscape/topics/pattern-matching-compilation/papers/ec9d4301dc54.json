@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W3110167032",
+  "openalex_id": "W3110167032",
+  "title": "Do you have space for dessert? a verified space cost semantics for CakeML programs",
+  "authors": [
+    "Alejandro Gómez-Londoño",
+    "Johannes Åman Pohjola",
+    "Hira Syeda",
+    "Magnus O. Myreen",
+    "Yong Kiam Tan"
+  ],
+  "year": 2020,
+  "published_date": "2020-11-13",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3428272",
+  "url": "https://doi.org/10.1145/3428272",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3428272",
+  "source_urls": [
+    "https://research.chalmers.se/en/publication/521168",
+    "https://dl.acm.org/doi/pdf/10.1145/3428272",
+    "https://doi.org/10.1145/3428272"
+  ],
+  "abstract": "Garbage collectors relieve the programmer from manual memory management, but lead to compiler-generated machine code that can behave differently (e.g. out-of-memory errors) from the source code. To ensure that the generated code behaves exactly like the source code, programmers need a way to answer questions of the form: what is a sufficient amount of memory for my program to never reach an out-of-memory error? This paper develops a cost semantics that can answer such questions for CakeML programs. The work described in this paper is the first to be able to answer such questions with proofs in the context of a language that depends on garbage collection. We demonstrate that positive answers can be used to transfer liveness results proved for the source code to liveness guarantees about the generated machine code. Without guarantees about space usage, only safety results can be transferred from source to machine code. Our cost semantics is phrased in terms of an abstract intermediate language of the CakeML compiler, but results proved at that level map directly to the space cost of the compiler-generated machine code. All of the work described in this paper has been developed in the HOL4 theorem prover.",
+  "is_oa": true,
+  "key": "doi:10.1145/3428272",
+  "paper_id": "ec9d4301dc54",
+  "discovered_at": "2026-12-07T23:20:35.533325+00:00"
+}

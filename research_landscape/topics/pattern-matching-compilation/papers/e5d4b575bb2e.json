@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W3206925941",
+  "openalex_id": "W3206925941",
+  "title": "How statically-typed functional programmers write code",
+  "authors": [
+    "Justin P. Lubin",
+    "Sarah Chasins"
+  ],
+  "year": 2021,
+  "published_date": "2021-10-15",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3485532",
+  "url": "https://doi.org/10.1145/3485532",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3485532",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3485532",
+    "https://doi.org/10.1145/3485532"
+  ],
+  "abstract": "How working statically-typed functional programmers write code is largely understudied. And yet, a better understanding of developer practices could pave the way for the design of more useful and usable tooling, more ergonomic languages, and more effective on-ramps into programming communities. The goal of this work is to address this knowledge gap: to better understand the high-level authoring patterns that statically-typed functional programmers employ. We conducted a grounded theory analysis of 30 programming sessions of practicing statically-typed functional programmers, 15 of which also included a semi-structured interview. The theory we developed gives insight into how the specific affordances of statically-typed functional programming affect domain modeling, type construction, focusing techniques, exploratory and reasoning strategies, and expressions of intent. We conducted a set of quantitative lab experiments to validate our findings, including that statically-typed functional programmers often iterate between editing types and expressions, that they often run their compiler on code even when they know it will not successfully compile, and that they make textual program edits that reliably signal future edits that they intend to make. Lastly, we outline the implications of our findings for language and tool design. The success of this approach in revealing program authorship patterns suggests that the same methodology could be used to study other understudied programmer populations.",
+  "is_oa": true,
+  "key": "doi:10.1145/3485532",
+  "paper_id": "e5d4b575bb2e",
+  "discovered_at": "2026-12-07T23:20:35.478058+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2097805327",
+  "openalex_id": "W2097805327",
+  "title": "Listlessness is better than laziness: Lazy evaluation and garbage collection at compile-time",
+  "authors": [
+    "Philip L. Wadler"
+  ],
+  "year": 1984,
+  "published_date": "1984-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "venue_id": "S7407104572",
+  "doi": "10.1145/800055.802020",
+  "url": "https://doi.org/10.1145/800055.802020",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/800055.802020",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/800055.802020",
+    "https://doi.org/10.1145/800055.802020"
+  ],
+  "abstract": "Article Free Access Share on Listlessness is better than laziness: Lazy evaluation and garbage collection at compile-time Author: Philip Wadler View Profile Authors Info & Claims LFP '84: Proceedings of the 1984 ACM Symposium on LISP and functional programmingAugust 1984 Pages 45–52https://doi.org/10.1145/800055.802020Online:06 August 1984Publication History 46citation949DownloadsMetricsTotal Citations46Total Downloads949Last 12 Months58Last 6 weeks18 Get Citation AlertsNew Citation Alert added! This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited. To manage your alert preferences, click on the button below. Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteeReaderPDF",
+  "is_oa": true,
+  "key": "doi:10.1145/800055.802020",
+  "paper_id": "f573892e7752",
+  "discovered_at": "2026-12-07T23:20:35.405013+00:00"
+}

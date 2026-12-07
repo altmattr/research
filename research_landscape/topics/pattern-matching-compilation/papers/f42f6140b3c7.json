@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2051883829",
+  "openalex_id": "W2051883829",
+  "title": "Within ARM's reach: compilation of left-linear rewrite systems via minimal rewrite systems",
+  "authors": [
+    "Wan J. Fokkink",
+    "Jasper F.T Kamperman",
+    "Pum Walters"
+  ],
+  "year": 1998,
+  "published_date": "1998-05-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/291889.291903",
+  "url": "https://doi.org/10.1145/291889.291903",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/291889.291903",
+  "source_urls": [
+    "https://ir.cwi.nl/pub/4716/04716D.pdf",
+    "https://research.vu.nl/en/publications/f513fc46-3de0-40f3-bd24-8c5a261600c8",
+    "https://ir.cwi.nl/pub/4716",
+    "https://dl.acm.org/doi/pdf/10.1145/291889.291903",
+    "https://doi.org/10.1145/291889.291903"
+  ],
+  "abstract": "A new compilation technique for left-linear term-rewriting systems is presented, where rewrite rules are transformed into so-called minimal rewrite rules. These minimal rules have such a simple form that they can be viewed as instructions for an abstract rewriting machine (ARM).",
+  "is_oa": true,
+  "key": "doi:10.1145/291889.291903",
+  "paper_id": "f42f6140b3c7",
+  "discovered_at": "2026-12-07T23:20:35.499748+00:00"
+}

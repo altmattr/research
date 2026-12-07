@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2296599395",
+  "openalex_id": "W2296599395",
+  "title": "The gradualizer: a methodology and algorithm for generating gradual type systems",
+  "authors": [
+    "Matteo Cimini",
+    "Jeremy G. Siek"
+  ],
+  "year": 2016,
+  "published_date": "2016-01-11",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/2837614.2837632",
+  "url": "https://doi.org/10.1145/2837614.2837632",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/2837614.2837632",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/2837614.2837632",
+    "https://doi.org/10.1145/2837614.2837632"
+  ],
+  "abstract": "Many languages are beginning to integrate dynamic and static typing. Siek and Taha offered gradual typing as an approach to this integration that provides a coherent and full-span migration between the two disciplines. However, the literature lacks a general methodology for designing gradually typed languages. Our first contribution is to provide a methodology for deriving the gradual type system and the compilation to the cast calculus. Based on this methodology, we present the Gradualizer, an algorithm that generates a gradual type system from a well-formed type system and also generates a compiler to the cast calculus. Our algorithm handles a large class of type systems and generates systems that are correct with respect to the formal criteria of gradual typing. We also report on an implementation of the Gradualizer that takes a type system expressed in lambda-prolog and outputs its gradually typed version and a compiler to the cast calculus in lambda-prolog.",
+  "is_oa": true,
+  "key": "doi:10.1145/2837614.2837632",
+  "paper_id": "64979278f6ff",
+  "discovered_at": "2026-12-07T23:20:35.507663+00:00"
+}

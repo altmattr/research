@@ -1,0 +1,35 @@
+{
+  "source": "openalex",
+  "source_id": "W2105427466",
+  "openalex_id": "W2105427466",
+  "title": "Refactoring pattern matching",
+  "authors": [
+    "Meng Wang",
+    "Jeremy Gibbons",
+    "Kazutaka Matsuda",
+    "Zhenjiang Hu"
+  ],
+  "year": 2012,
+  "published_date": "2012-08-24",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2012.07.014",
+  "url": "https://doi.org/10.1016/j.scico.2012.07.014",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642312001426/pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/47478/1/refactoringpm.pdf",
+    "https://ora.ox.ac.uk/objects/uuid:d1fb0b79-3744-48b0-97e9-05df6e500a29/files/m7751a9de609740857018450bf936f8c5",
+    "https://research-information.bris.ac.uk/en/publications/93d34fc0-6b88-454f-bfb5-c1aa32b6f1d7",
+    "https://kar.kent.ac.uk/47478/",
+    "https://ora.ox.ac.uk/objects/uuid:d1fb0b79-3744-48b0-97e9-05df6e500a29",
+    "http://publications.lib.chalmers.se/publication/156134-refactoring-pattern-matching",
+    "https://research.chalmers.se/en/publication/156134",
+    "https://www.sciencedirect.com/science/article/pii/S0167642312001426/pdf",
+    "https://doi.org/10.1016/j.scico.2012.07.014"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2012.07.014",
+  "paper_id": "e17d3e61432b",
+  "discovered_at": "2026-12-07T23:20:35.394963+00:00"
+}

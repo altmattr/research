@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W3044307770",
+  "openalex_id": "W3044307770",
+  "title": "The taming of the rew: a type theory with computational assumptions",
+  "authors": [
+    "Jesper Cockx",
+    "Nicolas Tabareau",
+    "Théo Winterhalter"
+  ],
+  "year": 2021,
+  "published_date": "2021-01-04",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3434341",
+  "url": "https://doi.org/10.1145/3434341",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3434341",
+  "source_urls": [
+    "https://hal.archives-ouvertes.fr/hal-02901011/document",
+    "https://hal.archives-ouvertes.fr/hal-02901011",
+    "https://hal.science/hal-02901011",
+    "http://resolver.tudelft.nl/uuid:14ecb3cc-e435-4e5e-afe9-a6af3d25c352",
+    "https://dl.acm.org/doi/pdf/10.1145/3434341",
+    "https://doi.org/10.1145/3434341"
+  ],
+  "abstract": "Dependently typed programming languages and proof assistants such as Agda and Coq rely on computation to automatically simplify expressions during type checking. To overcome the lack of certain programming primitives or logical principles in those systems, it is common to appeal to axioms to postulate their existence. However, one can only postulate the bare existence of an axiom, not its computational behaviour. Instead, users are forced to postulate equality proofs and appeal to them explicitly to simplify expressions, making axioms dramatically more complicated to work with than built-in primitives. On the other hand, the equality reflection rule from extensional type theory solves these problems by collapsing computation and equality, at the cost of having no practical type checking algorithm. This paper introduces Rewriting Type Theory (RTT), a type theory where it is possible to add computational assumptions in the form of rewrite rules. Rewrite rules go beyond the computational capabilities of intensional type theory, but in contrast to extensional type theory, they are applied automatically so type checking does not require input from the user. To ensure type soundness of RTT—as well as effective type checking—we provide a framework where confluence of user-defined rewrite rules can be checked modularly and automatically, and where adding new rewrite rules is guaranteed to preserve subject reduction. The properties of RTT have been formally verified using the MetaCoq framework and an implementation of rewrite rules is already available in the Agda proof assistant.",
+  "is_oa": true,
+  "key": "doi:10.1145/3434341",
+  "paper_id": "367285d1c5e4",
+  "discovered_at": "2026-12-07T23:20:35.457379+00:00"
+}

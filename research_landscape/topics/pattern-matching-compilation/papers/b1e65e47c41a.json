@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2062727459",
+  "openalex_id": "W2062727459",
+  "title": "Explaining type inference",
+  "authors": [
+    "Dominic Duggan",
+    "Frederick Bent"
+  ],
+  "year": 1996,
+  "published_date": "1996-07-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/0167-6423(95)00007-0",
+  "url": "https://doi.org/10.1016/0167-6423(95)00007-0",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/0167642395000070/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/0167642395000070/pdf",
+    "https://doi.org/10.1016/0167-6423(95)00007-0"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/0167-6423(95)00007-0",
+  "paper_id": "b1e65e47c41a",
+  "discovered_at": "2026-12-07T23:20:35.510898+00:00"
+}

@@ -19,6 +19,12 @@
   "key": "doi:10.1017/s0956796800002008",
   "paper_id": "4d6dd8523e86",
   "discovered_at": "2026-12-07T01:41:12.532227+00:00",
-  "updated_at": "2026-12-07T01:41:12.532235+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:32:38.534111+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://researchprofiles.ku.dk/da/publications/007cc201-ebc1-4632-bb2d-3b729a4c087b",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4EEE2EBC972AA2FDC861EF7A713EE898/S0956796800002008a.pdf/div-class-title-a-positive-supercompiler-div.pdf",
+    "https://doi.org/10.1017/s0956796800002008"
+  ],
+  "venue_id": "S12266929"
 }

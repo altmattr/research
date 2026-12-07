@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7226027442",
+  "openalex_id": "W7226027442",
+  "title": "Pedagogical AI agents as teacher-authored instructional Proxies: Conceptualization and illustrative design",
+  "authors": [
+    "Yu‐Ju Lan",
+    "Nian‐Shing Chen"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-13",
+  "venue": "Computers and Education Artificial Intelligence",
+  "doi": "10.1016/j.caeai.2026.100692",
+  "url": "https://doi.org/10.1016/j.caeai.2026.100692",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doaj.org/article/c1d235d723624b06a8b532d75bafc811",
+    "https://doi.org/10.1016/j.caeai.2026.100692"
+  ],
+  "abstract": "AI agents are entering classrooms faster than design frameworks that keep teachers in charge of the pedagogy these agents enact. This conceptual paper proposes a framework for designing pedagogical AI agents as teacher-authored instructional proxies. It draws on research on teacher agency, instructional design, and human-centered AI, together with illustrative cases from earlier studies. Two design challenges are addressed: turning teachers’ expertise into clear, bounded agent specifications, and adapting one design to settings with different hardware. The framework has three principles. A five-layer architecture separates what teachers decide from what generative AI executes. A single-learning-objective principle gives each agent one bounded instructional function. A teacher-digital-twin principle defines when an agent’s pedagogy can be attributed to a particular teacher, whether it is delivered through a robot, a virtual character, or a dialogue interface. A cross-cutting fidelity model lets teachers set tolerances, review agent behavior, and override it. A worked case, Xiaokaibi, a photo-sharing agent for older adults, illustrates how the principles apply, including when a delivery configuration should be rejected. The framework is offered for empirical validation rather than as a tested intervention.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.caeai.2026.100692",
+  "paper_id": "a58997f94592",
+  "discovered_at": "2026-12-07T07:10:23.272010+00:00",
+  "updated_at": "2026-12-07T07:29:29.824298+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

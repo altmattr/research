@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W7239764302",
+  "openalex_id": "W7239764302",
+  "title": "GenAI-supported self-explanation and its effects on metacognitive monitoring and critical reading comprehension: evidence from two experimental studies",
+  "authors": [
+    "Caiyan Liu",
+    "Tao Xin",
+    "Zhihui Cai"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-25",
+  "venue": "International Journal of Educational Technology in Higher Education",
+  "doi": "10.1186/s41239-026-00645-2",
+  "url": "https://doi.org/10.1186/s41239-026-00645-2",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00645-2.pdf",
+  "source_urls": [
+    "https://doaj.org/article/590c5de606b54b6d97db4d936dd42661",
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00645-2.pdf",
+    "https://doi.org/10.1186/s41239-026-00645-2"
+  ],
+  "abstract": "Generative AI (GenAI) holds considerable promise for supporting self-explanation and self-regulated learning (SRL), yet little is known about how different forms of GenAI-based support influence learning and metacognitive outcomes. Grounded in Zimmerman’s three-phase SRL model, the present research examined the effects of GenAI-based feedback and prompts embedded in self-explanation activities on critical reading comprehension, metacognitive monitoring, and cognitive load across two sequential experiments with Chinese university students. Study 1 (N = 119) compared three conditions in an integrative self-explanation context: self-explanation with personalized GenAI feedback (SE + FB), self-explanation only (SE), and a reading-only control. The SE + FB group demonstrated significantly better critical reading comprehension than both comparison groups and higher germane cognitive load than the control group. It also showed a negative monitoring bias (underestimation), whereas the comparison groups showed positive biases (overestimation), although absolute monitoring accuracy did not differ significantly across conditions. Study 2 (N = 113) compared scaffolded, standard, and no prompts provided before error-based self-explanations. Scaffolded prompts significantly improved self-explanation quality relative to both comparison groups and metacognitive monitoring accuracy relative to the no-prompt group. However, no significant differences in critical reading comprehension were observed across conditions. Together, these findings suggest that different forms of GenAI-based support for self-explanation may contribute to distinct cognitive and metacognitive outcomes, highlighting the importance of aligning support with specific learning activities to facilitate critical reading and self-regulated learning.",
+  "is_oa": true,
+  "key": "doi:10.1186/s41239-026-00645-2",
+  "paper_id": "dcea8cf80db3",
+  "discovered_at": "2026-12-07T07:08:23.413980+00:00",
+  "updated_at": "2026-12-07T07:28:19.129506+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

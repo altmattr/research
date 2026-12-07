@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2965227619",
+  "openalex_id": "W2965227619",
+  "title": "An efficient algorithm for type-safe structural diffing",
+  "authors": [
+    "Victor Cacciari Miraldo",
+    "Wouter Swierstra"
+  ],
+  "year": 2019,
+  "published_date": "2019-07-26",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3341717",
+  "url": "https://doi.org/10.1145/3341717",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3341717",
+  "source_urls": [
+    "https://dspace.library.uu.nl/handle/1874/395202",
+    "https://dl.acm.org/doi/pdf/10.1145/3341717",
+    "https://doi.org/10.1145/3341717",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202002212446866248"
+  ],
+  "abstract": "Effectively computing the difference between two version of a source file has become an indispensable part of software development. The de facto standard tool used by most version control systems is the UNIX diff utility, that compares two files on a line-by-line basis without any regard for the structure of the data stored in these files. This paper presents an alternative datatype generic algorithm for computing the difference between two values of any algebraic datatype. This algorithm maximizes sharing between the source and target trees, while still running in linear time. Finally, this paper demonstrates that by instantiating this algorithm to the Lua abstract syntax tree and mining the commit history of repositories found on GitHub, the resulting patches can often be merged automatically, even when existing technology has failed.",
+  "is_oa": true,
+  "key": "doi:10.1145/3341717",
+  "paper_id": "3a065ece2661",
+  "discovered_at": "2026-12-07T23:20:35.426582+00:00"
+}

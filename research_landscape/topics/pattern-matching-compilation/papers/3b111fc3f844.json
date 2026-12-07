@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2162772256",
+  "openalex_id": "W2162772256",
+  "title": "Enumerating the strings of regular languages",
+  "authors": [
+    "M. D. McIlroy"
+  ],
+  "year": 2004,
+  "published_date": "2004-08-06",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796803004982",
+  "url": "https://doi.org/10.1017/s0956796803004982",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1D46239B6CC6299AA385B3094EBC80E1/S0956796803004982a.pdf/div-class-title-enumerating-the-strings-of-regular-languages-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1D46239B6CC6299AA385B3094EBC80E1/S0956796803004982a.pdf/div-class-title-enumerating-the-strings-of-regular-languages-div.pdf",
+    "https://doi.org/10.1017/s0956796803004982"
+  ],
+  "abstract": "Haskell code is developed for two ways to list the strings of the language defined by a regular expression: directly by set operations and indirectly by converting to and simulating an equivalent automaton. The exercise illustrates techniques for dealing with infinite ordered domains and leads to an effective standard form for nondeterministic finite automata.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796803004982",
+  "paper_id": "3b111fc3f844",
+  "discovered_at": "2026-12-07T23:20:35.482098+00:00"
+}

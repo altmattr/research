@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7153115571",
+  "openalex_id": "W7153115571",
+  "title": "PLEX: Normalization for Refinement Types",
+  "authors": [
+    "Alessio Ferrarini",
+    "Niki Vazou",
+    "Wouter Swierstra"
+  ],
+  "year": 2026,
+  "published_date": "2026-04-10",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3798248",
+  "url": "https://doi.org/10.1145/3798248",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3798248",
+  "source_urls": [
+    "https://dspace.library.uu.nl/handle/1874/484485",
+    "https://dl.acm.org/doi/pdf/10.1145/3798248",
+    "https://doi.org/10.1145/3798248"
+  ],
+  "abstract": "Refinement types often use SMT solvers to automate program verification. However, since SMT solvers are first-order, verification of properties that requires higher-order reasoning is not possible. Proof by Logical Evaluation (PLE) is an algorithm that provides a layer between refinement types and SMT solvers that permits symbolic evaluation of functions, but it lacks support for higher-order reasoning. We introduce PLEX, an extension to PLE, that supports η -expansions, β -reductions, and dependent pattern matching. We prove that PLEX is sound and terminating, describe its implementation in Liquid Haskell, and evaluate it on examples that make essential use of higher-order data, and as such they cannot be handled by PLE. The new PLEX algorithm bridges the gap between higher-order languages and first-order SMT solvers via refinement types.",
+  "is_oa": true,
+  "key": "doi:10.1145/3798248",
+  "paper_id": "50fcb0cec462",
+  "discovered_at": "2026-12-07T23:20:35.461948+00:00"
+}

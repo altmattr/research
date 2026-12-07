@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2139212997",
+  "openalex_id": "W2139212997",
+  "title": "Graph rewrite systems for program optimization",
+  "authors": [
+    "Uwe Aßmann"
+  ],
+  "year": 2000,
+  "published_date": "2000-07-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/363911.363914",
+  "url": "https://doi.org/10.1145/363911.363914",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/363911.363914",
+  "source_urls": [
+    "http://hdl.handle.net/10068/40745",
+    "https://inria.hal.science/inria-00073743",
+    "https://dl.acm.org/doi/pdf/10.1145/363911.363914",
+    "https://doi.org/10.1145/363911.363914"
+  ],
+  "abstract": "Graph rewrite systems can be used to specify and generate program optimizations. For termination of the systems several rule-based criteria are developed, defining exhaustive graph rewrite systems. For nondeterministic systems stratification is introduced which automatically selects single normal forms. To illustrate how far the methodology reaches, parts of the lazy code motion optimization are specified. The resulting graph rewrite system classes can be evaluated by a uniform algorithm, which forms the basis for the optimizer generator OPTIMIX. With this tool several optimizer components have been generated, and some numbers on their speed are presented.",
+  "is_oa": true,
+  "key": "doi:10.1145/363911.363914",
+  "paper_id": "dfd335123738",
+  "discovered_at": "2026-12-07T23:20:35.458291+00:00"
+}

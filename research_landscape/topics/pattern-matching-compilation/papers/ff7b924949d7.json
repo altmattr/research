@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1978012878",
+  "openalex_id": "W1978012878",
+  "title": "Lazy functional incremental parsing",
+  "authors": [
+    "Jean-Philippe Bernardy"
+  ],
+  "year": 2009,
+  "published_date": "2009-09-03",
+  "venue": "International Symposium on Haskell",
+  "venue_id": "S4306420149",
+  "doi": "10.1145/1596638.1596645",
+  "url": "https://doi.org/10.1145/1596638.1596645",
+  "pdf_url": "https://publications.lib.chalmers.se/records/fulltext/local_94979.pdf",
+  "source_urls": [
+    "http://publications.lib.chalmers.se/publication/94979-lazy-functional-incremental-parsing",
+    "https://research.chalmers.se/en/publication/94979",
+    "https://publications.lib.chalmers.se/records/fulltext/local_94979.pdf",
+    "https://doi.org/10.1145/1596638.1596645"
+  ],
+  "abstract": "Structured documents are commonly edited using a free-form editor. Even though every string is an acceptable input, it makes sense to maintain a structured representation of the edited document. The structured representation has a number of uses: structural navigation (and optional structural editing), structure highlighting, etc. The construction of the structure must be done incrementally to be efficient: the time to process an edit operation should be proportional to the size of the change, and (ideally) independent of the total size of the document. We show that combining lazy evaluation and caching of intermediate (partial) results enables incremental parsing. We build a complete incremental parsing library for interactive systems with support for error-correction.",
+  "is_oa": true,
+  "key": "doi:10.1145/1596638.1596645",
+  "paper_id": "ff7b924949d7",
+  "discovered_at": "2026-12-07T23:20:35.446759+00:00"
+}

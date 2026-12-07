@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2188068291",
+  "openalex_id": "W2188068291",
+  "title": "Well-founded recursion with copatterns and sized types",
+  "authors": [
+    "Andreas M. Abel",
+    "Brigitte Pientka"
+  ],
+  "year": 2016,
+  "published_date": "2016-03-03",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796816000022",
+  "url": "https://doi.org/10.1017/s0956796816000022",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/39794AEA4D0F5003C8E9F88E564DA8DD/S0956796816000022a.pdf/div-class-title-well-founded-recursion-with-copatterns-and-sized-types-div.pdf",
+  "source_urls": [
+    "https://research.chalmers.se/en/publication/237278",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/39794AEA4D0F5003C8E9F88E564DA8DD/S0956796816000022a.pdf/div-class-title-well-founded-recursion-with-copatterns-and-sized-types-div.pdf",
+    "https://doi.org/10.1017/s0956796816000022"
+  ],
+  "abstract": "In this paper, we study strong normalization of a core language based on System ${\\mathsf{F}_\\omega}$ which supports programming with finite and infinite structures. Finite data such as finite lists and trees is defined via constructors and manipulated via pattern matching, while infinite data such as streams and infinite trees is defined by observations and synthesized via copattern matching. Taking a type-based approach to strong normalization, we track size information about finite and infinite data in the type. We exploit the duality of pattern and copatterns to give a unifying semantic framework which allows us to elegantly and uniformly support both well-founded induction and coinduction by rewriting. The strong normalization proof is structured around Girard's reducibility candidates. As such, our system allows for non-determinism and does not rely on coverage. Since System ${\\mathsf{F}_\\omega}$ is general enough that it can be the target of compilation for the Calculus of Constructions, this work is a significant step towards representing observation-based infinite data in proof assistants such as Coq and Agda.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796816000022",
+  "paper_id": "8b96c5cf3d9a",
+  "discovered_at": "2026-12-07T23:20:35.489235+00:00"
+}

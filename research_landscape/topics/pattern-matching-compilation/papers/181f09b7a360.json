@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W3114639982",
+  "openalex_id": "W3114639982",
+  "title": "Fast rule-based graph programs",
+  "authors": [
+    "Graham Campbell",
+    "Brian Courtehoute",
+    "Detlef Plump"
+  ],
+  "year": 2021,
+  "published_date": "2021-09-28",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2021.102727",
+  "url": "https://doi.org/10.1016/j.scico.2021.102727",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642321001209/pdf",
+  "source_urls": [
+    "https://arxiv.org/pdf/2012.11394",
+    "https://eprints.whiterose.ac.uk/id/eprint/179084/1/1_s2.0_S0167642321001209_main.pdf",
+    "http://arxiv.org/abs/2012.11394",
+    "https://eprints.whiterose.ac.uk/id/eprint/179084/",
+    "https://www.sciencedirect.com/science/article/pii/S0167642321001209/pdf",
+    "https://doi.org/10.1016/j.scico.2021.102727"
+  ],
+  "abstract": "Implementing graph algorithms efficiently in a rule-based language is challenging because graph pattern matching is expensive. In this paper, we present a number of linear-time implementations of graph algorithms in GP 2, an experimental programming language based on graph transformation rules which aims to facilitate program analysis and verification. We focus on two classes of rule-based graph programs: graph reduction programs which check some graph property, and programs using a depth-first search to test some property or perform an operation such as producing a 2-colouring or a topological sorting. Programs of the first type run in linear time without any constraints on input graphs while programs of the second type require input graphs of bounded degree to run in linear time. Essential for achieving the linear time complexity are so-called rooted rules in GP 2, which, in many situations, can be matched in constant time. For each of our programs, we prove both correctness and complexity, and also give empirical evidence for their runtime.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2021.102727",
+  "paper_id": "181f09b7a360",
+  "discovered_at": "2026-12-07T23:20:35.422524+00:00"
+}

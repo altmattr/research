@@ -1,0 +1,34 @@
+{
+  "source": "openalex",
+  "source_id": "W3115032872",
+  "openalex_id": "W3115032872",
+  "title": "A practical mode system for recursive definitions",
+  "authors": [
+    "Alban Reynaud",
+    "Gabriel Scherer",
+    "Jeremy Yallop"
+  ],
+  "year": 2021,
+  "published_date": "2021-01-04",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3434326",
+  "url": "https://doi.org/10.1145/3434326",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3434326",
+  "source_urls": [
+    "https://arxiv.org/pdf/1811.08134",
+    "http://arxiv.org/abs/1811.08134",
+    "https://inria.hal.science/hal-03125031",
+    "https://www.repository.cam.ac.uk/handle/1810/296005",
+    "https://www.repository.cam.ac.uk/handle/1810/317229",
+    "https://doi.org/10.17863/cam.43052",
+    "https://doi.org/10.17863/cam.64342",
+    "https://dl.acm.org/doi/pdf/10.1145/3434326",
+    "https://doi.org/10.1145/3434326"
+  ],
+  "abstract": "In call-by-value languages, some mutually-recursive definitions can be safely evaluated to build recursive functions or cyclic data structures, but some definitions (let rec x = x + 1) contain vicious circles and their evaluation fails at runtime. We propose a new static analysis to check the absence of such runtime failures. We present a set of declarative inference rules, prove its soundness with respect to the reference source-level semantics of Nordlander, Carlsson, and Gill [2008], and show that it can be directed into an algorithmic backwards analysis check in a surprisingly simple way. Our implementation of this new check replaced the existing check used by the OCaml programming language, a fragile syntactic criterion which let several subtle bugs slip through as the language kept evolving. We document some issues that arise when advanced features of a real-world functional language (exceptions in first-class modules, GADTs, etc.) interact with safety checking for recursive definitions.",
+  "is_oa": true,
+  "key": "doi:10.1145/3434326",
+  "paper_id": "3380186a46da",
+  "discovered_at": "2026-12-07T23:20:35.457758+00:00"
+}

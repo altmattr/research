@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7223007541",
+  "openalex_id": "W7223007541",
+  "title": "Uncovering emotion dynamics across human–AI interaction modes in programming: Evidence from facial expression and electrodermal activity",
+  "authors": [
+    "Tianlong Zhong",
+    "Gaoxia Zhu"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-20",
+  "venue": "Computers & Education",
+  "doi": "10.1016/j.compedu.2026.105771",
+  "url": "https://doi.org/10.1016/j.compedu.2026.105771",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doi.org/10.1016/j.compedu.2026.105771"
+  ],
+  "abstract": "",
+  "is_oa": false,
+  "key": "doi:10.1016/j.compedu.2026.105771",
+  "paper_id": "877bd4c75a7c",
+  "discovered_at": "2026-12-07T07:10:23.278122+00:00",
+  "updated_at": "2026-12-07T07:29:55.133908+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4293813125",
+  "openalex_id": "W4293813125",
+  "title": "Analyzing binding extent in 3CPS",
+  "authors": [
+    "Benjamin Quiring",
+    "John H. Reppy",
+    "Olin Shivers"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3547645",
+  "url": "https://doi.org/10.1145/3547645",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3547645",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3547645",
+    "https://doi.org/10.1145/3547645"
+  ],
+  "abstract": "To date, the most effective approach to compiling strict, higher-order functional languages (such as OCaml, Scheme, and SML) has been to use whole-program techniques to convert the program to a first-order monomorphic representation that can be optimized using traditional compilation techniques. This approach, popularized by MLton, has limitations, however. We are interested in exploring a different approach to compiling such languages, one that preserves the higher-order and polymorphic character of the program throughout optimization. To enable such an approach, we must have effective analyses that both provide precise information about higher-order programs and that scale to larger units of compilation. This paper describes one such analysis for determining the extent of variable bindings. We classify the extent of variables as either register (only one binding instance can be live at any time), stack (the lifetimes of binding instances obey a LIFO order), or heap (binding lifetimes are arbitrary). These extents naturally connect variables to the machine resources required to represent them. We believe that precise information about binding extents will enable efficient management of environments, which is a key problem in the efficient compilation of higher-order programs. At the core of the paper is the 3CPS intermediate representation, which is a factored CPS-based intermediate representation (IR) that statically marks variables to indicate their binding extent. We formally specify the management of this binding structure by means of a small-step operational semantics and define a static analysis that determines the extents of the variables in a program. We evaluate our analysis using a standard suite of SML benchmark programs. Our implementation gets surprisingly high yield and exhibits scalable performance. While this paper uses a CPS-based IR, the algorithm and results are easily transferable to other λ-calculus IRs, such as ANF.",
+  "is_oa": true,
+  "key": "doi:10.1145/3547645",
+  "paper_id": "f73699ad3594",
+  "discovered_at": "2026-12-07T23:20:35.507441+00:00"
+}

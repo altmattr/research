@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4250446036",
+  "openalex_id": "W4250446036",
+  "title": "More types for nested data parallel programming",
+  "authors": [
+    "Manuel M. T. Chakravarty",
+    "Gabriele Keller"
+  ],
+  "year": 2000,
+  "published_date": "2000-09-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/357766.351249",
+  "url": "https://doi.org/10.1145/357766.351249",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/357766.351249",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/357766.351249",
+    "https://doi.org/10.1145/357766.351249"
+  ],
+  "abstract": "This paper generalises the flattening transformation---a technique for the efficient implementation of nested data parallelism---and reconciles it with main stream functional programming. Nested data parallelism is significantly more expressive and convenient to use than the flat data parallelism typically used in conventional parallel languages like High Performance Fortran and C*. The flattening transformation of Blelloch and Sabot is a key technique for the efficient implementation of nested parallelism via flat parallelism, but originally it was severely restricted, as it did not permit general sum types, recursive types, higher-order functions, and separate compilation. Subsequent work, including some of our own, generalised the transformation and allowed higher-order functions and recursive types. In this paper, we take the final step of generalising flattening to cover the full range of types available in modern languages like Haskell and ML; furthermore, we enable the use of separate compilation. In addition, we present a completely new formulation of the transformation, which is based on the standard lambda calculus notation, and replace a previously ad-hoc transformation step by a systematic generic programming technique. First experiments demonstrate the efficiency of our approach.",
+  "is_oa": true,
+  "key": "doi:10.1145/357766.351249",
+  "paper_id": "4e6e5a915461",
+  "discovered_at": "2026-12-07T23:20:35.508518+00:00"
+}

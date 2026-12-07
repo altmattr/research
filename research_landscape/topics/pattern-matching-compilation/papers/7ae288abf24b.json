@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2466900139",
+  "openalex_id": "W2466900139",
+  "title": "Adaptive just-in-time value class optimization for lowering memory consumption and improving execution time performance",
+  "authors": [
+    "Tobias Pape",
+    "Carl Friedrich Bolz",
+    "Robert Hirschfeld"
+  ],
+  "year": 2016,
+  "published_date": "2016-08-23",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2016.08.003",
+  "url": "https://doi.org/10.1016/j.scico.2016.08.003",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642316301034/pdf",
+  "source_urls": [
+    "https://arxiv.org/pdf/1606.06726",
+    "https://kclpure.kcl.ac.uk/portal/en/publications/a7b44fe9-35c6-4a97-a716-97d46e832960",
+    "http://arxiv.org/abs/1606.06726",
+    "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/46587",
+    "https://www.sciencedirect.com/science/article/pii/S0167642316301034/pdf",
+    "https://doi.org/10.1016/j.scico.2016.08.003"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2016.08.003",
+  "paper_id": "7ae288abf24b",
+  "discovered_at": "2026-12-07T23:20:35.528811+00:00"
+}

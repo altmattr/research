@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4240600353",
+  "openalex_id": "W4240600353",
+  "title": "ActorSpace: an open distributed programming paradigm",
+  "authors": [
+    "Gul Agha",
+    "Christian J. Callsen"
+  ],
+  "year": 1993,
+  "published_date": "1993-07-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/173284.155335",
+  "url": "https://doi.org/10.1145/173284.155335",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/173284.155335",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/173284.155335",
+    "https://doi.org/10.1145/173284.155335"
+  ],
+  "abstract": "We present a new programming paradigm called ActorSpace. ActorSpace provides a new communication model based on destination patterns. An actorSpace is a computationally passive container of actors which acts as a context for matching patterns. Patterns are matched against listed attributes of actors and actorSpaces that are visible in the actorSpace. Both visibility and attributes are dynamic. Messages may be sent to one or all members of a group defined by a pattern. The paradigm provides powerful support for component-based construction of massively parallel and distributed applications. In particular, it supports open interfaces to servers and pattern-directed access to software repositories.",
+  "is_oa": true,
+  "key": "doi:10.1145/173284.155335",
+  "paper_id": "3298fa99bb23",
+  "discovered_at": "2026-12-07T23:20:35.492748+00:00"
+}

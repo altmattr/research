@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4205535283",
+  "openalex_id": "W4205535283",
+  "title": "Certifying derivation of state machines from coroutines",
+  "authors": [
+    "Mirai Ikebuchi",
+    "Andres Erbsen",
+    "Adam J. Chlipala"
+  ],
+  "year": 2022,
+  "published_date": "2022-01-12",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3498685",
+  "url": "https://doi.org/10.1145/3498685",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3498685",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3498685",
+    "https://doi.org/10.1145/3498685"
+  ],
+  "abstract": "One of the biggest implementation challenges in security-critical network protocols is nested state machines. In practice today, state machines are either implemented manually at a low level, risking bugs easily missed in audits; or are written using higher-level abstractions like threads, depending on runtime systems that may sacrifice performance or compatibility with the ABIs of important platforms (e.g., resource-constrained IoT systems). We present a compiler-based technique allowing the best of both worlds, coding protocols in a natural high-level form, using freer monads to represent nested coroutines, which are then compiled automatically to lower-level code with explicit state. In fact, our compiler is implemented as a tactic in the Coq proof assistant, structuring compilation as search for an equivalence proof for source and target programs. As such, it is straightforwardly (and soundly) extensible with new hints, for instance regarding new data structures that may be used for efficient lookup of coroutines. As a case study, we implemented a core of TLS sufficient for use with popular Web browsers, and our experiments show that the extracted Haskell code achieves reasonable performance.",
+  "is_oa": true,
+  "key": "doi:10.1145/3498685",
+  "paper_id": "366bf7b6be12",
+  "discovered_at": "2026-12-07T23:20:35.417559+00:00"
+}

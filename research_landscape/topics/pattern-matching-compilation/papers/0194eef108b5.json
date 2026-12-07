@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1992844418",
+  "openalex_id": "W1992844418",
+  "title": "The University of Washington illustrating compiler",
+  "authors": [
+    "Robert R. Henry",
+    "Kenneth M. Whaley",
+    "Bruce Forstall"
+  ],
+  "year": 1990,
+  "published_date": "1990-01-01",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/93542.93571",
+  "url": "https://doi.org/10.1145/93542.93571",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/93548.93571",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/93548.93571",
+    "https://doi.org/10.1145/93542.93571"
+  ],
+  "abstract": "The University of Washington illustrating compiler (UWPI) automatically illustrates the data structures used in simple programs written in a subset of Pascal2. A UWPI user submits a program to UWPI, and can then watch a graphical display show time varying illustrations of the data structures and program source code. UWPI uses the information latent in the program to determine how to illustrate the program. UWPI infers the abstract data types directly from the declarations and operations used in the source program, and then lays out the illustration in a natural way by instantiating well-known layouts for the abstracts types. UWPI solves program illustration using compile-time pattern matching and type inferencing to link anticipated execution events to display events, rather than relying on user assistance or specialized programming techniques. UWPI has been used to automatically illustrate didactic sorting and searching examples, and can be used to help teach basic data structures, or to help when debugging programs.",
+  "is_oa": true,
+  "key": "doi:10.1145/93542.93571",
+  "paper_id": "0194eef108b5",
+  "discovered_at": "2026-12-07T23:20:35.521935+00:00"
+}

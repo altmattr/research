@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4413614642",
+  "openalex_id": "W4413614642",
+  "title": "Register‐Based and Stack‐Based Virtual Machines: Which Perform Better in JIT Compilation Scenarios?",
+  "authors": [
+    "Bohuslav Šimek",
+    "Dalibor Fiala",
+    "Martin Dostál"
+  ],
+  "year": 2025,
+  "published_date": "2025-08-25",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.70014",
+  "url": "https://doi.org/10.1002/spe.70014",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.70014",
+  "source_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.70014",
+    "https://doi.org/10.1002/spe.70014"
+  ],
+  "abstract": "Background Just‐In‐Time (JIT) compilation plays a critical role in optimizing the performance of modern virtual machines (VMs). While the architecture of VMs–register‐based or stack‐based–has long been a subject of debate, empirical analysis focusing on JIT compilation performance is relatively sparse. Objective In this study, we aim to answer the question: “Register‐based and stack‐based virtual machines: which perform better in JIT compilation scenarios?” Methods We explore this through a comprehensive set of benchmarks measuring execution speed. To achieve this, we developed identical test cases in languages that support both types of VM architectures and ran these tests under controlled conditions. The performance metrics were captured and analyzed for JIT compilation, including initial interpretation, bytecode translation, and optimized code execution. Results Our findings suggest that register‐based VMs generally outperform stack‐based VMs in terms of execution speed. Moreover, the performance gap between the two architectures in mixed execution mode, which essentially copies characteristics of the underlying virtual machine, suggests that making the right choice of VM architecture is still important. Conclusion This study provides developers, researchers, and system architects with actionable insights into the performance trade‐offs associated with each VM architecture in JIT‐compiled environments. The findings can guide the design decisions in the development of new virtual machines and JIT compilation strategies.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.70014",
+  "paper_id": "b30a3b4db5f1",
+  "discovered_at": "2026-12-07T23:20:35.424069+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7242498000",
+  "openalex_id": "W7242498000",
+  "title": "Large Language Models, Computational Notebooks, and the Learning-to-Code Experiences of End-User Programmers",
+  "authors": [
+    "Murtaza Ali",
+    "Sayamindu Dasgupta"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-03",
+  "venue": "ACM Transactions on Computing Education",
+  "doi": "10.1145/3872266",
+  "url": "https://doi.org/10.1145/3872266",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3872266?download=true",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3872266?download=true",
+    "https://doi.org/10.1145/3872266"
+  ],
+  "abstract": "Programming is an important tool in disciplines beyond Computer Science. While existing research has studied the experiences of disciplinary specialists who write code while not being professional computer scientists (often referred to as ”end-user programmers”), there is limited work on how professional end-user programmers reflect on their experiences learning to code in relation to their daily work. We conducted 14 semi-structured interviews with end-user programmers across disciplines and interpreted the results via reflexive thematic analysis. We found that while end-user programmers are enthusiastic about their work and learn new skills as needed, they also see gaps and opportunities for improvement in how future end-user programmers are trained. A few common gaps and opportunities were consistently highlighted across disciplinary fields, particularly in relation to the use of tools such as computational notebooks and large language models. Building on our findings, we conclude with a set of implications and future research directions for tool, artifact, and course design to support formal programming education for end-user programmers.",
+  "is_oa": true,
+  "key": "doi:10.1145/3872266",
+  "paper_id": "d61a73c78b2c",
+  "discovered_at": "2026-12-07T07:08:23.410325+00:00",
+  "updated_at": "2026-12-07T07:28:16.647184+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

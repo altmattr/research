@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2093737074",
+  "openalex_id": "W2093737074",
+  "title": "A constraint-based approach to guarded algebraic data types",
+  "authors": [
+    "Vincent Simonet",
+    "François Pottier"
+  ],
+  "year": 2007,
+  "published_date": "2007-01-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1180475.1180476",
+  "url": "https://doi.org/10.1145/1180475.1180476",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1180475.1180476",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/1180475.1180476",
+    "https://doi.org/10.1145/1180475.1180476"
+  ],
+  "abstract": "We study HMG(X), an extension of the constraint-based type system HM(X) with deep pattern matching, polymorphic recursion, and guarded algebraic data types. Guarded algebraic data types subsume the concepts known in the literature as indexed types,guarded recursive datatype constructors,(first-class) phantom types, and equality qualified types, and are closely related to inductive types. Their characteristic property is to allow every branch of a case construct to be typechecked under different assumptions about the type variables in scope. We prove that HMG(X) is sound and that, provided recursive definitions carry a type annotation, type inference can be reduced to constraint solving. Constraint solving is decidable, at least for some instances ofX, but prohibitively expensive. Effective type inference for guarded algebraic data types is left as an issue for future research.",
+  "is_oa": true,
+  "key": "doi:10.1145/1180475.1180476",
+  "paper_id": "76d84f4b685b",
+  "discovered_at": "2026-12-07T23:20:35.417334+00:00"
+}

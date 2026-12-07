@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2088056808",
+  "openalex_id": "W2088056808",
+  "title": "An approach for exploring code improving transformations",
+  "authors": [
+    "Deborah Whitfield",
+    "Mary Lou Soffa"
+  ],
+  "year": 1997,
+  "published_date": "1997-11-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/267959.267960",
+  "url": "https://doi.org/10.1145/267959.267960",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/267959.267960",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/267959.267960",
+    "https://doi.org/10.1145/267959.267960"
+  ],
+  "abstract": "Although code transformations are routinely applied to improve the performance of programs for both scalar and parallel machines, the properties of code-improving transformations are not well understood. In this article we present a framework that enables the exploration, both analytically and experimentally, of properties of code-improving transformations. The major component of the framework is a specification language, Gospel, for expressing the conditions needed to safely apply a transformation and the actions required to change the code to implement the transformation. The framework includes a technique that facilitates an analytical investigation of code-improving transformations using the Gospel specifications. It also contains a tool, Genesis, that automatically produces a transformer that implements the transformations specified in Gospel. We demonstrate the usefulness of the framework by exploring the enabling and disabling properties of transformations. We first present analytical results on the enabling and disabling properties of a set of code transformations, including both traditional and parallelizing transformations, and then describe experimental results showing the types of transformations and the enabling and disabling interactions actually found in a set of programs.",
+  "is_oa": true,
+  "key": "doi:10.1145/267959.267960",
+  "paper_id": "c5832aca512c",
+  "discovered_at": "2026-12-07T23:20:35.472916+00:00"
+}

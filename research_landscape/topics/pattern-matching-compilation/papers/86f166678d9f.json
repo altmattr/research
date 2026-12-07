@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2129695855",
+  "openalex_id": "W2129695855",
+  "title": "Formal certification of a compiler back-end or: programming a compiler with a proof assistant",
+  "authors": [
+    "Xavier Leroy"
+  ],
+  "year": 2006,
+  "published_date": "2006-01-11",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/1111037.1111042",
+  "url": "https://doi.org/10.1145/1111037.1111042",
+  "pdf_url": "https://hal.inria.fr/inria-00000963",
+  "source_urls": [
+    "https://hal.inria.fr/inria-00000963",
+    "https://inria.hal.science/inria-00000963v1/document"
+  ],
+  "abstract": "This paper reports on the development and formal certification (proof of semantic preservation) of a compiler from Cminor (a C-like imperative language) to PowerPC assembly code, using the Coq proof assistant both for programming the compiler and for proving its correctness. Such a certified compiler is useful in the context of formal methods applied to the certification of critical software: the certification of the compiler guarantees that the safety properties proved on the source code hold for the executable compiled code as well.",
+  "is_oa": true,
+  "key": "doi:10.1145/1111037.1111042",
+  "paper_id": "86f166678d9f",
+  "discovered_at": "2026-12-07T23:20:35.400965+00:00"
+}

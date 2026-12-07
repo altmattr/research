@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W4379518504",
+  "openalex_id": "W4379518504",
+  "title": "Derivative Based Nonbacktracking Real-World Regex Matching with Backtracking Semantics",
+  "authors": [
+    "Dan Moseley",
+    "Mario Nishio",
+    "Jose Perez Rodriguez",
+    "Olli Saarikivi",
+    "Stephen Toub",
+    "Margus Veanes",
+    "Tiki Wan",
+    "Eric Xu"
+  ],
+  "year": 2023,
+  "published_date": "2023-06-06",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3591262",
+  "url": "https://doi.org/10.1145/3591262",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3591262",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3591262",
+    "https://doi.org/10.1145/3591262"
+  ],
+  "abstract": "We develop a new derivative based theory and algorithm for nonbacktracking regex matching that supports anchors and counting, preserves backtracking semantics, and can be extended with lookarounds. The algorithm has been implemented as a new regex backend in .NET and was extensively tested as part of the formal release process of .NET7. We present a formal proof of the correctness of the algorithm, which we believe to be the first of its kind concerning industrial implementations of regex matchers. The paper describes the complete foundation, the matching algorithm, and key aspects of the implementation involving a regex rewrite system, as well as a comprehensive evaluation over industrial case studies and other regex engines.",
+  "is_oa": true,
+  "key": "doi:10.1145/3591262",
+  "paper_id": "e6a77354c5c2",
+  "discovered_at": "2026-12-07T23:20:35.439980+00:00"
+}

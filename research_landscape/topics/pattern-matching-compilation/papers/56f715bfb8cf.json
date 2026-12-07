@@ -1,0 +1,43 @@
+{
+  "source": "openalex",
+  "source_id": "W2767781532",
+  "openalex_id": "W2767781532",
+  "title": "Denotational validation of higher-order Bayesian inference",
+  "authors": [
+    "Adam Ścibior",
+    "Ohad Kammar",
+    "Matthijs Vákár",
+    "Sam Staton",
+    "Hongseok Yang",
+    "Yufei Cai",
+    "Klaus Ostermann",
+    "Sean Moss",
+    "Chris Heunen",
+    "Zoubin Ghahramani"
+  ],
+  "year": 2017,
+  "published_date": "2017-12-27",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3158148",
+  "url": "https://doi.org/10.1145/3158148",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3158148?download=true",
+  "source_urls": [
+    "https://ora.ox.ac.uk/objects/uuid:2063e4e0-1553-443d-9723-d72479d38e0e/files/m317b98155fd914a99d8bda28fa975405",
+    "https://arxiv.org/pdf/1711.03219",
+    "https://ora.ox.ac.uk/objects/uuid:2063e4e0-1553-443d-9723-d72479d38e0e",
+    "https://www.research.ed.ac.uk/en/publications/66e83266-f765-4b45-9811-c032658e833c",
+    "http://arxiv.org/abs/1711.03219",
+    "http://publications.eng.cam.ac.uk/948233/",
+    "http://hdl.handle.net/21.11116/0000-0003-9128-C",
+    "https://www.repository.cam.ac.uk/handle/1810/271507",
+    "https://doi.org/10.17863/cam.18497",
+    "https://dl.acm.org/doi/pdf/10.1145/3158148?download=true",
+    "https://doi.org/10.1145/3158148"
+  ],
+  "abstract": "We present a modular semantic account of Bayesian inference algorithms for probabilistic programming languages, as used in data science and machine learning. Sophisticated inference algorithms are often explained in terms of composition of smaller parts. However, neither their theoretical justification nor their implementation reflects this modularity. We show how to conceptualise and analyse such inference algorithms as manipulating intermediate representations of probabilistic programs using higher-order functions and inductive types, and their denotational semantics. Semantic accounts of continuous distributions use measurable spaces. However, our use of higher-order functions presents a substantial technical difficulty: it is impossible to define a measurable space structure over the collection of measurable functions between arbitrary measurable spaces that is compatible with standard operations on those functions, such as function application. We overcome this difficulty using quasi-Borel spaces, a recently proposed mathematical structure that supports both function spaces and continuous distributions. We define a class of semantic structures for representing probabilistic programs, and semantic validity criteria for transformations of these representations in terms of distribution preservation. We develop a collection of building blocks for composing representations. We use these building blocks to validate common inference algorithms such as Sequential Monte Carlo and Markov Chain Monte Carlo. To emphasize the connection between the semantic manipulation and its traditional measure theoretic origins, we use Kock's synthetic measure theory. We demonstrate its usefulness by proving a quasi-Borel counterpart to the Metropolis-Hastings-Green theorem.",
+  "is_oa": true,
+  "key": "doi:10.1145/3158148",
+  "paper_id": "56f715bfb8cf",
+  "discovered_at": "2026-12-07T23:20:35.529489+00:00"
+}

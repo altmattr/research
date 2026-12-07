@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2078613639",
+  "openalex_id": "W2078613639",
+  "title": "Extending type systems in a library: Type-safe XML processing in C++",
+  "authors": [
+    "Yuriy Solodkyy",
+    "Jaakko Järvi"
+  ],
+  "year": 2010,
+  "published_date": "2010-10-21",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2010.09.004",
+  "url": "https://doi.org/10.1016/j.scico.2010.09.004",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642310001681/pdf",
+  "source_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0167642310001681/pdf",
+    "https://doi.org/10.1016/j.scico.2010.09.004"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2010.09.004",
+  "paper_id": "3cc5fa6574ba",
+  "discovered_at": "2026-12-07T23:20:35.433593+00:00"
+}

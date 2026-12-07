@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2161151447",
+  "openalex_id": "W2161151447",
+  "title": "Regular-expression derivatives re-examined",
+  "authors": [
+    "Scott Owens",
+    "John H. Reppy",
+    "Aaron Joseph Turon"
+  ],
+  "year": 2009,
+  "published_date": "2009-03-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796808007090",
+  "url": "https://doi.org/10.1017/s0956796808007090",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E5734B86DEB96C61C69E5CF3C4FB0AFA/S0956796808007090a.pdf/div-class-title-regular-expression-derivatives-re-examined-div.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/31906/",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E5734B86DEB96C61C69E5CF3C4FB0AFA/S0956796808007090a.pdf/div-class-title-regular-expression-derivatives-re-examined-div.pdf",
+    "https://doi.org/10.1017/s0956796808007090"
+  ],
+  "abstract": "Regular-expression derivatives are an old, but elegant, technique for compiling regular expressions to deterministic finite-state machines. It easily supports extending the regular-expression operators with boolean operations, such as intersection and complement. Unfortunately, this technique has been lost in the sands of time and few computer scientists are aware of it. In this paper, we reexamine regular-expression derivatives and report on our experiences in the context of two different functional-language implementations. The basic implementation is simple and we show how to extend it to handle large character sets (e.g., Unicode). We also show that the derivatives approach leads to smaller state machines than the traditional algorithm given by McNaughton and Yamada.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796808007090",
+  "paper_id": "ce7fba1a9329",
+  "discovered_at": "2026-12-07T23:20:35.418866+00:00"
+}

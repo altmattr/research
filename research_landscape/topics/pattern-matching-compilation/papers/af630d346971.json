@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2004804617",
+  "openalex_id": "W2004804617",
+  "title": "Refactoring tools for functional languages",
+  "authors": [
+    "Simon Thompson",
+    "Huiqing Li"
+  ],
+  "year": 2013,
+  "published_date": "2013-05-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796813000117",
+  "url": "https://doi.org/10.1017/s0956796813000117",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F78282D0AE831BD11AD5531826892139/S0956796813000117a.pdf/div-class-title-refactoring-tools-for-functional-languages-div.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/42312/",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F78282D0AE831BD11AD5531826892139/S0956796813000117a.pdf/div-class-title-refactoring-tools-for-functional-languages-div.pdf",
+    "https://doi.org/10.1017/s0956796813000117"
+  ],
+  "abstract": "Refactoring is the process of changing the design of a program without changing what it does. Typical refactorings, such as function extraction and generalisation, are intended to make a program more amenable to extension, more comprehensible and so on. Refactorings differ from other sorts of program transformation in being applied to source code, rather than to a ‘core’ language within a compiler, and also in having an effect across a code base, rather than to a single function definition, say. Because of this, there is a need to give automated support to the process. This paper reflects on our experience of building tools to refactor functional programs written in Haskell (HaRe) and Erlang (Wrangler). We begin by discussing what refactoring means for functional programming languages, first in theory, and then in the context of a larger example. Next, we address system design and details of system implementation as well as contrasting the style of refactoring and tooling for Haskell and Erlang. Building both tools led to reflections about what particular refactorings mean, as well as requiring analyses of various kinds, and we discuss both of these. We also discuss various extensions to the core tools, including integrating the tools with test frameworks; facilities for detecting and eliminating code clones; and facilities to make the systems extensible by users. We then reflect on our work by drawing some general conclusions, some of which apply particularly to functional languages, while many others are of general value.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796813000117",
+  "paper_id": "af630d346971",
+  "discovered_at": "2026-12-07T23:20:35.436218+00:00"
+}

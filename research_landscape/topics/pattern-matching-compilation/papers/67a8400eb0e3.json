@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1977997607",
+  "openalex_id": "W1977997607",
+  "title": "Towards monolingual programming environments",
+  "authors": [
+    "Jan Heering",
+    "Paul Klint"
+  ],
+  "year": 1985,
+  "published_date": "1985-04-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/3318.3321",
+  "url": "https://doi.org/10.1145/3318.3321",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3318.3321",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3318.3321",
+    "https://doi.org/10.1145/3318.3321"
+  ],
+  "abstract": "Most programming environments are much too complex. One way of simplifying them is to reduce the number of mode-dependent languages the user has to be familiar with. As a first step towards this end, the feasibility of unified command/programming/debugging languages, and the concepts on which such languages have to be based, are investigated. The unification process is accomplished in two phases. First, a unified command/programming framework is defined and, second, this framework is extended by adding an integrated debugging capability to it. Strict rules are laid down by which to judge language concepts presenting themselves as candidates for inclusion in the framework during each phase. On the basis of these rules many of the language design questions that have hitherto been resolved this way or that, depending on the taste of the designer, lose their vagueness and can be decided in an unambiguous manner.",
+  "is_oa": true,
+  "key": "doi:10.1145/3318.3321",
+  "paper_id": "67a8400eb0e3",
+  "discovered_at": "2026-12-07T23:20:35.484443+00:00"
+}

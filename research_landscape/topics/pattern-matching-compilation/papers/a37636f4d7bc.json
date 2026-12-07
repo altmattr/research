@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2123872697",
+  "openalex_id": "W2123872697",
+  "title": "Using Hindley-Milner type inference to optimise list representation",
+  "authors": [
+    "Cordelia V. Hall"
+  ],
+  "year": 1994,
+  "published_date": "1994-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "venue_id": "S7407104572",
+  "doi": "10.1145/182409.156781",
+  "url": "https://doi.org/10.1145/182409.156781",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/182409.156781",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/182409.156781",
+    "https://doi.org/10.1145/182409.156781"
+  ],
+  "abstract": "Lists are a pervasive data structure in functional programs. The generality and simplicity of their structure makes them expensive. Hindley-Milner type inference and partial evaluation are all that is needed to optimise this structure, yielding considerable improvements in space and time consumption for some interesting programs. This framework is applicable to many data types and their optimised representations, such as lists and parallel implementations of bags, or arrays and quadtrees.",
+  "is_oa": true,
+  "key": "doi:10.1145/182409.156781",
+  "paper_id": "a37636f4d7bc",
+  "discovered_at": "2026-12-07T23:20:35.517100+00:00"
+}

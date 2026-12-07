@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2123915394",
+  "openalex_id": "W2123915394",
+  "title": "A pure embedding of attribute grammars",
+  "authors": [
+    "Anthony M. Sloane",
+    "Lennart C.L. Kats",
+    "Eelco Visser"
+  ],
+  "year": 2011,
+  "published_date": "2011-12-11",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2011.11.005",
+  "url": "https://doi.org/10.1016/j.scico.2011.11.005",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S016764231100205X/pdf",
+  "source_urls": [
+    "https://researchers.mq.edu.au/en/publications/13d33b01-5249-400f-9ad7-8941bfd550f1",
+    "https://www.sciencedirect.com/science/article/pii/S016764231100205X/pdf",
+    "https://doi.org/10.1016/j.scico.2011.11.005"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2011.11.005",
+  "paper_id": "94798e2f648a",
+  "discovered_at": "2026-12-07T23:20:35.423196+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W1984110331",
+  "openalex_id": "W1984110331",
+  "title": "A refinement calculus for tuple spaces",
+  "authors": [
+    "Laura Semini",
+    "Carlo Montangero"
+  ],
+  "year": 1999,
+  "published_date": "1999-06-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/s0167-6423(98)00021-5",
+  "url": "https://doi.org/10.1016/s0167-6423(98)00021-5",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642398000215/pdf",
+  "source_urls": [
+    "http://eprints.adm.unipi.it/2013/1/TR%2D99%2D10.ps.gz",
+    "http://hdl.handle.net/11568/199646",
+    "https://www.sciencedirect.com/science/article/pii/S0167642398000215/pdf",
+    "https://doi.org/10.1016/s0167-6423(98)00021-5"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/s0167-6423(98)00021-5",
+  "paper_id": "952139310c54",
+  "discovered_at": "2026-12-07T23:20:35.527395+00:00"
+}

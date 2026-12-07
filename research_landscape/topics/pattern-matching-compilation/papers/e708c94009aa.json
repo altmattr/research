@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4220857596",
+  "openalex_id": "W4220857596",
+  "title": "Lambda the Ultimate SSA: Optimizing Functional Programs in SSA",
+  "authors": [
+    "Siddharth Bhat",
+    "Tobias Grosser"
+  ],
+  "year": 2022,
+  "published_date": "2022-03-29",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1109/cgo53902.2022.9741279",
+  "url": "https://doi.org/10.1109/cgo53902.2022.9741279",
+  "pdf_url": "https://arxiv.org/pdf/2201.07272",
+  "source_urls": [
+    "https://arxiv.org/pdf/2201.07272",
+    "http://arxiv.org/abs/2201.07272"
+  ],
+  "abstract": "Static Single Assignment (SSA) is the workhorse of modern optimizing compilers for imperative programming languages. However, functional languages have been slow to adopt SSA and prefer to use intermediate representations based on minimal lambda calculi due to SSA’s inability to express higher-order constructs. We exploit a new SSA construct — regions — in order to express functional optimizations via classical SSA-based reasoning. Region optimization currently relies on ad-hoc analyses and transformations on imperative programs. These ad-hoc transformations are sufficient for imperative languages as regions are used in a limited fashion. In contrast, we use regions pervasively to model sub-expressions in our functional IR. This motivates us to systematize region optimizations. We extend classical SSA reasoning to regions for functional-style analyses and transformations. We implement a new SSA + regions based backend for LEAN4, a theorem prover that implements a purely functional, dependently typed programming language. Our backend is feature-complete and handles all constructs of LEAN4’s functional intermediate representation $\\lambda _{\\mathbf{rc}}$ within the SSA framework. We evaluate our proposed region optimizations by optimizing $\\lambda_{\\mathbf{rc}}$ within an SSA + regions based framework implemented in MLIR and demonstrating performance parity with the current LEAN4 backend. We believe our work will pave the way for a unified optimization framework capable of representing, analyzing, and optimizing both functional and imperative languages.",
+  "is_oa": true,
+  "key": "doi:10.1109/cgo53902.2022.9741279",
+  "paper_id": "e708c94009aa",
+  "discovered_at": "2026-12-07T23:20:35.394243+00:00"
+}

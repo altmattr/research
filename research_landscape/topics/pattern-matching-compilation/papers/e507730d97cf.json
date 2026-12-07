@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2408755413",
+  "openalex_id": "W2408755413",
+  "title": "Type-based amortized resource analysis with integers and arrays",
+  "authors": [
+    "Jan Hoffmann",
+    "Zhong Shao"
+  ],
+  "year": 2015,
+  "published_date": "2015-10-29",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796815000192",
+  "url": "https://doi.org/10.1017/s0956796815000192",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B226DB9379DAF00F7BD7992283CEA906/S0956796815000192a.pdf/div-class-title-type-based-amortized-resource-analysis-with-integers-and-arrays-a-href-afn1-ref-type-fn-a-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B226DB9379DAF00F7BD7992283CEA906/S0956796815000192a.pdf/div-class-title-type-based-amortized-resource-analysis-with-integers-and-arrays-a-href-afn1-ref-type-fn-a-div.pdf",
+    "https://doi.org/10.1017/s0956796815000192"
+  ],
+  "abstract": "Proving bounds on the resource consumption of a program by statically analyzing its source code is an important and well-studied problem. Automatic approaches for numeric programs with side effects usually apply abstract interpretation-based invariant generation to derive bounds on loops and recursion depths of function calls. This article presents an alternative approach to resource-bound analysis for numeric and heap-manipulating programs that uses type-based amortized resource analysis. As a first step towards the analysis of imperative code, the technique is developed for a first-order ML-like language with unsigned integers and arrays. The analysis automatically derives bounds that are multivariate polynomials in the numbers and the lengths of the arrays in the input. Experiments with example programs demonstrate two main advantages of amortized analysis over current abstract interpretation–based techniques. For one thing, amortized analysis can handle programs with non-linear intermediate values like f ((n + m) 2). For another thing, amortized analysis is compositional and works naturally for compound programs like f (g (x)).",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796815000192",
+  "paper_id": "e507730d97cf",
+  "discovered_at": "2026-12-07T23:20:35.532141+00:00"
+}

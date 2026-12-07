@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W4396214556",
+  "openalex_id": "W4396214556",
+  "title": "Quarl: A Learning-Based Quantum Circuit Optimizer",
+  "authors": [
+    "Zikun Li",
+    "Jinjun Peng",
+    "Yixuan Mei",
+    "Sina Lin",
+    "Yi Wu",
+    "Oded Padon",
+    "Zhihao Jia"
+  ],
+  "year": 2024,
+  "published_date": "2024-04-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3649831",
+  "url": "https://doi.org/10.1145/3649831",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3649831",
+  "source_urls": [
+    "https://arxiv.org/pdf/2307.10120",
+    "http://arxiv.org/abs/2307.10120",
+    "https://dl.acm.org/doi/pdf/10.1145/3649831",
+    "https://doi.org/10.1145/3649831"
+  ],
+  "abstract": "Optimizing quantum circuits is challenging due to the very large search space of functionally equivalent circuits and the necessity of applying transformations that temporarily decrease performance to achieve a final performance improvement. This paper presents Quarl, a learning-based quantum circuit optimizer. Applying reinforcement learning (RL) to quantum circuit optimization raises two main challenges: the large and varying action space and the non-uniform state representation. Quarl addresses these issues with a novel neural architecture and RL-training procedure. Our neural architecture decomposes the action space into two parts and leverages graph neural networks in its state representation, both of which are guided by the intuition that optimization decisions can be mostly guided by local reasoning while allowing global circuit-wide reasoning. Our evaluation shows that Quarl significantly outperforms existing circuit optimizers on almost all benchmark circuits. Surprisingly, Quarl can learn to perform rotation merging—a complex, non-local circuit optimization implemented as a separate pass in existing optimizers.",
+  "is_oa": true,
+  "key": "doi:10.1145/3649831",
+  "paper_id": "a8e9f922f3c5",
+  "discovered_at": "2026-12-07T23:20:35.524252+00:00"
+}

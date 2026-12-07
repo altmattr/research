@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2037086772",
+  "openalex_id": "W2037086772",
+  "title": "Implementation of an interpreter for abstract equations",
+  "authors": [
+    "Christoph M. Hoffmann",
+    "Michael J. O’Donnell"
+  ],
+  "year": 1984,
+  "published_date": "1984-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/800017.800522",
+  "url": "https://doi.org/10.1145/800017.800522",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/800017.800522",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/800017.800522",
+    "https://doi.org/10.1145/800017.800522"
+  ],
+  "abstract": "This paper summarizes a project, introduced in [HO79, HO82b], whose goal is the implementation of a useful interpreter for abstract equations that is absolutely faithful to the logical semantics of equations. The Interpreter was first distributed to Berkeley UNIX VAX sites in May, 1983. The main novelties of the interpreter are (1) strict adherence to semantics based on logical consequences; (2) “lazy” (outermost)evaluation applied uniformly; (3) an implementation based on table-driven pattern matching, with no run-time penalty for large sets of equations; (4) strict separation of syntactic and semantic processing, so that different syntaxes may be used for different problems.",
+  "is_oa": true,
+  "key": "doi:10.1145/800017.800522",
+  "paper_id": "f93201c338ce",
+  "discovered_at": "2026-12-07T23:20:35.416130+00:00"
+}

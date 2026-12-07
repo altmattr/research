@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W3198700937",
+  "openalex_id": "W3198700937",
+  "title": "QSSA: an SSA-based IR for Quantum computing",
+  "authors": [
+    "Anurudh Peduri",
+    "Siddharth Bhat",
+    "Tobias Grosser"
+  ],
+  "year": 2022,
+  "published_date": "2022-03-18",
+  "venue": "ACM SIGPLAN International Conference on Compiler Construction (CC)",
+  "venue_id": "S7407086238",
+  "doi": "10.1145/3497776.3517772",
+  "url": "https://doi.org/10.1145/3497776.3517772",
+  "pdf_url": "https://arxiv.org/pdf/2109.02409",
+  "source_urls": [
+    "https://arxiv.org/pdf/2109.02409",
+    "http://arxiv.org/abs/2109.02409"
+  ],
+  "abstract": "Quantum computing hardware has progressed rapidly. Simultaneously, there has been a proliferation of programming languages and program optimization tools for quantum computing. Existing quantum compilers use intermediate representations (IRs) where quantum programs are described as circuits. Such IRs fail to leverage existing work on compiler optimizations. In such IRs, it is non-trivial to statically check for physical constraints such as the no-cloning theorem, which states that qubits cannot be copied. We introduce QSSA, a novel quantum IR based on static single assignment (SSA) that enables decades of research in compiler optimizations to be applied to quantum compilation. QSSA models quantum operations as being side-effect-free. The inputs and outputs of the operation are in one-to-one correspondence; qubits cannot be created or destroyed. As a result, our IR supports a static analysis pass that verifies no-cloning at compile-time. The quantum circuit is fully encoded within the def-use chain of the IR, allowing us to leverage existing optimization passes on SSA representations such as redundancy elimination and dead-code elimination. Running our QSSA-based compiler on the QASMBench and IBM Quantum Challenge datasets, we show that our optimizations perform comparably to IBM’s Qiskit quantum compiler infrastructure. QSSA allows us to represent, analyze, and transform quantum programs using the robust theory of SSA representations, bringing quantum compilation into the realm of well-understood theory and practice.",
+  "is_oa": true,
+  "key": "doi:10.1145/3497776.3517772",
+  "paper_id": "d940dc1359f6",
+  "discovered_at": "2026-12-07T23:20:35.508300+00:00"
+}

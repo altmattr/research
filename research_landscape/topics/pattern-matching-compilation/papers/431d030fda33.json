@@ -1,0 +1,35 @@
+{
+  "source": "openalex",
+  "source_id": "W2769962266",
+  "openalex_id": "W2769962266",
+  "title": "Unifying analytic and statically-typed quasiquotes",
+  "authors": [
+    "Lionel Parreaux",
+    "Antoine Voizard",
+    "Amir Shaikhha",
+    "Christoph E. Koch"
+  ],
+  "year": 2017,
+  "published_date": "2017-12-27",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3158101",
+  "url": "https://doi.org/10.1145/3158101",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3158101?download=true",
+  "source_urls": [
+    "https://ora.ox.ac.uk/objects/uuid:b1d4bae9-7496-4da8-b248-67185b58fb92/files/m00c202aea36c815ac0e38b962b63b06b",
+    "https://infoscience.epfl.ch/bitstreams/f092ae90-8e1b-456f-9101-d0fb041f7bf2/download",
+    "https://ora.ox.ac.uk/objects/uuid:b1d4bae9-7496-4da8-b248-67185b58fb92",
+    "https://infoscience.epfl.ch/handle/20.500.14299/142155",
+    "http://infoscience.epfl.ch/record/232427",
+    "http://www.scopus.com/record/display.url?eid=2-s2.0-85120113214&origin=inward",
+    "http://repository.ust.hk/ir/Record/1783.1-108698",
+    "https://dl.acm.org/doi/pdf/10.1145/3158101?download=true",
+    "https://doi.org/10.1145/3158101"
+  ],
+  "abstract": "Metaprograms are programs that manipulate (generate, analyze and evaluate) other programs. These tasks are greatly facilitated by quasiquotation, a technique to construct and deconstruct program fragments using quoted code templates expressed in the syntax of the manipulated language. We argue that two main flavors of quasiquotes have existed so far: Lisp-style quasiquotes, which can both construct and deconstruct programs but may produce code that contains type mismatches and unbound variables; and MetaML-style quasiquotes, which rely on static typing to prevent these errors, but can only construct programs. In this paper, we show how to combine the advantages of both flavors into a unified framework: we allow the construction, deconstruction and evaluation of program fragments while ensuring that generated programs are well-typed and well-scoped, a combination unseen in previous work. We formalize our approach as λ {}, a multi-stage calculus with code pattern matching and rewriting, and prove its type safety. We also present its realization in Squid, a metaprogramming framework for Scala, leveraging Scala’s expressive type system. To demonstrate the usefulness of our approach, we introduce speculative rewrite rules, a novel code transformation technique that makes decisive use of these capabilities, and we outline how it simplifies the design of some crucial query compiler optimizations.",
+  "is_oa": true,
+  "key": "doi:10.1145/3158101",
+  "paper_id": "431d030fda33",
+  "discovered_at": "2026-12-07T23:20:35.463312+00:00"
+}

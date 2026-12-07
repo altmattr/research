@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W7238786626",
+  "openalex_id": "W7238786626",
+  "title": "Performance, Perceptions and Productive Behaviors in Generative AI-Supported Personalized Game-Based Cybersecurity Learning: A Sustained Motivation-Enhanced Learning Framework",
+  "authors": [
+    "Jian-Wen Fang",
+    "Ting-Ting Ji",
+    "Gwo‐Jen Hwang",
+    "Yun‐Fang Tu",
+    "Xiao-Pei Meng"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-23",
+  "venue": "Journal of Educational Computing Research",
+  "doi": "10.1177/07356331261504306",
+  "url": "https://doi.org/10.1177/07356331261504306",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/07356331261504306?download=true",
+  "source_urls": [
+    "https://journals.sagepub.com/doi/pdf/10.1177/07356331261504306?download=true",
+    "https://doi.org/10.1177/07356331261504306"
+  ],
+  "abstract": "As cybersecurity risks increase, cultivating students’ cybersecurity awareness and skills has become a critical challenge in education. Although digital game-based learning has been used to enhance students’ cybersecurity learning performance, awareness and motivation, customized and static feedback provided in digital games often fail to meet students’ needs for autonomy, competence, and relatedness, which undermines their persistence and motivation. Therefore, this study integrated a motivation-enhancement mechanism into personalized feedback to stimulate and maintain motivation based on the GAFCC (goal, accessibility, feedback, challenge, and collaboration) model and self-determination theory (SDT), and proposed a motivation-enhanced generative AI-powered personalized feedback (MPF-GenAI) approach to compensate for the shortcomings of the existing feedback mechanisms in terms of adaptability and motivation maintenance. To assess its effectiveness, a quasi-experiment was conducted in a cybersecurity course at an arts-oriented middle school. The results revealed that the proposed approach significantly improved students’ cybersecurity learning performance, awareness, and learning motivation. Learning behavior analysis indicated that the experimental group showed more frequent advice-seeking and return-to-learning behaviors, whereas the control group more often relied on direct-answer-seeking patterns. Students’ learning reflections also indicated that the MPF-GenAI approach effectively enhanced students’ motivation and confidence, and increased their initiative in using GenAI agents to acquire knowledge and seek advice. This study not only proposes a sustained motivation-enhanced learning framework, but also offers actionable insights for frontline teachers to improve students’ learning outcomes and foster learning motivation in classroom practice.",
+  "is_oa": true,
+  "key": "doi:10.1177/07356331261504306",
+  "paper_id": "43f62425c627",
+  "discovered_at": "2026-12-07T07:08:23.415599+00:00",
+  "updated_at": "2026-12-07T07:28:22.539860+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2118351936",
+  "openalex_id": "W2118351936",
+  "title": "Inversion and metacomputation",
+  "authors": [
+    "Alexander Romanenko"
+  ],
+  "year": 1991,
+  "published_date": "1991-01-01",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "venue_id": "S7407087554",
+  "doi": "10.1145/115865.115868",
+  "url": "https://doi.org/10.1145/115865.115868",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/115866.115868",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/115866.115868",
+    "https://doi.org/10.1145/115865.115868"
+  ],
+  "abstract": "The problems of constmcting an inverse function definition from definition of a direct one are considered. The suggested approach is based on ideas of metacomputation in the applicative programming language Refal. The proposed extensions enable to express the inverse semantics on the ground language level, Thus the new language, Refal-R becomes a functional logic language. An inverter is used as a tool to obtain inverse programs. The supercompiler -a metaevatuator over Refal -is being extended to use the inverter and to manage Refat-R.",
+  "is_oa": true,
+  "key": "doi:10.1145/115865.115868",
+  "paper_id": "d6c9ce0ee40c",
+  "discovered_at": "2026-12-07T23:20:35.477348+00:00"
+}

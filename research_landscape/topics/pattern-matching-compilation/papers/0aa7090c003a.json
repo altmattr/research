@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2091769084",
+  "openalex_id": "W2091769084",
+  "title": "Polymorphic unification and ML typing",
+  "authors": [
+    "Paris Christos Kanellakis",
+    "John C. Mitchell"
+  ],
+  "year": 1989,
+  "published_date": "1989-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/75277.75286",
+  "url": "https://doi.org/10.1145/75277.75286",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/75277.75286",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/75277.75286",
+    "https://doi.org/10.1145/75277.75286"
+  ],
+  "abstract": "We study the complexity of type inference for a core fragment of ML with lambda abstraction, function application, and the polymorphic let declaration. Our primary technical tool is the unification problem for a class of “polymorphic” type expressions. This form of unification, which we call polymorphic unification, allows us to separate a combinatorial aspect of type inference from the syntax of ML programs. After observing that ML typing is in DEXPTIME, we show that polymorphic unification is PSPACE hard. From this, we prove that recognizing the typable core ML programs is also PSPACE hard. Our lower bound stands in contrast to the common belief that typing ML programs is “efficient,” and to practical experience which suggests that the algorithms commonly used for this task do not slow compilation substantially.",
+  "is_oa": true,
+  "key": "doi:10.1145/75277.75286",
+  "paper_id": "0aa7090c003a",
+  "discovered_at": "2026-12-07T23:20:35.510275+00:00"
+}

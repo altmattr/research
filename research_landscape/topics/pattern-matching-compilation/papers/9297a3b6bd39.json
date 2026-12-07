@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2081109124",
+  "openalex_id": "W2081109124",
+  "title": "Dependent ML An approach to practical programming with dependent types",
+  "authors": [
+    "Hongwei Xi"
+  ],
+  "year": 2007,
+  "published_date": "2007-03-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796806006216",
+  "url": "https://doi.org/10.1017/s0956796806006216",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4A1FC643ACD49EF31DAF5EB955D2CCC7/S0956796806006216a.pdf/div-class-title-dependent-ml-an-approach-to-practical-programming-with-dependent-types-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4A1FC643ACD49EF31DAF5EB955D2CCC7/S0956796806006216a.pdf/div-class-title-dependent-ml-an-approach-to-practical-programming-with-dependent-types-div.pdf",
+    "https://doi.org/10.1017/s0956796806006216"
+  ],
+  "abstract": "We present an approach to enriching the type system of ML with a restricted form of dependent types, where type index terms are required to be drawn from a given type index language ${\\cal L}$ that is completely separate from run-time programs, leading to the DML(${\\cal L}$) language schema. This enrichment allows for specification and inference of significantly more precise type information, facilitating program error detection and compiler optimization. The primary contribution of the paper lies in our language design, which can effectively support the use of dependent types in practical programming. In particular, this design makes it both natural and straightforward to accommodate dependent types in the presence of effects such as references and exceptions.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796806006216",
+  "paper_id": "9297a3b6bd39",
+  "discovered_at": "2026-12-07T23:20:35.420141+00:00"
+}

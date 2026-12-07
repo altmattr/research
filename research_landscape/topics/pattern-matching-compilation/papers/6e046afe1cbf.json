@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2095625219",
+  "openalex_id": "W2095625219",
+  "title": "Generic programming in 3D",
+  "authors": [
+    "Ralf Thomas Walter Hinze",
+    "Andres Löh"
+  ],
+  "year": 2009,
+  "published_date": "2009-02-18",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2007.10.006",
+  "url": "https://doi.org/10.1016/j.scico.2007.10.006",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642309000252/pdf",
+  "source_urls": [
+    "https://ora.ox.ac.uk/objects/uuid:3b18813b-087c-47d9-9e2d-f57b437bd6c6/files/m61b0e4d2d68af699efec5aeace9c90ce",
+    "https://ora.ox.ac.uk/objects/uuid:3b18813b-087c-47d9-9e2d-f57b437bd6c6",
+    "https://www.sciencedirect.com/science/article/pii/S0167642309000252/pdf",
+    "https://doi.org/10.1016/j.scico.2007.10.006"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2007.10.006",
+  "paper_id": "6e046afe1cbf",
+  "discovered_at": "2026-12-07T23:20:35.480751+00:00"
+}

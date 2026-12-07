@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W7204235894",
+  "openalex_id": "W7204235894",
+  "title": "MGQL: An Executable, Small-Step Semantics of GQL",
+  "authors": [
+    "Aditya Thimmaiah",
+    "Tong-Nong Lin",
+    "Milos Gligoric"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-01",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3839459",
+  "url": "https://doi.org/10.1145/3839459",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3839459?download=true",
+  "source_urls": [
+    "https://arxiv.org/pdf/2608.24565",
+    "https://arxiv.org/abs/2608.24565",
+    "https://dl.acm.org/doi/pdf/10.1145/3839459?download=true",
+    "https://doi.org/10.1145/3839459"
+  ],
+  "abstract": "Research and development of graph query languages has been gaining traction with the increase in popularity of graph databases, specifically due to the flexible schema and other rich semantic offerings of the latter’s most common underlying data model: the property graph. This has culminated in the standardization of the ISO Graph Query Language (GQL) as ISO/IEC 39075 in 2024, the first international standard for property graph-based graph query languages. However, ISO/IEC 39075 codifies its semantics informally across 600+ pages of prose, making it difficult to formally reason about the standard or for a standard-faithful implementation. Existing formalizations are not adequate because they either: (1) significantly reduce the semantic complexity by omitting bag semantics, schemas, and composite queries on multiple graphs; (2) or significantly reduce the syntactic complexity by only considering isolated fragments such as pattern-matching, leaving the full query pipeline unformalized. Yet it is these semantic–syntactic features that make formalizing GQL non-trivial. We present MGQL, the first mechanized, small-step operational semantics for a substantial read-only fragment of GQL that is grounded in the ISO/IEC 39075 standard. Our formalization models multi-graph property graphs with mixed edge directionality and supports a large fraction of GQL pattern constructs: quantified paths and edges, directional and undirected matching, label expressions, pattern lists, and composite queries. The semantics is supported by a schema-aware type system that refines variable types via closed-graph schemas, tracks nullability, supports multiple composite query operators, and models quantified-path bindings with list types. We prove that our type system is sound, ensuring an end-to-end guarantee of well-formed queries yielding results that conform to their declared schemas. MGQL provides the first bridge between GQL’s informal specification and a mechanized implementation, enabling formal reasoning about correctness.",
+  "is_oa": true,
+  "key": "doi:10.1145/3839459",
+  "paper_id": "eaac76832f5e",
+  "discovered_at": "2026-12-07T23:20:35.514770+00:00"
+}

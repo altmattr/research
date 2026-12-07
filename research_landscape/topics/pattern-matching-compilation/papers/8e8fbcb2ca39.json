@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4392265900",
+  "openalex_id": "W4392265900",
+  "title": "One Automaton to Rule Them All: Beyond Multiple Regular Expressions Execution",
+  "authors": [
+    "Luisa Cicolini",
+    "Filippo Carloni",
+    "Marco Domenico Santambrogio",
+    "Davide Conficconi"
+  ],
+  "year": 2024,
+  "published_date": "2024-02-28",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1109/cgo57630.2024.10444810",
+  "url": "https://doi.org/10.1109/cgo57630.2024.10444810",
+  "pdf_url": "https://re.public.polimi.it/bitstream/11311/1262662/1/mfse_midend_cgo24.pdf",
+  "source_urls": [
+    "https://re.public.polimi.it/bitstream/11311/1262662/1/mfse_midend_cgo24.pdf",
+    "https://hdl.handle.net/11311/1262662"
+  ],
+  "abstract": "Regular Expressions (REs) matching is crucial to identify strings exhibiting certain morphological properties in a data stream, resulting paramount in contexts such as deep packet inspection in computer security and genome analysis in bioinformatics. Yet, due to their intrinsic data-dependence characteristics, REs represent a complex computational kernel, and numerous solutions investigate pattern-matching efficiency in different directions. However, most of them lack a comprehensive ruleset optimization approach to truly push the pattern matching performance when considering multiple REs together. Thus, exploiting REs morphological similarities within the same dataset allows memory reduction when storing the patterns and drastically improves the dataset-matching throughput. Based on this observation, we propose the Multi-RE Finite State Automata (MFSA) that extends the Finite State Automata (FSA) model to improve REs parallelization by leveraging similarities within a specific application ruleset. We design a multi-level compilation framework to manage REs merging and optimization to produce MFSA(s). Furthermore, we extend iNFAnt algorithm for MFSAs execution with the novel iMFAnt engine. Our evaluation investigates the MFSA size-reduction impact and the execution throughput compared with the one of multiple FSA in both single-and multi-threaded configurations. This approach shows an average 71.95% compression in terms of states, introducing limited compilation time overhead. Besides, best iMFAnt achieves a geomean$5.99\\times$throughput improvement and$4.05\\times$speedup against single and multiple parallel FSAs.",
+  "is_oa": true,
+  "key": "doi:10.1109/cgo57630.2024.10444810",
+  "paper_id": "8e8fbcb2ca39",
+  "discovered_at": "2026-12-07T23:20:35.439612+00:00"
+}

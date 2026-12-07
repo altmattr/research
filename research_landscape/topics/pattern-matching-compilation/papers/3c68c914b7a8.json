@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2104323416",
+  "openalex_id": "W2104323416",
+  "title": "Verifiable composition of deterministic grammars",
+  "authors": [
+    "August C. Schwerdfeger",
+    "Eric R. Van Wyk"
+  ],
+  "year": 2009,
+  "published_date": "2009-06-15",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/1542476.1542499",
+  "url": "https://doi.org/10.1145/1542476.1542499",
+  "pdf_url": "https://conservancy.umn.edu/bitstreams/7623fcc2-a186-4d46-9283-93127c899351/download",
+  "source_urls": [
+    "https://conservancy.umn.edu/bitstreams/7623fcc2-a186-4d46-9283-93127c899351/download",
+    "http://hdl.handle.net/11299/217427",
+    "http://hdl.handle.net/11299/215795"
+  ],
+  "abstract": "There is an increasing interest in extensible languages, (domain-specific) language extensions, and mechanisms for their specification and implementation. One challenge is to develop tools that allow non-expert programmers to add an eclectic set of language extensions to a host language. We describe mechanisms for composing and analyzing concrete syntax specifications of a host language and extensions to it. These specifications consist of context-free grammars with each terminal symbol mapped to a regular expression, from which a slightly-modified LR parser and context-aware scanner are generated. Traditionally, conflicts are detected when a parser is generated from the composed grammar, but this comes too late since it is the non-expert programmer directing the composition of independently developed extensions with the host language. The primary contribution of this paper is a modular analysis that is performed independently by each extension designer on her extension (composed alone with the host language). If each extension passes this modular analysis, then the language composed later by the programmer will compile with no conflicts or lexical ambiguities. Thus, extension writers can verify that their extension will safely compose with others and, if not, fix the specification so that it will. This is possible due to the context-aware scanner's lexical disambiguation and a set of reasonable restrictions limiting the constructs that can be introduced by an extension. The restrictions ensure that the parse table states can be partitioned so that each state can be attributed to the host language or a single extension.",
+  "is_oa": true,
+  "key": "doi:10.1145/1542476.1542499",
+  "paper_id": "3c68c914b7a8",
+  "discovered_at": "2026-12-07T23:20:35.446251+00:00"
+}

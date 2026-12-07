@@ -17,6 +17,11 @@
   "key": "doi:10.1017/s0956796800000319",
   "paper_id": "f1e0a1d92417",
   "discovered_at": "2026-12-07T01:41:12.532999+00:00",
-  "updated_at": "2026-12-07T01:41:12.533007+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:33:12.672646+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/354FFB29102309CCD2A3824F894A2799/S0956796800000319a.pdf/div-class-title-implementing-lazy-functional-languages-on-stock-hardware-the-spineless-tagless-g-machine-div.pdf",
+    "https://doi.org/10.1017/s0956796800000319"
+  ],
+  "venue_id": "S12266929"
 }

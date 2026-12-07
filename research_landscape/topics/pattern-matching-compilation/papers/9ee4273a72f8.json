@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2969083827",
+  "openalex_id": "W2969083827",
+  "title": "Functional programming with λ-tree syntax",
+  "authors": [
+    "Ulysse Gérard",
+    "Dale Miller",
+    "Gabriel Scherer"
+  ],
+  "year": 2019,
+  "published_date": "2019-10-07",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/3354166.3354177",
+  "url": "https://doi.org/10.1145/3354166.3354177",
+  "pdf_url": "https://arxiv.org/pdf/1908.03619",
+  "source_urls": [
+    "https://arxiv.org/pdf/1908.03619",
+    "http://arxiv.org/abs/1908.03619",
+    "https://inria.hal.science/hal-02368906"
+  ],
+  "abstract": "We present the design of a new functional programming language, MLTS, that uses the λ-tree syntax approach to encoding bindings appearing within data structures. In this approach, bindings never become free nor escape their scope: instead, binders in data structures are permitted to move to binders within programs. The design of MLTS includes additional sites within programs that directly support this movement of bindings. In order to formally define the language's operational semantics, we present an abstract syntax for MLTS and a natural semantics for its evaluation. We shall view such natural semantics as a logical theory within a rich logic that includes both nominal abstraction and the ∇-quantifier: as a result, the natural semantics specification of MLTS can be given a succinct and elegant presentation. We present a typing discipline that naturally extends the typing of core ML programs and we illustrate the features of MLTS by presenting several examples. An on-line interpreter for MLTS is briefly described.",
+  "is_oa": true,
+  "key": "doi:10.1145/3354166.3354177",
+  "paper_id": "9ee4273a72f8",
+  "discovered_at": "2026-12-07T23:20:35.477819+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W2096529083",
+  "openalex_id": "W2096529083",
+  "title": "Ott: Effective tool support for the working semanticist",
+  "authors": [
+    "Peter Sewell",
+    "Francesco Zappa Nardelli",
+    "Scott Owens",
+    "Gilles Peskine",
+    "THOMAS RIDGE",
+    "Susmit Sarkar",
+    "Rok Strniša"
+  ],
+  "year": 2010,
+  "published_date": "2010-01-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796809990293",
+  "url": "https://doi.org/10.1017/s0956796809990293",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4F02FB206B5209D42B3BF2ED2240A802/S0956796809990293a.pdf/div-class-title-ott-effective-tool-support-for-the-working-semanticist-div.pdf",
+  "source_urls": [
+    "https://kar.kent.ac.uk/31902/",
+    "http://hdl.handle.net/2381/12898",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4F02FB206B5209D42B3BF2ED2240A802/S0956796809990293a.pdf/div-class-title-ott-effective-tool-support-for-the-working-semanticist-div.pdf",
+    "https://doi.org/10.1017/s0956796809990293"
+  ],
+  "abstract": "Semantic definitions of full-scale programming languages are rarely given, despite the many potential benefits. Partly this is because the available metalanguages for expressing semantics – usually either for informal mathematics or the formal mathematics of a proof assistant – make it much harder than necessary to work with large definitions. We present a metalanguage specifically designed for this problem, and a tool, Ott, that sanity-checks such definitions and compiles them into proof assistant code for Coq, HOL, and Isabelle/HOL, together with code for production-quality typesetting, and OCaml boilerplate. The main innovations are (1) metalanguage design to make definitions concise, and easy to read and edit; (2) an expressive but intuitive metalanguage for specifying binding structures; and (3) compilation to proof assistant code. This has been tested in substantial case studies, including modular specifications of calculi from the TAPL text, a Lightweight Java with Java JSR 277/294 module system proposals, and a large fragment of OCaml (OCaml light, 310 rules), with mechanised proofs of various soundness results. Our aim with this work is to enable a phase change: making it feasible to work routinely, without heroic effort, with rigorous semantic definitions of realistic languages.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796809990293",
+  "paper_id": "7d8a05197e3a",
+  "discovered_at": "2026-12-07T23:20:35.508736+00:00"
+}

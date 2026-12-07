@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2962773216",
+  "openalex_id": "W2962773216",
+  "title": "Push versus pull-based loop fusion in query engines",
+  "authors": [
+    "Amir Shaikhha",
+    "Mohammad Dashti",
+    "Christoph E. Koch"
+  ],
+  "year": 2018,
+  "published_date": "2018-04-10",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796818000102",
+  "url": "https://doi.org/10.1017/s0956796818000102",
+  "pdf_url": "https://arxiv.org/pdf/1610.09166",
+  "source_urls": [
+    "https://arxiv.org/pdf/1610.09166",
+    "http://arxiv.org/abs/1610.09166",
+    "http://infoscience.epfl.ch/record/259755"
+  ],
+  "abstract": "Database query engines use pull-based or push-based approaches to avoid the materialization of data across query operators. In this paper, we study these two types of query engines in depth and present the limitations and advantages of each engine. Similarly, the programming languages community has developed loop fusion techniques to remove intermediate collections in the context of collection programming. We draw parallels between databases (DB) and programming language (PL) research by demonstrating the connection between pipelined query engines and loop fusion techniques. Based on this connection, we propose a new type of pull-based engine, inspired by a loop fusion technique, which combines the benefits of both approaches. Then, we experimentally evaluate the various engines, in the context of query compilation, for the first time in a fair environment, eliminating the biasing impact of ancillary optimizations that have traditionally only been used with one of the approaches. We show that for realistic analytical workloads, there is no considerable advantage for either form of pipelined query engine, as opposed to what recent research suggests. Also, by using micro-benchmarks, which demonstrate certain edge cases on which one approach or the other performs better, we show that our proposed engine dominates the existing engines by combining the benefits of both.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796818000102",
+  "paper_id": "81437af1a39a",
+  "discovered_at": "2026-12-07T23:20:35.531673+00:00"
+}

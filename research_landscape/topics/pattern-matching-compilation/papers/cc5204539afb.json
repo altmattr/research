@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2922398162",
+  "openalex_id": "W2922398162",
+  "title": "Context-Free Session Type Inference",
+  "authors": [
+    "Luca Padovani"
+  ],
+  "year": 2019,
+  "published_date": "2019-03-15",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/3229062",
+  "url": "https://doi.org/10.1145/3229062",
+  "pdf_url": "https://iris.unito.it/bitstream/2318/1695221/3/main.pdf",
+  "source_urls": [
+    "https://iris.unito.it/bitstream/2318/1695221/3/main.pdf",
+    "http://hdl.handle.net/2318/1695221",
+    "https://hdl.handle.net/11585/997044",
+    "https://hdl.handle.net/11581/467714"
+  ],
+  "abstract": "Some interesting communication protocols can be precisely described only by context-free session types, an extension of conventional session types supporting a general form of sequential composition. The complex metatheory of context-free session types, however, hinders the definition of corresponding checking and inference algorithms. In this work, we study a new syntax-directed type system for context-free session types that is easy to embed into a host programming language. We also detail 2 OCaml embeddings that allow us to piggyback on OCaml’s type system to check and infer context-free session types.",
+  "is_oa": true,
+  "key": "doi:10.1145/3229062",
+  "paper_id": "cc5204539afb",
+  "discovered_at": "2026-12-07T23:20:35.459456+00:00"
+}

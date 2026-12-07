@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2931724782",
+  "openalex_id": "W2931724782",
+  "title": "A compact index for order‐preserving pattern matching",
+  "authors": [
+    "Gianni Decaroli",
+    "Travis Gagie",
+    "Giovanni Manzini"
+  ],
+  "year": 2019,
+  "published_date": "2019-03-28",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.2694",
+  "url": "https://doi.org/10.1002/spe.2694",
+  "pdf_url": "https://arxiv.org/pdf/1606.05724",
+  "source_urls": [
+    "https://arxiv.org/pdf/1606.05724",
+    "http://arxiv.org/abs/1606.05724",
+    "http://hdl.handle.net/11568/1097652"
+  ],
+  "abstract": "Summary Order‐preserving pattern matching has been introduced recently, but it has already attracted much attention. Given a reference sequence and a pattern, we want to locate all substrings of the reference sequence whose elements have the same relative order as the pattern elements. For this problem, we consider the offline version in which we build an index for the reference sequence so that subsequent searches can be completed very efficiently. We propose a space‐efficient index that works well in practice despite its lack of good worst‐case time bounds. Our solution is based on the new approach of decomposing the indexed sequence into an order component, containing ordering information, and a δ component, containing information on the absolute values. Experiments show that this approach is viable, is faster than the available alternatives, and is the first one offering simultaneously small space usage and fast retrieval.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.2694",
+  "paper_id": "549f94dcb122",
+  "discovered_at": "2026-12-07T23:20:35.515196+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2168254994",
+  "openalex_id": "W2168254994",
+  "title": "A compiled implementation of strong reduction",
+  "authors": [
+    "Benjamin Grégoire",
+    "Xavier Leroy"
+  ],
+  "year": 2002,
+  "published_date": "2002-09-17",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/581478.581501",
+  "url": "https://doi.org/10.1145/581478.581501",
+  "pdf_url": "https://inria.hal.science/hal-01499941/document",
+  "source_urls": [
+    "https://inria.hal.science/hal-01499941/document",
+    "https://inria.hal.science/hal-01499941"
+  ],
+  "abstract": "Motivated by applications to proof assistants based on dependent types, we develop and prove correct a strong reducer and ß-equivalence checker for the λ-calculus with products, sums, and guarded fixpoints. Our approach is based on compilation to the bytecode of an abstract machine performing weak reductions on non-closed terms, derived with minimal modifications from the ZAM machine used in the Objective Caml bytecode interpreter, and complemented by a recursive \"read back\" procedure. An implementation in the Coq proof assistant demonstrates important speed-ups compared with the original interpreter-based implementation of strong reduction in Coq.",
+  "is_oa": true,
+  "key": "doi:10.1145/581478.581501",
+  "paper_id": "426343df0944",
+  "discovered_at": "2026-12-07T23:20:35.401675+00:00"
+}

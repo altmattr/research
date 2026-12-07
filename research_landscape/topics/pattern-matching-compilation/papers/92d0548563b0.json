@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4231995779",
+  "openalex_id": "W4231995779",
+  "title": "1 Introduction",
+  "authors": [
+    "Simon Jones"
+  ],
+  "year": 2003,
+  "published_date": "2003-01-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796803000315",
+  "url": "https://doi.org/10.1017/s0956796803000315",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C418D095ECDDA0E2C777BA68D09C2592/S0956796803000315a.pdf/div-class-title-1-introduction-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C418D095ECDDA0E2C777BA68D09C2592/S0956796803000315a.pdf/div-class-title-1-introduction-div.pdf",
+    "https://doi.org/10.1017/s0956796803000315"
+  ],
+  "abstract": "Contents i Preface vii 1.1 Program Structure 3 1.2 The Haskell Kernel 4 1.3 Values and Types 4 1.4 Namespaces 5",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796803000315",
+  "paper_id": "92d0548563b0",
+  "discovered_at": "2026-12-07T23:20:35.474927+00:00"
+}

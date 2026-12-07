@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W7160957158",
+  "openalex_id": "W7160957158",
+  "title": "Motivators and Demotivators of Integrating Large Language Models in Software Engineering Education: An Exploratory Familiarity Allocation Framework",
+  "authors": [
+    "Maryam Khan",
+    "Jussi Kasurinen",
+    "Muhammad Azeem Akbar",
+    "Estefanía Martín"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-21",
+  "venue": "ACM Transactions on Computing Education",
+  "doi": "10.1145/3864452",
+  "url": "https://doi.org/10.1145/3864452",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3864452?download=true",
+  "source_urls": [
+    "https://arxiv.org/pdf/2605.09393",
+    "https://arxiv.org/abs/2605.09393",
+    "https://dl.acm.org/doi/pdf/10.1145/3864452?download=true",
+    "https://doi.org/10.1145/3864452"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly influencing software engineering practice and education. However, limited research has examined their systematic integration using stakeholder evidence and quantitative decision-support models. This study presents an exploratory familiarity–allocation framework for analyzing motivating and demotivating factors associated with LLM integration in software engineering education. Building on our previously developed literature-based taxonomy, we evaluated 19 factors, comprising nine motivators and ten demotivators, through a structured survey of 126 stakeholders from multiple countries. Naive Bayes and Logistic Regression were used to examine associations between the factor ratings and high self-reported LLM familiarity. Both models achieved an accuracy of 0.461, below the majority-class baseline, indicating limited ability to distinguish respondents with higher and lower familiarity. Their estimated probabilities were therefore used as exploratory relative scoring functions rather than reliable individual-level predictions. These estimates were incorporated into a Genetic Algorithm using a defined allocation score to support Global Factor Allocation (GC), Local Factor Allocation (LC), and category-level \\(\\Delta\\) Fitness analyses. The descriptive results identified Programming Assistance and Debugging Support, Personalized and Adaptive Learning, and AI as a Learning Partner as the most highly rated motivators. The most highly rated demotivators were Plagiarism and Intellectual Property Concerns, Over-Reliance on AI in Learning, and Reduced Critical Thinking and Problem-Solving. Under the fitted probability models and allocation assumptions, GC assigned relatively higher levels to integrity- and governance-related factors, while LC revealed additional pedagogical and risk-related patterns within individual categories. The resulting configurations represent exploratory familiarity–allocation scenarios rather than validated implementation priorities, institutional costs, or evidence of educational effectiveness. Classroom and institutional validation is required before the framework can guide LLM integration in practice.",
+  "is_oa": true,
+  "key": "doi:10.1145/3864452",
+  "paper_id": "31874a36465d",
+  "discovered_at": "2026-12-07T07:08:23.416382+00:00",
+  "updated_at": "2026-12-07T07:10:23.268627+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

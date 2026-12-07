@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7225303928",
+  "openalex_id": "W7225303928",
+  "title": "Promoting or hindering: How do low and high self-regulated learning abilities moderate the role of GenAI scaffolding in video learning?",
+  "authors": [
+    "Bin Jing",
+    "Rui Liu",
+    "Tianyou Du",
+    "Qin Wang",
+    "Hongliang Ma"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-06",
+  "venue": "Computers & Education",
+  "doi": "10.1016/j.compedu.2026.105790",
+  "url": "https://doi.org/10.1016/j.compedu.2026.105790",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "",
+  "is_oa": false,
+  "key": "doi:10.1016/j.compedu.2026.105790",
+  "paper_id": "d5b78db7d3d1",
+  "discovered_at": "2026-12-07T07:10:23.274456+00:00",
+  "updated_at": "2026-12-07T07:29:38.940247+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

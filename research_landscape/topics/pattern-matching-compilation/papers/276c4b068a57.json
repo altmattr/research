@@ -20,6 +20,15 @@
   "key": "doi:10.1145/3563342",
   "paper_id": "276c4b068a57",
   "discovered_at": "2026-12-07T01:41:12.524120+00:00",
-  "updated_at": "2026-12-07T01:41:12.524127+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:30:46.051963+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://arxiv.org/pdf/2209.07427",
+    "http://arxiv.org/abs/2209.07427",
+    "http://repository.hkust.edu.hk/ir/Record/1783.1-125943",
+    "http://infoscience.epfl.ch/record/307871",
+    "https://dl.acm.org/doi/pdf/10.1145/3563342",
+    "https://doi.org/10.1145/3563342"
+  ],
+  "venue_id": "S4210216081"
 }

@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2954068387",
+  "openalex_id": "W2954068387",
+  "title": "LoCal: a language for programs operating on serialized data",
+  "authors": [
+    "Michael Vollmer",
+    "Chaitanya S. Koparkar",
+    "Mike Rainey",
+    "Laith Sakka",
+    "Milind Kulkarni",
+    "Ryan Newton"
+  ],
+  "year": 2019,
+  "published_date": "2019-06-08",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/3314221.3314631",
+  "url": "https://doi.org/10.1145/3314221.3314631",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314631",
+  "source_urls": [
+    "https://kar.kent.ac.uk/95505/1/pldi19main.pdf",
+    "https://kar.kent.ac.uk/95505/",
+    "https://dl.acm.org/doi/pdf/10.1145/3314221.3314631",
+    "https://doi.org/10.1145/3314221.3314631"
+  ],
+  "abstract": "In a typical data-processing program, the representation of data in memory is distinct from its representation in a serialized form on disk. The former has pointers and arbitrary, sparse layout, facilitating easy manipulation by a program, while the latter is packed contiguously, facilitating easy I/O. We propose a language, LoCal, to unify in-memory and serialized formats. LoCal extends a region calculus into a location calculus, employing a type system that tracks the byte-addressed layout of all heap values. We formalize LoCal and prove type safety, and show how LoCal programs can be inferred from unannotated source terms. We transform the existing Gibbon compiler to use LoCal as an intermediate language, with the goal of achieving a balance between code speed and data compactness by introducing just enough indirection into heap layouts, preserving the asymptotic complexity of traditional representations, but working with mostly or completely serialized data. We show that our approach yields significant performance improvement over prior approaches to operating on packed data, without abandoning idiomatic programming with recursive functions.",
+  "is_oa": true,
+  "key": "doi:10.1145/3314221.3314631",
+  "paper_id": "9ddc080ca3ba",
+  "discovered_at": "2026-12-07T23:20:35.430218+00:00"
+}

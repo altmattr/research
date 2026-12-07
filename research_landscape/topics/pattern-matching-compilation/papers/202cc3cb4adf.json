@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2003556922",
+  "openalex_id": "W2003556922",
+  "title": "Lem: reusable engineering of real-world semantics",
+  "authors": [
+    "Dominic P. Mulligan",
+    "Scott Owens",
+    "Kathryn E. Gray",
+    "Tom Ridge",
+    "Peter Sewell"
+  ],
+  "year": 2014,
+  "published_date": "2014-08-19",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/2628136.2628143",
+  "url": "https://doi.org/10.1145/2628136.2628143",
+  "pdf_url": "http://hdl.handle.net/2381/29328",
+  "source_urls": [
+    "http://hdl.handle.net/2381/29328",
+    "https://kar.kent.ac.uk/36713/",
+    "http://dl.acm.org/citation.cfm?doid=2628136.2628143"
+  ],
+  "abstract": "Recent years have seen remarkable successes in rigorous engineering: using mathematically rigorous semantic models (not just idealised calculi) of real-world processors, programming languages, protocols, and security mechanisms, for testing, proof, analysis, and design. Building these models is challenging, requiring experimentation, dialogue with vendors or standards bodies, and validation; their scale adds engineering issues akin to those of programming to the task of writing clear and usable mathematics. But language and tool support for specification is lacking. Proof assistants can be used but bring their own difficulties, and a model produced in one, perhaps requiring many person-years effort and maintained over an extended period, cannot be used by those familiar with another. We introduce Lem, a language for engineering reusable large-scale semantic models. The Lem design takes inspiration both from functional programming languages and from proof assistants, and Lem definitions are translatable into OCaml for testing, Coq, HOL4, and Isabelle/HOL for proof, and LaTeX and HTML for presentation. This requires a delicate balance of expressiveness, careful library design, and implementation of transformations - akin to compilation, but subject to the constraint of producing usable and human-readable code for each target. Lem's effectiveness is demonstrated by its use in practice.",
+  "is_oa": true,
+  "key": "doi:10.1145/2628136.2628143",
+  "paper_id": "202cc3cb4adf",
+  "discovered_at": "2026-12-07T23:20:35.357393+00:00",
+  "arxiv_id": ""
+}

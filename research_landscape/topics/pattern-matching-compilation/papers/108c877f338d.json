@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2003954683",
+  "openalex_id": "W2003954683",
+  "title": "Automatic design and implementation of language data types",
+  "authors": [
+    "Stanley T. Shebs",
+    "Robert R. Kessler"
+  ],
+  "year": 1987,
+  "published_date": "1987-07-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/960114.29653",
+  "url": "https://doi.org/10.1145/960114.29653",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/960114.29653",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/960114.29653",
+    "https://doi.org/10.1145/960114.29653"
+  ],
+  "abstract": "Language implementation is in need of automation. Although compiler construction has long been aided by parser generators and other tools, interpreters and runtime systems have been neglected, even though they constitute a large component of languages like Lisp, Prolog, and Smalltalk. Of the several parts of a runtime system, the primitive datatype definitions present some of the most difficult decisions for the implementor. The effectiveness of type discrimination schemes, interactions between storage allocation and virtual memory, and general time/space tradeoffs are issues that have no simple resolution-they must be evaluated for each implementation. A formalism for describing implementations has been developed and used in a prototype designer of primitive data structures. The designer is a collection of heuristic rules that produce multiple designs of differing characteristics. Cost evaluation on machine code derived from those designs yields performance formulas, which are then used to estimate the designs' effect on benchmark programs.",
+  "is_oa": true,
+  "key": "doi:10.1145/960114.29653",
+  "paper_id": "108c877f338d",
+  "discovered_at": "2026-12-07T23:20:35.416578+00:00"
+}

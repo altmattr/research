@@ -18,6 +18,11 @@
   "key": "doi:10.1017/s0956796802004410",
   "paper_id": "0762dbf14d83",
   "discovered_at": "2026-12-07T01:41:12.528193+00:00",
-  "updated_at": "2026-12-07T01:41:12.528201+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:32.850485+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C845B41E6B150FBD7731EE396FBCB911/S0956796802004410a.pdf/div-class-title-regular-expression-pattern-matching-for-xml-div.pdf",
+    "https://doi.org/10.1017/s0956796802004410"
+  ],
+  "venue_id": "S12266929"
 }

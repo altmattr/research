@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2041479059",
+  "openalex_id": "W2041479059",
+  "title": "A safety analysis for functional languages",
+  "authors": [
+    "Peter J. Thiemann"
+  ],
+  "year": 1993,
+  "published_date": "1993-01-01",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "venue_id": "S7407087554",
+  "doi": "10.1145/154630.154644",
+  "url": "https://doi.org/10.1145/154630.154644",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/154630.154644",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/154630.154644",
+    "https://doi.org/10.1145/154630.154644"
+  ],
+  "abstract": "We present an analysis to find those parts of data structures that can be modified without causing side effects. The analysis is composed of several non-standard semantics that are abstract ed to yield backward analyses. The information is gathered in a final variable oriented pass through the program. The analysis is defined for a first-order functional language with algebraic data types, and then extended to higher-order languages. As an application we give a safety analysis that determines the applicability of sr-compilation for a function.1",
+  "is_oa": true,
+  "key": "doi:10.1145/154630.154644",
+  "paper_id": "dcb6f29bb2d8",
+  "discovered_at": "2026-12-07T23:20:35.508970+00:00"
+}

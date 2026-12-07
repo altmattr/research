@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W2993800728",
+  "openalex_id": "W2993800728",
+  "title": "A verified optimizer for Quantum circuits",
+  "authors": [
+    "Kesha Hietala",
+    "Robert Rand",
+    "Shih-Han Hung",
+    "Xiaodi Wu",
+    "Michael Hicks"
+  ],
+  "year": 2021,
+  "published_date": "2021-01-04",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3434318",
+  "url": "https://doi.org/10.1145/3434318",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3434318",
+  "source_urls": [
+    "https://arxiv.org/pdf/1912.02250",
+    "http://arxiv.org/abs/1912.02250",
+    "https://doi.org/10.13016/khau-jk5w",
+    "https://dl.acm.org/doi/pdf/10.1145/3434318",
+    "https://doi.org/10.1145/3434318"
+  ],
+  "abstract": "We present VOQC, the first fully verified optimizer for quantum circuits, written using the Coq proof assistant. Quantum circuits are expressed as programs in a simple, low-level language called SQIR, a simple quantum intermediate representation, which is deeply embedded in Coq. Optimizations and other transformations are expressed as Coq functions, which are proved correct with respect to a semantics of SQIR programs. SQIR uses a semantics of matrices of complex numbers, which is the standard for quantum computation, but treats matrices symbolically in order to reason about programs that use an arbitrary number of quantum bits. SQIR's careful design and our provided automation make it possible to write and verify a broad range of optimizations in VOQC, including full-circuit transformations from cutting-edge optimizers.",
+  "is_oa": true,
+  "key": "doi:10.1145/3434318",
+  "paper_id": "684523dbe78c",
+  "discovered_at": "2026-12-07T23:20:35.518168+00:00"
+}

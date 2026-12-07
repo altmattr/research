@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2123092976",
+  "openalex_id": "W2123092976",
+  "title": "Finally tagless, partially evaluated: Tagless staged interpreters for simpler typed languages",
+  "authors": [
+    "Jacques Carette",
+    "Oleg Kiselyov",
+    "Chung-chieh Shan"
+  ],
+  "year": 2009,
+  "published_date": "2009-04-15",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796809007205",
+  "url": "https://doi.org/10.1017/s0956796809007205",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7B2DC44A2127EBBA71ADE63809D9425F/S0956796809007205a.pdf/div-class-title-finally-tagless-partially-evaluated-tagless-staged-interpreters-for-simpler-typed-languages-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7B2DC44A2127EBBA71ADE63809D9425F/S0956796809007205a.pdf/div-class-title-finally-tagless-partially-evaluated-tagless-staged-interpreters-for-simpler-typed-languages-div.pdf",
+    "https://doi.org/10.1017/s0956796809007205"
+  ],
+  "abstract": "We have built the first family of tagless interpretations for a higher-order typed object language in a typed metalanguage (Haskell or ML) that require no dependent types, generalized algebraic data types, or postprocessing to eliminate tags. The statically type-preserving interpretations include an evaluator, a compiler (or staged evaluator), a partial evaluator, and call-by-name and call-by-value continuation-passing style (CPS) transformers. Our principal technique is to encode de Bruijn or higher-order abstract syntax using combinator functions rather than data constructors. In other words, we represent object terms not in an initial algebra but using the coalgebraic structure of the λ-calculus. Our representation also simulates inductive maps from types to types, which are required for typed partial evaluation and CPS transformations. Our encoding of an object term abstracts uniformly over the family of ways to interpret it, yet statically assures that the interpreters never get stuck. This family of interpreters thus demonstrates again that it is useful to abstract over higher-kinded types.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796809007205",
+  "paper_id": "564325b9348c",
+  "discovered_at": "2026-12-07T23:20:35.470838+00:00"
+}

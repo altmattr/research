@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2965156518",
+  "openalex_id": "W2965156518",
+  "title": "Equations reloaded: high-level dependently-typed functional programming and proving in Coq",
+  "authors": [
+    "Matthieu Sozeau",
+    "Cyprien Mangin"
+  ],
+  "year": 2019,
+  "published_date": "2019-07-26",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3341690",
+  "url": "https://doi.org/10.1145/3341690",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3341690",
+  "source_urls": [
+    "https://inria.hal.science/hal-01671777",
+    "https://dl.acm.org/doi/pdf/10.1145/3341690",
+    "https://doi.org/10.1145/3341690"
+  ],
+  "abstract": "Equations is a plugin for the Coq proof assistant which provides a notation for defining programs by dependent pattern-matching and structural or well-founded recursion. It additionally derives useful high-level proof principles for demonstrating properties about them, abstracting away from the implementation details of the function and its compiled form. We present a general design and implementation that provides a robust and expressive function definition package as a definitional extension to the Coq kernel. At the core of the system is a new simplifier for dependent equalities based on an original handling of the no-confusion property of constructors.",
+  "is_oa": true,
+  "key": "doi:10.1145/3341690",
+  "paper_id": "3a5e60a14fcb",
+  "discovered_at": "2026-12-07T23:20:35.500633+00:00"
+}

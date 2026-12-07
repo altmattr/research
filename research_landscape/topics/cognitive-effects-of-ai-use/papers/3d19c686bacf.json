@@ -1,0 +1,36 @@
+{
+  "source": "openalex",
+  "source_id": "W7154247808",
+  "openalex_id": "W7154247808",
+  "title": "Automatic mind wandering detection in educational settings: A systematic review and multimodal benchmarking",
+  "authors": [
+    "Anna Bodonhelyi",
+    "Augustin Curinier",
+    "Babette Bühler",
+    "Gerrit Anders",
+    "Lisa Rausch",
+    "Markus Huff",
+    "Ulrich Trautwein",
+    "Ralph Ewerth",
+    "Peter H. Gerjets",
+    "Enkelejda Kasneci"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-11",
+  "venue": "Computers & Education",
+  "doi": "10.1016/j.compedu.2026.105781",
+  "url": "https://doi.org/10.1016/j.compedu.2026.105781",
+  "pdf_url": "",
+  "source_urls": [
+    "https://arxiv.org/pdf/2604.09569",
+    "https://arxiv.org/abs/2604.09569",
+    "https://doi.org/10.1016/j.compedu.2026.105781"
+  ],
+  "abstract": "Mind wandering occupies roughly 30% of study time and is associated with poorer retention and comprehension, which makes it a particular challenge in self-directed online learning. Reliable automated detection is a prerequisite for targeted interventions within adaptive learning environments and for the development of responsive and personalized educational systems. However, progress is hampered by heterogeneous models, preprocessing approaches, and evaluation metrics, which make results incomparable across studies. This work combines a systematic review of 60 studies with a benchmark of mind wandering detection across 14 datasets covering EEG, facial video, eye tracking, and physiological signals in educational settings, including a newly collected eye-tracking dataset with pre-, post-, and one-week retention tests. We implemented a generalizable preprocessing and feature extraction pipeline tailored to each modality and evaluated 13 traditional machine learning and neural network models, including federated learning approaches, under a common person-independent protocol. In an ablation study, we explored detection from post-probe data, motivated by findings that learners often re-engage with material after mind wandering episodes through re-reading or re-watching. Results highlight the potential and limitations of different modalities and classifiers for mind wandering detection and lay the groundwork for future learning support systems. All code and preprocessing scripts are openly available to support reproducibility and future research.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.compedu.2026.105781",
+  "paper_id": "3d19c686bacf",
+  "discovered_at": "2026-12-07T07:10:23.273300+00:00",
+  "updated_at": "2026-12-07T07:12:06.310775+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

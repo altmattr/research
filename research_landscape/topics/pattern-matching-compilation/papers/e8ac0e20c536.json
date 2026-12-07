@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W1991960436",
+  "openalex_id": "W1991960436",
+  "title": "Efficient static analysis of XML paths and types",
+  "authors": [
+    "Pierre Genevès",
+    "Nabil Layaïda",
+    "Alan Schmitt"
+  ],
+  "year": 2007,
+  "published_date": "2007-06-10",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/1250734.1250773",
+  "url": "https://doi.org/10.1145/1250734.1250773",
+  "pdf_url": "https://hal.inria.fr/inria-00305302",
+  "source_urls": [
+    "https://hal.inria.fr/inria-00305302",
+    "https://inria.hal.science/inria-00502789/document",
+    "https://inria.hal.science/inria-00305302",
+    "https://inria.hal.science/inria-00502789",
+    "https://hal.science/hal-00189123",
+    "http://infoscience.epfl.ch/record/179718"
+  ],
+  "abstract": "We present an algorithm to solve XPath decision problems under regular tree type constraints and show its use to statically type-check XPath queries. To this end, we prove the decidability of a logic with converse for finite ordered trees whose time complexity is a simple exponential of the size of a formula. The logic corresponds to the alternation free modal μ-calculus without greatest fixpoint, restricted to finite trees, and where formulas are cycle-free. Our proof method is based on two auxiliary results. First, XML regular tree types and XPath expressions have a linear translation to cycle-free formulas. Second, the least and greatest fixpoints are equivalent for finite trees, hence the logic is closed under negation. Building on these results, we describe a practical, effective system for solving the satisfiability of a formula. The system has been experimented with some decision problems such as XPath emptiness, containment, overlap, and coverage, with or without type constraints. The benefit of the approach is that our system can be effectively used in static analyzers for programming languages manipulating both XPath expressions and XML type annotations (as input and output types).",
+  "is_oa": true,
+  "key": "doi:10.1145/1250734.1250773",
+  "paper_id": "e8ac0e20c536",
+  "discovered_at": "2026-12-07T23:20:35.410055+00:00"
+}

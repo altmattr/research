@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4293813326",
+  "openalex_id": "W4293813326",
+  "title": "‘do’ unchained: embracing local imperativity in a purely functional language (functional pearl)",
+  "authors": [
+    "Sebastian Ullrich",
+    "Leonardo de Moura"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3547640",
+  "url": "https://doi.org/10.1145/3547640",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3547640",
+  "source_urls": [
+    "https://publikationen.bibliothek.kit.edu/1000151803/149582866",
+    "https://publikationen.bibliothek.kit.edu/1000151803",
+    "https://doi.org/10.5445/ir/1000151803",
+    "https://dl.acm.org/doi/pdf/10.1145/3547640",
+    "https://doi.org/10.1145/3547640"
+  ],
+  "abstract": "Purely functional programming languages pride themselves with reifying effects that are implicit in imperative languages into reusable and composable abstractions such as monads. This reification allows for more exact control over effects as well as the introduction of new or derived effects. However, despite libraries of more and more powerful abstractions over effectful operations being developed, syntactically the common 'do' notation still lags behind equivalent imperative code it is supposed to mimic regarding verbosity and code duplication. In this paper, we explore extending 'do' notation with other imperative language features that can be added to simplify monadic code: local mutation, early return, and iteration. We present formal translation rules that compile these features back down to purely functional code, show that the generated code can still be reasoned over using an implementation of the translation in the Lean 4 theorem prover, and formally prove the correctness of the translation rules relative to a simple static and dynamic semantics in Lean.",
+  "is_oa": true,
+  "key": "doi:10.1145/3547640",
+  "paper_id": "9a3c4459acdf",
+  "discovered_at": "2026-12-07T23:20:35.431864+00:00"
+}

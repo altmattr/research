@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2777364118",
+  "openalex_id": "W2777364118",
+  "title": "Intrinsically-typed definitional interpreters for imperative languages",
+  "authors": [
+    "Casper Bach Poulsen",
+    "Arjen Rouvoet",
+    "Andrew P. Tolmach",
+    "Robbert Krebbers",
+    "Eelco Visser"
+  ],
+  "year": 2017,
+  "published_date": "2017-12-27",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3158104",
+  "url": "https://doi.org/10.1145/3158104",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3158104?download=true",
+  "source_urls": [
+    "http://resolver.tudelft.nl/uuid:4dc286fd-af6c-4d6b-a59b-bdf446550aa3",
+    "https://dl.acm.org/doi/pdf/10.1145/3158104?download=true",
+    "https://doi.org/10.1145/3158104"
+  ],
+  "abstract": "A definitional interpreter defines the semantics of an object language in terms of the (well-known) semantics of a host language, enabling understanding and validation of the semantics through execution. Combining a definitional interpreter with a separate type system requires a separate type safety proof. An alternative approach, at least for pure object languages, is to use a dependently-typed language to encode the object language type system in the definition of the abstract syntax. Using such intrinsically-typed abstract syntax definitions allows the host language type checker to verify automatically that the interpreter satisfies type safety. Does this approach scale to larger and more realistic object languages, and in particular to languages with mutable state and objects? In this paper, we describe and demonstrate techniques and libraries in Agda that successfully scale up intrinsically-typed definitional interpreters to handle rich object languages with non-trivial binding structures and mutable state. While the resulting interpreters are certainly more complex than the simply-typed λ-calculus interpreter we start with, we claim that they still meet the goals of being concise, comprehensible, and executable, while guaranteeing type safety for more elaborate object languages. We make the following contributions: (1) A dependent-passing style technique for hiding the weakening of indexed values as they propagate through monadic code. (2) An Agda library for programming with scope graphs and frames, which provides a uniform approach to dealing with name binding in intrinsically-typed interpreters. (3) Case studies of intrinsically-typed definitional interpreters for the simply-typed λ-calculus with references (STLC+Ref) and for a large subset of Middleweight Java (MJ).",
+  "is_oa": true,
+  "key": "doi:10.1145/3158104",
+  "paper_id": "bae8518d0bf3",
+  "discovered_at": "2026-12-07T23:20:35.483779+00:00"
+}

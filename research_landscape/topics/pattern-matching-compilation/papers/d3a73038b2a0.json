@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2093715804",
+  "openalex_id": "W2093715804",
+  "title": "A fresh look at binary search trees",
+  "authors": [
+    "Ralf Thomas Walter Hinze"
+  ],
+  "year": 2002,
+  "published_date": "2002-11-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796801004269",
+  "url": "https://doi.org/10.1017/s0956796801004269",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/95DB17CADC4CBA335334C2122D564299/S0956796801004269a.pdf/div-class-title-a-fresh-look-at-binary-search-trees-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/95DB17CADC4CBA335334C2122D564299/S0956796801004269a.pdf/div-class-title-a-fresh-look-at-binary-search-trees-div.pdf",
+    "https://doi.org/10.1017/s0956796801004269"
+  ],
+  "abstract": "Binary search trees are old hat, aren't they? Search trees are routinely covered in introductory computer science classes and they are widely used in functional programming courses to illustrate the benefits of algebraic data types and pattern matching. And indeed, the operation of insertion enjoys a succinct and elegant functional formulation. Figure 1 contains the six-liner given in the language Haskell 98. Alas, both succinctness and elegance are lost when it comes to implementing the dual operation of deletion, also shown in figure 1. Two additional helper functions are required causing the code size to double in comparison with insertion.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796801004269",
+  "paper_id": "d3a73038b2a0",
+  "discovered_at": "2026-12-07T23:20:35.514105+00:00"
+}

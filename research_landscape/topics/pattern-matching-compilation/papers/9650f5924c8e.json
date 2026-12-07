@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W3011963604",
+  "openalex_id": "W3011963604",
+  "title": "Efficient compilation of lazy evaluation",
+  "authors": [
+    "Thomas Johnsson"
+  ],
+  "year": 1984,
+  "published_date": "1984-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/502949.502880",
+  "url": "https://doi.org/10.1145/502949.502880",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/502949.502880",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/502949.502880",
+    "https://doi.org/10.1145/502949.502880"
+  ],
+  "abstract": "This paper describes the principles underlying an efficient implementation of a lazy functional language, compiling to code for ordinary computers. It is based on combinator-like graph reduction: the user defined functions are used as rewrite rules in the graph. Each function is compiled into an instruction sequence for an abstract graph reduction machine, called the G-machine, the code reduces a function application graph to its value. The G-machine instructions are then translated into target code. Speed improvements by almost two orders of magnitude over previous lazy evaluators have been measured; we provide some performance figures.",
+  "is_oa": true,
+  "key": "doi:10.1145/502949.502880",
+  "paper_id": "9650f5924c8e",
+  "discovered_at": "2026-12-07T23:20:35.494793+00:00"
+}

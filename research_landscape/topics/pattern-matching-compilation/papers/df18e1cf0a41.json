@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W3135839603",
+  "openalex_id": "W3135839603",
+  "title": "Ready, Set, Verify! Applying hs-to-coq to real-world Haskell code",
+  "authors": [
+    "Joachim Breitner",
+    "Antal Spector-Zabusky",
+    "Yao Li",
+    "Christine Rizkallah",
+    "John Wiegley",
+    "Joshua Cohen",
+    "Stephanie Weirich"
+  ],
+  "year": 2021,
+  "published_date": "2021-02-26",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796820000283",
+  "url": "https://doi.org/10.1017/s0956796820000283",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/88AC7FD74F828740A1CD961559147F70/S0956796820000283a.pdf/div-class-title-ready-span-class-monospace-set-span-verify-applying-span-class-monospace-hs-to-coq-span-to-real-world-haskell-code-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/88AC7FD74F828740A1CD961559147F70/S0956796820000283a.pdf/div-class-title-ready-span-class-monospace-set-span-verify-applying-span-class-monospace-hs-to-coq-span-to-real-world-haskell-code-div.pdf",
+    "https://doi.org/10.1017/s0956796820000283"
+  ],
+  "abstract": "Good tools can bring mechanical verification to programs written in mainstream functional languages. We use hs-to-coq to translate significant portions of Haskell’s containers library into Coq, and verify it against specifications that we derive from a variety of sources including type class laws, the library’s test suite, and interfaces from Coq’s standard library. Our work shows that it is feasible to verify mature, widely used, highly optimized, and unmodified Haskell code. We also learn more about the theory of weight-balanced trees, extend hs-to-coq to handle partiality, and – since we found no bugs – attest to the superb quality of well-tested functional code.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796820000283",
+  "paper_id": "df18e1cf0a41",
+  "discovered_at": "2026-12-07T23:20:35.434037+00:00"
+}

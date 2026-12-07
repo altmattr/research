@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4403223459",
+  "openalex_id": "W4403223459",
+  "title": "Imperative Compositional Programming: Type Sound Distributive Intersection Subtyping with References via Bidirectional Typing",
+  "authors": [
+    "Wenjia Ye",
+    "Yaozhu Sun",
+    "Bruno C. d. S. Oliveira"
+  ],
+  "year": 2024,
+  "published_date": "2024-10-08",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3689782",
+  "url": "https://doi.org/10.1145/3689782",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doi.org/10.1145/3689782"
+  ],
+  "abstract": "Compositional programming is a programming paradigm that emphasizes modularity and is implemented in the CP programming language. The foundations for compositional programming are based on a purely functional variant of System F with intersection types, called F i +, which includes distributivity rules for subtyping. This paper shows how to extend compositional programming and CP with mutable references, enabling a modular, imperative compositional programming style. A technical obstacle solved in our work is the interaction between distributive intersection subtyping and mutable references. Davies and Pfenning [2000] studied this problem in standard formulations of intersection type systems and argued that, when combined with references, distributive subtyping rules lead to type unsoundness. To recover type soundness, they proposed dropping distributivity rules in subtyping. CP cannot adopt this solution, since it fundamentally relies on distributivity for modularity. Therefore, we revisit the problem and show that, by adopting bidirectional typing, a more lightweight and type sound restriction is possible: we can simply restrict the typing rule for references. This solution retains distributivity and an unrestricted intersection introduction rule. We present a first calculus, based on Davies and Pfenning ’s work, which illustrates the generality of our solution. Then we present an extension of F i + with references, which adopts our restriction and enables imperative compositional programming. We implement an extension of CP with references and show how to model a modular live-variable analysis in CP. Both calculi and their proofs are formalized in the Coq proof assistant.",
+  "is_oa": true,
+  "key": "doi:10.1145/3689782",
+  "paper_id": "bda370241508",
+  "discovered_at": "2026-12-07T23:20:35.484224+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W7236613929",
+  "openalex_id": "W7236613929",
+  "title": "Orchestrating scaffolding AI agents: How delivery order shapes learning in problem-solving tasks",
+  "authors": [
+    "Diana Kozachek",
+    "Andreas Göldi",
+    "Andreas Janson",
+    "Mahei Manhai Li",
+    "Jan Marco Leimeister"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-19",
+  "venue": "Computers & Education",
+  "doi": "10.1016/j.compedu.2026.105802",
+  "url": "https://doi.org/10.1016/j.compedu.2026.105802",
+  "pdf_url": "",
+  "source_urls": [
+    "https://alexandria.unisg.ch/bitstreams/c83f9925-0191-4a24-b738-8d8cb60e7093/download",
+    "https://alexandria.unisg.ch/handle/20.500.14171/147221",
+    "https://doi.org/10.1016/j.compedu.2026.105802"
+  ],
+  "abstract": "Learning how to problem-solve requires coordination across multiple cognitive processes, yet current AI educational tools provide generic AI agent support that fails to differentiate between conceptual, procedural, strategic, and metacognitive learning demands. We orchestrated multiple AI agents to deliver mechanism-specific scaffolds to improve problem-solving, and evaluated how orchestration sequencing affects learning outcomes. Through a randomized controlled experiment with 192 higher education participants, we compared three conditions: a generic AI agent answering content questions directly, and two orchestrated multi-agent systems, delivering scaffolds in differentiated sequences: metacognitive support positioned first, versus last. Metacognitive-first support produced higher knowledge gains than metacognitive-last support and generic AI agent support ( M = 0.61 vs. 0.06 and 0.03 points; Tukey HSD p = 0.044 and p = 0.031 ; Cohen’s d = 0.41 and 0.44, respectively). The difference remained when we adjusted for pre-knowledge in an item-level analysis ( O R = 1.88 and O R = 1.62 ). Metacognitive-last support did not differ from generic AI agent support. Because all participants in both scaffolding conditions received the same scaffold intensity, sequencing rather than intensity accounts for the difference in effectiveness. These findings demonstrate how the pedagogical use of generative-AI support can enhance learning and establish orchestration as an instructional design parameter for AI-enabled scaffolding: when support is delivered is as important as what is delivered. For theory, our results extend scaffolding theory to orchestrated multi-agent learning environments by establishing delivery order as a moderator of scaffold effectiveness: identical scaffolds produce different outcomes depending on when they engage learners. An exploratory analysis further suggests that metacognitive-first orchestration may shift learner engagement from task completion toward knowledge construction, a pattern warranting replication in future research. For practice, we translate these results into implementable orchestration rules that can guide the design and evaluation of educational AI systems during problem-solving tasks in higher education.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.compedu.2026.105802",
+  "paper_id": "b6e1a0ce120f",
+  "discovered_at": "2026-12-07T07:10:23.270374+00:00",
+  "updated_at": "2026-12-07T07:10:43.402467+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

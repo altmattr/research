@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2107280670",
+  "openalex_id": "W2107280670",
+  "title": "Monadic combinators for \"Putback\" style bidirectional programming",
+  "authors": [
+    "Hugo Pacheco",
+    "Zhenjiang Hu",
+    "Sebastian Fischer"
+  ],
+  "year": 2014,
+  "published_date": "2014-01-11",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "venue_id": "S7407087554",
+  "doi": "10.1145/2543728.2543737",
+  "url": "https://doi.org/10.1145/2543728.2543737",
+  "pdf_url": "https://repositorio.inesctec.pt/server/api/core/bitstreams/e4e55b15-6565-4ccf-86db-08bafb73f906/content",
+  "source_urls": [
+    "https://repositorio.inesctec.pt/server/api/core/bitstreams/e4e55b15-6565-4ccf-86db-08bafb73f906/content",
+    "http://repositorio.inesctec.pt/handle/123456789/6878"
+  ],
+  "abstract": "Bidirectional transformations, in particular lenses, are programs with a forward get transformation and a backward putback transformation that keep source and view data types synchronized. Several bidirectional programming languages exist to aid programmers in writing a (sort of) forward transformation, and deriving a backward transformation for free. However, the maintainability offered by such languages comes at the cost of expressiveness and (more importantly) predictability because the ambiguity of synchronization \"handled by the putback transformation\" is solved by default strategies over which programmers have little control. In this paper, we argue that controlling such ambiguity is essential for bidirectional transformations and propose a novel language in which programmers write a (sort of) putback transformation, and get the unique get transformation for free. Like traditional bidirectional languages, our put-oriented language allows reasoning about the correctness of defined transformations from the properties of their building blocks. But it allows programmers to describe the behavior of a bidirectional transformation much more precisely, while retaining the maintainability of writing a single program. We demonstrate the practical power of the new approach through a series of examples, ranging from simple ones that illustrate traditional lenses to complex ones for which our putback-based approach is central to specifying nontrivial update strategies.",
+  "is_oa": true,
+  "key": "doi:10.1145/2543728.2543737",
+  "paper_id": "9470697a6572",
+  "discovered_at": "2026-12-07T23:20:35.483352+00:00"
+}

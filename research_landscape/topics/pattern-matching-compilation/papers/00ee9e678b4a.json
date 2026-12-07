@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W2995917016",
+  "openalex_id": "W2995917016",
+  "title": "POPLMark reloaded: Mechanizing proofs by logical relations",
+  "authors": [
+    "Andreas M. Abel",
+    "Guillaume Allais",
+    "Aliya Hameer",
+    "Brigitte Pientka",
+    "Alberto Momigliano",
+    "Steven Schäfer",
+    "Kathrin Stark"
+  ],
+  "year": 2019,
+  "published_date": "2019-12-10",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796819000170",
+  "url": "https://doi.org/10.1017/s0956796819000170",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BA79B0865D855971F54D69A159905A62/S0956796819000170a.pdf/div-class-title-poplmark-reloaded-mechanizing-proofs-by-logical-relations-div.pdf",
+  "source_urls": [
+    "http://hdl.handle.net/2434/695543",
+    "http://hdl.handle.net/2066/213879",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BA79B0865D855971F54D69A159905A62/S0956796819000170a.pdf/div-class-title-poplmark-reloaded-mechanizing-proofs-by-logical-relations-div.pdf",
+    "https://doi.org/10.1017/s0956796819000170"
+  ],
+  "abstract": "We propose a new collection of benchmark problems in mechanizing the metatheory of programming languages, in order to compare and push the state of the art of proof assistants. In particular, we focus on proofs using logical relations (LRs) and propose establishing strong normalization of a simply typed calculus with a proof by Kripke-style LRs as a benchmark. We give a modern view of this well-understood problem by formulating our LR on well-typed terms. Using this case study, we share some of the lessons learned tackling this problem in different dependently typed proof environments. In particular, we consider the mechanization in Beluga, a proof environment that supports higher-order abstract syntax encodings and contrast it to the development and strategies used in general-purpose proof assistants such as Coq and Agda. The goal of this paper is to engage the community in discussions on what support in proof environments is needed to truly bring mechanized metatheory to the masses and engage said community in the crafting of future benchmarks.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796819000170",
+  "paper_id": "00ee9e678b4a",
+  "discovered_at": "2026-12-07T23:20:35.476858+00:00"
+}

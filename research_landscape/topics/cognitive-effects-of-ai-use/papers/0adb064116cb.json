@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W7223125024",
+  "openalex_id": "W7223125024",
+  "title": "Leveraging GenAI models for curriculum analytics: A human-centred approach for curriculum mapping in higher education",
+  "authors": [
+    "Vimukthini Jayalath",
+    "Abhinava Barthakur",
+    "Shane Dawson",
+    "Joanne Tingey",
+    "Lin Crase",
+    "Vitomir Kovanović"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-21",
+  "venue": "Computers and Education Artificial Intelligence",
+  "doi": "10.1016/j.caeai.2026.100689",
+  "url": "https://doi.org/10.1016/j.caeai.2026.100689",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001517/pdf",
+  "source_urls": [
+    "https://doaj.org/article/8abd7b6e9298404e809c6e83714ed470",
+    "https://www.sciencedirect.com/science/article/pii/S2666920X26001517/pdf",
+    "https://doi.org/10.1016/j.caeai.2026.100689"
+  ],
+  "abstract": "Curriculum Analytics (CA) applies data-driven methods to improve curriculum design, quality assurance, and alignment with workforce needs. A key component of CA is mapping, professional skills to the assessments in a program of study as part of professional accreditation. Traditional approaches to curriculum mapping are labour-intensive, time-consuming, and prone to biases. While machine learning models, such as BERT have been shown to mitigate some constraints, they still face significant challenges, including neglecting varying associations across skills, dependence on extensive training data, and failure to capture the contextual nuances in the curriculum. Generative AI (GenAI) offers a promising alternative to mitigate some of the existing issues. Moving beyond binary mapping and utilising extensive training data, this study evaluates various prompting methods with GPT-based models to generate skill mappings guided by Messick's framework for assessing the validity of mappings. The skill mappings produced by the model are then compared with expert-created mappings and evaluated based on how well the reasoning behind the mappings can be validated, ensuring both accuracy and interpretability. The results show that GenAI models achieved reliable results for explicit and high-frequency skills and less so for implicit skills and still requires expert oversight paving the way for potential for broader applications in educational quality assurance.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.caeai.2026.100689",
+  "paper_id": "0adb064116cb",
+  "discovered_at": "2026-12-07T07:10:23.277567+00:00",
+  "updated_at": "2026-12-07T07:29:53.335344+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

@@ -18,6 +18,13 @@
   "key": "doi:10.1017/s0956796819000182",
   "paper_id": "52e8d95e7223",
   "discovered_at": "2026-12-07T01:41:12.525133+00:00",
-  "updated_at": "2026-12-07T01:41:12.525140+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:02.156316+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://research.chalmers.se/en/publication/515222",
+    "http://resolver.tudelft.nl/uuid:ec7aa5db-57b1-44af-853c-aa6cd171f86e",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F13CECDAB2B6200135D45452CA44A8B3/S0956796819000182a.pdf/div-class-title-elaborating-dependent-co-pattern-matching-no-pattern-left-behind-div.pdf",
+    "https://doi.org/10.1017/s0956796819000182"
+  ],
+  "venue_id": "S12266929"
 }

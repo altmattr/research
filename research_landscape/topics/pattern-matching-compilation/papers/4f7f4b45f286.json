@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4253835178",
+  "openalex_id": "W4253835178",
+  "title": "Semantics-based program verifiers for all languages",
+  "authors": [
+    "Andrei R Stefanescu",
+    "Daejun Park",
+    "Shijiao Yuwen",
+    "Yilong Li",
+    "Grigore Roşu"
+  ],
+  "year": 2016,
+  "published_date": "2016-10-19",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/3022671.2984027",
+  "url": "https://doi.org/10.1145/3022671.2984027",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=2984027&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=2984027&type=pdf",
+    "https://doi.org/10.1145/3022671.2984027"
+  ],
+  "abstract": "We present a language-independent verification framework that can be instantiated with an operational semantics to automatically generate a program verifier. The framework treats both the operational semantics and the program correctness specifications as reachability rules between matching logic patterns, and uses the sound and relatively complete reachability logic proof system to prove the specifications using the semantics. We instantiate the framework with the semantics of one academic language, KernelC, as well as with three recent semantics of real-world languages, C, Java, and JavaScript, developed independently of our verification infrastructure. We evaluate our approach empirically and show that the generated program verifiers can check automatically the full functional correctness of challenging heap-manipulating programs implementing operations on list and tree data structures, like AVL trees. This is the first approach that can turn the operational semantics of real-world languages into correct-by-construction automatic verifiers.",
+  "is_oa": true,
+  "key": "doi:10.1145/3022671.2984027",
+  "paper_id": "4f7f4b45f286",
+  "discovered_at": "2026-12-07T23:20:35.429046+00:00"
+}

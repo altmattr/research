@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2137783828",
+  "openalex_id": "W2137783828",
+  "title": "A compilation method for ML-style polymorphic record calculi",
+  "authors": [
+    "Atsushi Ohori"
+  ],
+  "year": 1992,
+  "published_date": "1992-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/143165.143200",
+  "url": "https://doi.org/10.1145/143165.143200",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/143165.143200",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/143165.143200",
+    "https://doi.org/10.1145/143165.143200"
+  ],
+  "abstract": "Polymorphic record calculi have recently attracted much attention as a typed foundation for object-oriented programming. This is based on the fact that a function that selects a field l of a record can be given a polymorphic type that enables it to be applied to various records containing a field l. Recent studies have established techniques to develop an ML-style type inference algorithm for such a polymorphic type system. There seems to be, however, no established method to compile an ML-style polymorphic record calculus into efficient code. The purpose of this paper is to present one such method. We define a polymorphic record calculus as an extension of Damas and Miler's proof system for ML. For this calculus, we define an implementation calculus where records are represented as arrays of (references to) values and field selection is performed by direct indexing. To represent polymorphic field selection, the implementation calculus contains an abstraction mechanism over indexes. We then develop an algorithm to translate the polymorphic record calculus into the implementation calculus by refining a type inference algorithm; it simultaneously computes a principal type scheme in the polymorphic record calculus and a correct implementation term in the implementation calculus. The type inference is shown to be sound and complete in the sense of Damas-Milner's algorithm for ML. Moreover, the polymorphic type system is shown to be sound with respect to an operational semantics of the translated terms in the implementation calculus.",
+  "is_oa": true,
+  "key": "doi:10.1145/143165.143200",
+  "paper_id": "4450e42a4eb5",
+  "discovered_at": "2026-12-07T23:20:35.488123+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W1839175409",
+  "openalex_id": "W1839175409",
+  "title": "Derivation of Efficient Logic Programs by Specialization and Reduction of Nondeterminism",
+  "authors": [
+    "Alberto Pettorossi",
+    "Maurizio Proietti",
+    "Sophie Renault"
+  ],
+  "year": 2005,
+  "published_date": "2005-06-01",
+  "venue": "LISP and Symbolic Computation",
+  "venue_id": "S4210228303",
+  "doi": "10.1007/s10990-005-7008-3",
+  "url": "https://doi.org/10.1007/s10990-005-7008-3",
+  "pdf_url": "https://arxiv.org/pdf/cs/0311044",
+  "source_urls": [
+    "https://arxiv.org/pdf/cs/0311044",
+    "http://arxiv.org/abs/cs/0311044",
+    "http://hdl.handle.net/10068/312258",
+    "http://hdl.handle.net/2108/32838"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1007/s10990-005-7008-3",
+  "paper_id": "f5eb22330341",
+  "discovered_at": "2026-12-07T23:20:35.447693+00:00"
+}

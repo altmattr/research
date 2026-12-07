@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4236082668",
+  "openalex_id": "W4236082668",
+  "title": "PhD abstracts",
+  "authors": [
+    "Graham Hutton"
+  ],
+  "year": 2015,
+  "published_date": "2015-12-10",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796815000283",
+  "url": "https://doi.org/10.1017/s0956796815000283",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26EDA64896CD456D3BA13F03298E248A/S0956796815000283a.pdf/div-class-title-phd-abstracts-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26EDA64896CD456D3BA13F03298E248A/S0956796815000283a.pdf/div-class-title-phd-abstracts-div.pdf",
+    "https://doi.org/10.1017/s0956796815000283"
+  ],
+  "abstract": "Many students complete PhDs in functional programming each year. As a service to the community, the Journal of Functional Programming publishes the abstracts from PhD dissertations completed during the previous year.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796815000283",
+  "paper_id": "cbdb3fd2dd66",
+  "discovered_at": "2026-12-07T23:20:35.485578+00:00"
+}

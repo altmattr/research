@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W7236313134",
+  "openalex_id": "W7236313134",
+  "title": "A scoping review of behaviour change techniques in higher education feedback literacy interventions",
+  "authors": [
+    "Laura K. Hughes",
+    "Elizabeth Seabrook",
+    "Tegan Little",
+    "Joanna Tai",
+    "Phillip Dawson",
+    "Jaclyn Broadbent"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-18",
+  "venue": "Assessment & Evaluation in Higher Education",
+  "doi": "10.1080/02602938.2026.2755354",
+  "url": "https://doi.org/10.1080/02602938.2026.2755354",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2026.2755354?needAccess=true",
+  "source_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2026.2755354?needAccess=true",
+    "https://doi.org/10.1080/02602938.2026.2755354"
+  ],
+  "abstract": "There are longstanding problems with feedback in higher education, including students not seeking, understanding and using feedback information. Feedback literacy addresses these problems by positioning the student as playing an active role in feedback processes. A key part of this shift is a focus from what students think about feedback to the feedback behaviours they do. While many studies have reported on interventions to improve feedback literacy, there is a lack of focus on students’ feedback behaviours and, importantly, a comprehensive understanding of what techniques may contribute to improvements in students’ feedback literacy. In this scoping review, a health behaviour change framework was applied to identify behaviour change techniques (BCTs) and targeted feedback behaviours in order to unpack the design dimensions of student feedback literacy interventions. Across 47 reported studies, the most common BCTs identified were behavioural practice/rehearsal, followed by instruction on how to perform the behaviour. Feedback literacy behaviours were often broadly defined. Goal setting, problem solving, and rewards were seldom used techniques, whilst seeking feedback and managing emotions were infrequent behaviour targets. Opportunities to expand the designs of student feedback literacy interventions are identified, focusing on what has so far been under-reported within the literature.",
+  "is_oa": true,
+  "key": "doi:10.1080/02602938.2026.2755354",
+  "paper_id": "73f10181f572",
+  "discovered_at": "2026-12-07T07:10:23.271205+00:00",
+  "updated_at": "2026-12-07T07:28:27.697679+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2023675244",
+  "openalex_id": "W2023675244",
+  "title": "An Alternative to the Use of Patterns in String Processing",
+  "authors": [
+    "Ralph E. Griswold",
+    "David R. Hanson"
+  ],
+  "year": 1980,
+  "published_date": "1980-04-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/357094.357096",
+  "url": "https://doi.org/10.1145/357094.357096",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/357094.357096",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/357094.357096",
+    "https://doi.org/10.1145/357094.357096"
+  ],
+  "abstract": "SNOBOL4 is best known for its string processing facilities, which are based on patterns as data objects. Despite the demonstrated success of patterns, there are many shortcomings associated with their use. The concept of patterns in SNOBOL4 is examined and problem areas are discussed. An alternative method for high-level string processing is described. This method, implemented in the programming language Icon, employs generators, which are capable of producing alternative values. Generators, coupled with a goal-driven method of expression evaluation, provide the string processing facilities of SNOBOL4 without the disadvantages associated with patterns. Comparisons between SNOBOL4 and Icon are included and the broader implications of the new approach are discussed.",
+  "is_oa": true,
+  "key": "doi:10.1145/357094.357096",
+  "paper_id": "cf4562d51ec3",
+  "discovered_at": "2026-12-07T23:20:35.500873+00:00"
+}

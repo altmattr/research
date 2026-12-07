@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W1987077206",
+  "openalex_id": "W1987077206",
+  "title": "Construction of a peephole optimizer",
+  "authors": [
+    "David Alex Lamb"
+  ],
+  "year": 1981,
+  "published_date": "1981-06-01",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.4380110608",
+  "url": "https://doi.org/10.1002/spe.4380110608",
+  "pdf_url": "https://figshare.com/articles/journal_contribution/Construction_of_a_peephole_optimiser/6604439",
+  "source_urls": [
+    "https://figshare.com/articles/journal_contribution/Construction_of_a_peephole_optimiser/6604439",
+    "https://figshare.com/articles/Construction_of_a_peephole_optimiser/6604439",
+    "http://repository.cmu.edu/compsci/2483",
+    "https://doi.org/10.1184/r1/6604439",
+    "https://doi.org/10.1184/r1/6604439.v1"
+  ],
+  "abstract": "The design and construction of a peephole optimizer is described. The optimizer consists of a database of patterns, a translator that translates the patterns into an implementation language, and a pattern‐matcher skeleton into which the generated pattern code is inserted. it is argued that this three‐part split is a good way to approach the construction of certain kinds of programs.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.4380110608",
+  "paper_id": "ae72530d959c",
+  "discovered_at": "2026-12-07T23:20:35.514554+00:00"
+}

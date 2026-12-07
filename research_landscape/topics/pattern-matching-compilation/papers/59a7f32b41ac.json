@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2072162091",
+  "openalex_id": "W2072162091",
+  "title": "Type-based analysis of uncaught exceptions",
+  "authors": [
+    "Xavier Leroy",
+    "François Pessaux"
+  ],
+  "year": 2000,
+  "published_date": "2000-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/349214.349230",
+  "url": "https://doi.org/10.1145/349214.349230",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/349214.349230",
+  "source_urls": [
+    "https://inria.hal.science/inria-00073144/file/RR-3541.pdf",
+    "https://inria.hal.science/inria-00073144",
+    "http://hdl.handle.net/10068/39994",
+    "https://inria.hal.science/hal-01499948",
+    "https://dl.acm.org/doi/pdf/10.1145/349214.349230",
+    "https://doi.org/10.1145/349214.349230"
+  ],
+  "abstract": "This article presents a program analysis to estimate uncaught exceptions in ML programs. This analysis relies on unification-based type inference in a nonstandard type system, using rows to approximate both the flow of escaping exceptions (a la effect systems) and the flow of result values (a la control-flow analyses). The resulting analysis is efficient and precise; in particular, arguments carried by exceptions are accurately handled.",
+  "is_oa": true,
+  "key": "doi:10.1145/349214.349230",
+  "paper_id": "59a7f32b41ac",
+  "discovered_at": "2026-12-07T23:20:35.477590+00:00"
+}

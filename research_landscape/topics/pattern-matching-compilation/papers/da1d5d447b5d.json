@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2046645050",
+  "openalex_id": "W2046645050",
+  "title": "Revisiting catamorphisms over datatypes with embedded functions (or, programs from outer space)",
+  "authors": [
+    "Leonidas Fegaras",
+    "Tim Sheard"
+  ],
+  "year": 1996,
+  "published_date": "1996-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/237721.237792",
+  "url": "https://doi.org/10.1145/237721.237792",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/237721.237792",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/237721.237792",
+    "https://doi.org/10.1145/237721.237792"
+  ],
+  "abstract": "We revisit the work of Paterson and of Meijer & Hutton, which describes how to construct catamorphisms for recursive datatype definitions that embed contravariant occurrences of the type being defined. Their construction requires, for each catamorphism, the definition of an anamorphism that has an inverse-like relationship to that catamorphism. We present an alternative construction, which replaces the stringent requirement that an inverse anamorphism be defined for each catamorphism with a more lenient restriction. The resulting construction has a more efficient implementation than that of Paterson, Meijer, and Hutton and the relevant restriction can be enforced by a Hindley-Milner type inference algorithm. We provide numerous examples illustrating our method.",
+  "is_oa": true,
+  "key": "doi:10.1145/237721.237792",
+  "paper_id": "da1d5d447b5d",
+  "discovered_at": "2026-12-07T23:20:35.485787+00:00"
+}

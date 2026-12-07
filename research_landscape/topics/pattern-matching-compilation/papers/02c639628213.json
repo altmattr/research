@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2075994573",
+  "openalex_id": "W2075994573",
+  "title": "CDuce: an XML-centric general-purpose language",
+  "authors": [
+    "Véronique Benzaken",
+    "Giuseppe Castagna",
+    "Alain Frisch"
+  ],
+  "year": 2003,
+  "published_date": "2003-08-25",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/944705.944711",
+  "url": "https://doi.org/10.1145/944705.944711",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "We present the functional language CDuce, discuss some design issues, and show its adequacy for working with XML documents. Distinctive features of CDuce are a powerful pattern matching, first class functions, overloaded functions, a very rich type system (arrows, sequences, pairs, records, intersections, unions, differences), precise type inference for patterns and error localization, and a natural interpretation of types as sets of values. We also outline some important implementation issues; in particular, a dispatch algorithm that demonstrates how static type information can be used to obtain very efficient compilation schemas..",
+  "is_oa": false,
+  "key": "doi:10.1145/944705.944711",
+  "paper_id": "02c639628213",
+  "discovered_at": "2026-12-07T23:20:35.487466+00:00"
+}

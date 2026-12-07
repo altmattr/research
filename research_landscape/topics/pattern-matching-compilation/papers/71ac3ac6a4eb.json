@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W1971941065",
+  "openalex_id": "W1971941065",
+  "title": "Unification factoring for efficient execution of logic programs",
+  "authors": [
+    "S. Dawson",
+    "C. R. Ramakrishnan",
+    "I. V. Ramakrishnan",
+    "Konstantinos Sagonas",
+    "Steven Skiena",
+    "Theresa M. Swift",
+    "David Scott Warren"
+  ],
+  "year": 1995,
+  "published_date": "1995-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/199448.199509",
+  "url": "https://doi.org/10.1145/199448.199509",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/199448.199509",
+  "source_urls": [
+    "http://doi.org/10.1145/199448.199509",
+    "https://dl.acm.org/doi/pdf/10.1145/199448.199509",
+    "https://doi.org/10.1145/199448.199509"
+  ],
+  "abstract": "The efficiency of resolution-based logic programming languages, such as Prolog, depends critically on selecting and executing sets of applicable clause heads to resolve against subgoals. Traditional approaches to this problem have focused on using indexing to determine the smallest possible applicable set. Despite their usefulness, these approaches ignore the non-determinism inherent in many programming languages to the extent that they do not attempt to optimize execution after the applicable set theory has been determined. Unification factoring seeks to rectify this omission by regarding the indexing and unification phases of clause resolution as a single process. This paper formalizes that process through the construction of factoring automata. A polynomial-time algorithm is given for constructing optimal factoring automata which preserve the clause selection strategy of Prolog. More generally, when the clause selection strategy is not fixed, constructing such an optimal automaton is shown to be NP-complete, solving an open trie minimization problem. Unification factoring is implemented through a source code transformation that preserves the full semantics of Prolog. This transformation is specified in the paper, and using it, several well-known programs show performance improvements of up to 100% across three different systems. A prototype of unification factoring is available by anonymous ftp.",
+  "is_oa": true,
+  "key": "doi:10.1145/199448.199509",
+  "paper_id": "71ac3ac6a4eb",
+  "discovered_at": "2026-12-07T23:20:35.441551+00:00"
+}

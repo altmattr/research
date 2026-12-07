@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2080931699",
+  "openalex_id": "W2080931699",
+  "title": "PiDuce — A project for experimenting Web services technologies",
+  "authors": [
+    "Samuele Carpineti",
+    "Cosimo Laneve",
+    "Luca Padovani"
+  ],
+  "year": 2009,
+  "published_date": "2009-03-30",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2009.03.002",
+  "url": "https://doi.org/10.1016/j.scico.2009.03.002",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642309000495/pdf",
+  "source_urls": [
+    "https://iris.unito.it/bitstream/2318/102407/2/piduce_4aperto_435572.pdf",
+    "http://hdl.handle.net/2318/102407",
+    "http://hdl.handle.net/11585/84926",
+    "https://hdl.handle.net/11581/467942",
+    "https://www.sciencedirect.com/science/article/pii/S0167642309000495/pdf",
+    "https://doi.org/10.1016/j.scico.2009.03.002"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2009.03.002",
+  "paper_id": "c183c6d337a0",
+  "discovered_at": "2026-12-07T23:20:35.421151+00:00"
+}

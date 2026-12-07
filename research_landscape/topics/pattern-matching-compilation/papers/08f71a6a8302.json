@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4391363405",
+  "openalex_id": "W4391363405",
+  "title": "Knuth–Morris–Pratt illustrated",
+  "authors": [
+    "Cameron Moy"
+  ],
+  "year": 2024,
+  "published_date": "2024-01-30",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796824000017",
+  "url": "https://doi.org/10.1017/s0956796824000017",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8EFA77D663D585B68630E372BCE1EBA4/S0956796824000017a.pdf/div-class-title-knuth-morris-pratt-illustrated-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8EFA77D663D585B68630E372BCE1EBA4/S0956796824000017a.pdf/div-class-title-knuth-morris-pratt-illustrated-div.pdf",
+    "https://doi.org/10.1017/s0956796824000017"
+  ],
+  "abstract": "The Knuth–Morris–Pratt (KMP) algorithm for string search is notoriously difficult to understand. Lost in a sea of index arithmetic, most explanations of KMP obscure its essence. This paper constructs KMP incrementally, using pictures to illustrate each step. The end result is easier to comprehend. Additionally, the derivation uses only elementary functional programming techniques.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796824000017",
+  "paper_id": "08f71a6a8302",
+  "discovered_at": "2026-12-07T23:20:35.400714+00:00"
+}

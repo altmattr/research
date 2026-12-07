@@ -1,0 +1,34 @@
+{
+  "source": "openalex",
+  "source_id": "W4297927502",
+  "openalex_id": "W4297927502",
+  "title": "Omnisemantics: Smooth Handling of Nondeterminism",
+  "authors": [
+    "Arthur Charguéraud",
+    "Adam J. Chlipala",
+    "Andres Erbsen",
+    "Samuel Gruetter"
+  ],
+  "year": 2023,
+  "published_date": "2023-03-08",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/3579834",
+  "url": "https://doi.org/10.1145/3579834",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3579834",
+  "source_urls": [
+    "https://dspace.mit.edu/bitstream/1721.1/147829/1/3579834.pdf",
+    "https://hal.inria.fr/hal-03255472v2/file/omnisemantics.pdf",
+    "https://inria.hal.science/hal-03255472/document",
+    "https://hdl.handle.net/1721.1/147829",
+    "https://hal.inria.fr/hal-03255472",
+    "https://inria.hal.science/hal-03255472",
+    "https://dl.acm.org/doi/pdf/10.1145/3579834",
+    "https://doi.org/10.1145/3579834"
+  ],
+  "abstract": "This article gives an in-depth presentation of the omni-big-step and omni-small-step styles of semantic judgments. These styles describe operational semantics by relating starting states to sets of outcomes rather than to individual outcomes. A single derivation of these semantics for a particular starting state and program describes all possible nondeterministic executions (hence the name omni), whereas in traditional small-step and big-step semantics, each derivation only talks about one single execution. This restructuring allows for straightforward modeling of both nondeterminism and undefined behavior as commonly encountered in sequential functional and imperative programs. Specifically, omnisemantics inherently assert safety (i.e., they guarantee that none of the execution branches gets stuck), while traditional semantics need either a separate judgment or additional error markers to specify safety in the presence of nondeterminism. Omnisemantics can be understood as an inductively defined weakest-precondition semantics (or more generally, predicate-transformer semantics) that does not involve invariants for loops and recursion but instead uses unrolling rules like in traditional small-step and big-step semantics. Omnisemantics were previously described in association with several projects, but we believe the technique has been underappreciated and deserves a well-motivated, extensive, and pedagogical presentation of its benefits. We also explore several novel aspects associated with these semantics, in particular, their use in type-safety proofs for lambda calculi, partial-correctness reasoning, and forward proofs of compiler correctness for terminating but potentially nondeterministic programs being compiled to nondeterministic target languages. All results in this article are formalized in Coq.",
+  "is_oa": true,
+  "key": "doi:10.1145/3579834",
+  "paper_id": "135818e38a5a",
+  "discovered_at": "2026-12-07T23:20:35.425270+00:00"
+}

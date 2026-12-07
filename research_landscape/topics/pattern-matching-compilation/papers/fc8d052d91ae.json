@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2059183703",
+  "openalex_id": "W2059183703",
+  "title": "Efficient tree pattern matching (extended abstract): an aid to code generation",
+  "authors": [
+    "Alfred V. Aho",
+    "Mahadevan Ganapathi"
+  ],
+  "year": 1985,
+  "published_date": "1985-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/318593.318663",
+  "url": "https://doi.org/10.1145/318593.318663",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/318593.318663",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/318593.318663",
+    "https://doi.org/10.1145/318593.318663"
+  ],
+  "abstract": "We show that tree pattern matching has significant advantages in the specification and implementation of efficient code generators. We present a top-down tree-matching algorithm that is particularly well suited to code generation applications. Finally, we present a new back-end language that incorporates tree pattern matching with dynamic programming into a uniform framework for the specification and implementation of efficient code generators.",
+  "is_oa": true,
+  "key": "doi:10.1145/318593.318663",
+  "paper_id": "fc8d052d91ae",
+  "discovered_at": "2026-12-07T23:20:35.398410+00:00",
+  "arxiv_id": ""
+}

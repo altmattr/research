@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1977285665",
+  "openalex_id": "W1977285665",
+  "title": "An automatically generated, realistic compiler for imperative programming language",
+  "authors": [
+    "Uwe F. Pleban",
+    "P. Lee"
+  ],
+  "year": 1988,
+  "published_date": "1988-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/960116.54012",
+  "url": "https://doi.org/10.1145/960116.54012",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/960116.54012",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/960116.54012",
+    "https://doi.org/10.1145/960116.54012"
+  ],
+  "abstract": "We describe the automatic generation of a complete, realistic compiler from formal specifications of the syntax and semantics of Sol/C, a nontrivial imperative language “sort of like C.” The compiler exhibits a three pass structure, is efficient, and produces object programs whose performance characteristics compare favorably with those produced by commercially available compilers. To our knowledge, this is the first time that this has been accomplished.",
+  "is_oa": true,
+  "key": "doi:10.1145/960116.54012",
+  "paper_id": "98d78a89264b",
+  "discovered_at": "2026-12-07T23:20:35.406673+00:00"
+}

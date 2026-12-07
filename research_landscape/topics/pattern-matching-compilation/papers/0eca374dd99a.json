@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2002866920",
+  "openalex_id": "W2002866920",
+  "title": "A practical subtyping system for Erlang",
+  "authors": [
+    "Simon Marlow",
+    "Philip L. Wadler"
+  ],
+  "year": 1997,
+  "published_date": "1997-08-01",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/258948.258962",
+  "url": "https://doi.org/10.1145/258948.258962",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258948.258962",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/258948.258962",
+    "https://doi.org/10.1145/258948.258962"
+  ],
+  "abstract": "We present a type system for the programming language Erlang. The type system supports subtyping and declaration-free recursive types, using subtyping constraints. Our system is similar to one explored by Aiken and Wimmers, though it sacrifices expressive power in favour of simplicity. We cover our techniques for type inference, type simplification, and checking when an inferred type conforms to a user-supplied type signature, and report on early experience with our prototype.",
+  "is_oa": true,
+  "key": "doi:10.1145/258948.258962",
+  "paper_id": "0eca374dd99a",
+  "discovered_at": "2026-12-07T23:20:35.358919+00:00",
+  "arxiv_id": ""
+}

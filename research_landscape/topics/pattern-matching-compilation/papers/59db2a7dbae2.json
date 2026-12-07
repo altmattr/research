@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2166215254",
+  "openalex_id": "W2166215254",
+  "title": "Transformation of structure-shy programs with application to XPath queries and strategic functions",
+  "authors": [
+    "Alcino Cunha",
+    "Joost Visser"
+  ],
+  "year": 2010,
+  "published_date": "2010-01-18",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2010.01.003",
+  "url": "https://doi.org/10.1016/j.scico.2010.01.003",
+  "pdf_url": "",
+  "source_urls": [
+    "https://repositorium.uminho.pt/bitstreams/3e6a1caf-7829-4bdb-876b-5c0c0779c175/download",
+    "http://hdl.handle.net/1822/14886",
+    "http://repositorio.inesctec.pt/handle/123456789/2823",
+    "https://doi.org/10.1016/j.scico.2010.01.003"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2010.01.003",
+  "paper_id": "59db2a7dbae2",
+  "discovered_at": "2026-12-07T23:20:35.464588+00:00"
+}

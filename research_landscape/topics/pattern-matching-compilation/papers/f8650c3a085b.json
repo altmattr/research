@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2018009728",
+  "openalex_id": "W2018009728",
+  "title": "Silver: An extensible attribute grammar system",
+  "authors": [
+    "Eric Van Wyk",
+    "Derek Bodin",
+    "Jimin Gao A",
+    "Lijesh Krishnan"
+  ],
+  "year": 2009,
+  "published_date": "2009-07-31",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2009.07.004",
+  "url": "https://doi.org/10.1016/j.scico.2009.07.004",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167642309001099/pdf",
+  "source_urls": [
+    "http://hdl.handle.net/11299/217315",
+    "http://hdl.handle.net/11299/217420",
+    "https://www.sciencedirect.com/science/article/pii/S0167642309001099/pdf",
+    "https://doi.org/10.1016/j.scico.2009.07.004"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2009.07.004",
+  "paper_id": "f8650c3a085b",
+  "discovered_at": "2026-12-07T23:20:35.489652+00:00"
+}

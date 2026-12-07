@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W3008102594",
+  "openalex_id": "W3008102594",
+  "title": "Automatic generation of high-performance quantized machine learning kernels",
+  "authors": [
+    "Meghan Cowan",
+    "Thierry Moreau",
+    "Tianqi Chen",
+    "James Bornholt",
+    "Luís Ceze"
+  ],
+  "year": 2020,
+  "published_date": "2020-02-22",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1145/3368826.3377912",
+  "url": "https://doi.org/10.1145/3368826.3377912",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3368826.3377912",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3368826.3377912",
+    "https://doi.org/10.1145/3368826.3377912"
+  ],
+  "abstract": "Quantization optimizes machine learning inference for resource constrained environments by reducing the precision of its computation. In the extreme, even single-bit computations can produce acceptable results at dramatically lower cost. But this ultra-low-precision quantization is difficult to exploit because extracting optimal performance requires hand-tuning both high-level scheduling decisions and low-level implementations. As a result, practitioners settle for a few predefined quantized kernels, sacrificing optimality and restricting their ability to adapt to new hardware. This paper presents a new automated approach to implementing quantized inference for machine learning models. We integrate the choice of how to lay out quantized values into the scheduling phase of a machine learning compiler, allowing it to be optimized in concert with tiling and parallelization decisions. After scheduling, we use program synthesis to automatically generate efficient low-level operator implementations for the desired precision and data layout. We scale up synthesis using a novel reduction sketch that exploits the structure of matrix multiplication. On a ResNet18 model, our generated code outperforms an optimized floating-point baseline by up to 3.9×, and a state-of-the-art quantized implementation by up to 16.6×.",
+  "is_oa": true,
+  "key": "doi:10.1145/3368826.3377912",
+  "paper_id": "395937ad7d33",
+  "discovered_at": "2026-12-07T23:20:35.413243+00:00"
+}

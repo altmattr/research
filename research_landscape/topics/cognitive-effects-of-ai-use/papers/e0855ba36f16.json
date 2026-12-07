@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W7225879749",
+  "openalex_id": "W7225879749",
+  "title": "The use of generative AI for multimodal learning, teaching and assessment in higher education: A scoping review",
+  "authors": [
+    "Tünde Varga‐Atkins",
+    "Samuel S. Saunders",
+    "Na Li",
+    "Run Wen",
+    "Sue Beckingham",
+    "Nataša Lacković"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-12",
+  "venue": "Innovations in Education and Teaching International",
+  "doi": "10.1080/14703297.2026.2763524",
+  "url": "https://doi.org/10.1080/14703297.2026.2763524",
+  "pdf_url": "",
+  "source_urls": [
+    "https://shura.shu.ac.uk/38249/"
+  ],
+  "abstract": "Generative Artificial Intelligence (GenAI) presents opportunities for multimodal learning, but this remains under-explored. This scoping review identifies trends across 19 multinational and multidisciplinary peer-reviewed empirical studies. Findings reveal that image-based modalities dominate multimodal GenAI applications in teaching/learning, while assessment examples are scarce. Studies also focus either on the technicality or the pedagogy in multimodal learning designs. Application within pedagogic contexts remains under-evaluated. Challenges related to ethics, technological sustainability, and inclusivity also persist.",
+  "is_oa": false,
+  "key": "doi:10.1080/14703297.2026.2763524",
+  "paper_id": "e0855ba36f16",
+  "discovered_at": "2026-12-07T07:10:23.272789+00:00",
+  "updated_at": "2026-12-07T07:29:32.013510+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

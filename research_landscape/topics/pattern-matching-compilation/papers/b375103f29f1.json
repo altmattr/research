@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4251483536",
+  "openalex_id": "W4251483536",
+  "title": "Lambda-splitting: a higher-order approach to cross-module optimizations",
+  "authors": [
+    "Matthias Blume",
+    "Andrew W. Appel"
+  ],
+  "year": 1997,
+  "published_date": "1997-08-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/258949.258960",
+  "url": "https://doi.org/10.1145/258949.258960",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258949.258960",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/258949.258960",
+    "https://doi.org/10.1145/258949.258960"
+  ],
+  "abstract": "We describe an algorithm for automatic inline expansion across module boundaries that works in the presence of higher-order functions and free variables; it rearranges bindings and scopes as necessary to move nonexpansive code from one module to another. We describe---and implement---the algorithm as transformations on λ-calculus. Our inliner interacts well with separate compilation and is efficient, robust, and practical enough for everyday use in the SML/NJ compiler. Inlining improves performance by 4--8% on existing code, and makes it possible to use much more data abstraction by consistently eliminating penalties for modularity.",
+  "is_oa": true,
+  "key": "doi:10.1145/258949.258960",
+  "paper_id": "b375103f29f1",
+  "discovered_at": "2026-12-07T23:20:35.427596+00:00"
+}

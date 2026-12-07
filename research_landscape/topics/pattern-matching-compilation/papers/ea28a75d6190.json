@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W3047604212",
+  "openalex_id": "W3047604212",
+  "title": "A dependently typed calculus with pattern matching and erasure inference",
+  "authors": [
+    "Matúš Tejiščák"
+  ],
+  "year": 2020,
+  "published_date": "2020-08-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3408973",
+  "url": "https://doi.org/10.1145/3408973",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3408973",
+  "source_urls": [
+    "https://doi.org/10.1145/3408973",
+    "https://dl.acm.org/doi/pdf/10.1145/3408973"
+  ],
+  "abstract": "Some parts of dependently typed programs constitute evidence of their type-correctness and, once checked, are unnecessary for execution. These parts can easily become asymptotically larger than the remaining runtime-useful computation, which can cause normally linear-time programs run in exponential time, or worse. We should not make programs run slower by just describing them more precisely. Current dependently typed systems do not erase such computation satisfactorily. By modelling erasure indirectly through type universes or irrelevance, they impose the limitations of these means to erasure. Some useless computation then cannot be erased and idiomatic programs remain asymptotically sub-optimal. In this paper, we explain why we need erasure, that it is different from other concepts like irrelevance, and propose a dependently typed calculus with pattern matching with erasure annotations to model it. We show that erasure in well-typed programs is sound in that it commutes with reduction. Assuming the Church-Rosser property, erasure furthermore preserves convertibility in general. We also give an erasure inference algorithm for erasure-unannotated or partially annotated programs and prove it sound, complete, and optimal with respect to the typing rules of the calculus. Finally, we show that this erasure method is effective in that it can not only recover the expected asymptotic complexity in compiled programs at run time, but it can also shorten compilation times.",
+  "is_oa": true,
+  "key": "doi:10.1145/3408973",
+  "paper_id": "ea28a75d6190",
+  "discovered_at": "2026-12-07T23:20:35.487247+00:00"
+}

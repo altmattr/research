@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import json
 import sys
 import tempfile
 import unittest
@@ -8,47 +7,50 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import llm  # noqa: E402
+import common  # noqa: E402
+import discover  # noqa: E402
+import openalex  # noqa: E402
 import review  # noqa: E402
-import screen  # noqa: E402
+import sources  # noqa: E402
+import summarise  # noqa: E402
+import todo  # noqa: E402
+from build import inventory_row, narrative_section, publish_pdf, sort_inventory_rows  # noqa: E402
 from common import (  # noqa: E402
+    build_fields,
     build_filters,
     canonical_key,
-    enqueue,
-    extract_json_object,
+    derive_decision,
     head_tail_text,
     load_global_config,
     load_papers,
     load_review_record,
     load_topic,
     paper_id,
+    paper_status,
     render_markdown,
-    review_path,
     save_paper,
-    save_queue,
-    stable_id,
-    write_review_record,
+    text_path,
+    topic_indexes,
+    venue_shortener,
 )
-from providers import venue_matches  # noqa: E402
-from review import build_payload, validate_review  # noqa: E402
-from screen import build_screen_payload, validate_screen  # noqa: E402
-from build import (  # noqa: E402
-    enrich_tasks,
-    inventory_row,
-    narrative_section,
-    project_review_path,
-    publish_pdf,
-    rejected_row,
-    sort_inventory_rows,
-    specific_guidance_context,
-    valid_pdf,
-)
-from serve import resolve_site_dir  # noqa: E402
-from summarise import accepted_records  # noqa: E402
-from todo import grouped_open_tasks  # noqa: E402
+
+SITE_CFG = {
+    "site": {"contact_email": ""},
+    "review": {"max_papers_per_run": 10, "min_abstract_chars": 20, "max_abstract_chars": 1000},
+    "discovery": {"timeout_seconds": 1, "retries": 0, "max_results_per_term": 200},
+    "narrative": {"max_papers": 30},
+}
+
+
+def status(decision="", stage="full_text", needs_source=False):
+    review = {"decision": decision, "stage": stage} if decision else None
+    return {"review": review, "decision": decision, "pending": decision not in common.FINAL_DECISIONS,
+            "needs_text": needs_source, "needs_source": needs_source}
 
 
 class CoreTests(unittest.TestCase):
@@ -59,567 +61,518 @@ class CoreTests(unittest.TestCase):
         key = canonical_key({"title": "A Study: Of Things!", "year": 2025})
         self.assertEqual(key, "title:a study of things|year:2025")
 
-    def test_extract_json_object_from_fence_and_prose(self) -> None:
-        text = 'Here you go:\n```json\n{"filters": [{"id": "x", "answer": "yes"}], "fields": {}}\n```\nDone.'
-        data = extract_json_object(text)
-        self.assertEqual(data["filters"][0]["answer"], "yes")
-
-    def test_resolve_site_dir_relative_and_absolute(self) -> None:
+    def test_is_pdf_rejects_html_saved_as_pdf(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            relative = resolve_site_dir({"site": {"output_dir": "public"}}, root)
-            self.assertEqual(relative, root / "public")
-            absolute = resolve_site_dir({"site": {"output_dir": "/tmp/example"}}, root)
-            self.assertEqual(absolute, Path("/tmp/example"))
-
-    def test_valid_pdf_rejects_html_saved_as_pdf(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            html = root / "bad.pdf"
+            html = Path(tmp) / "bad.pdf"
             html.write_text("<html>not a pdf</html>", encoding="utf-8")
-            pdf = root / "good.pdf"
+            pdf = Path(tmp) / "good.pdf"
             pdf.write_bytes(b"%PDF-1.7\nfake pdf body\n")
-            self.assertFalse(valid_pdf(html))
-            self.assertTrue(valid_pdf(pdf))
+            self.assertFalse(sources.is_pdf(html))
+            self.assertTrue(sources.is_pdf(pdf))
 
-    def test_publish_pdf_copies_valid_cache_file(self) -> None:
+    def test_publish_pdf_hard_links_library_then_cache(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             topic_dir = root / "topic"
-            cache = topic_dir / "cache"
-            cache.mkdir(parents=True)
-            paper = {"key": "paper-key", "pdf_url": "https://example.test/paper.pdf"}
-            filename = f"{stable_id(paper['key'], length=16)}.pdf"
-            (cache / filename).write_bytes(b"%PDF-1.7\nfake pdf body\n")
+            (topic_dir / "cache").mkdir(parents=True)
+            library = root / "library"
+            library.mkdir()
+            paper = {"key": "paper-key"}
             output_dir = root / "site"
             output_dir.mkdir()
-
-            url = publish_pdf("topic-id", topic_dir, paper, output_dir)
-
-            self.assertEqual(url, f"pdfs/topic-id/{filename}")
-            self.assertTrue((output_dir / url).exists())
-
-    def test_enrich_tasks_uses_local_then_external_pdf(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            topic_dir = root / "topic"
-            cache = topic_dir / "cache"
-            cache.mkdir(parents=True)
-            output_dir = root / "site"
-            output_dir.mkdir()
-            local_paper = {"key": "local-key", "pdf_url": "https://example.test/local.pdf"}
-            filename = f"{stable_id(local_paper['key'], length=16)}.pdf"
-            (cache / filename).write_bytes(b"%PDF-1.7\nfake pdf body\n")
-            external_paper = {"key": "external-key", "pdf_url": "https://example.test/external.pdf"}
-            url_paper = {"key": "url-key", "url": "https://example.test/article"}
-            doi_paper = {"key": "doi-key", "doi": "10.1234/example"}
-            papers = {
-                "local-key": {
-                    "title": "Local paper",
-                    "paper": local_paper,
-                    "topic_dir": topic_dir,
-                    "topic_id": "topic-id",
-                },
-                "external-key": {
-                    "title": "External paper",
-                    "paper": external_paper,
-                    "topic_dir": topic_dir,
-                    "topic_id": "topic-id",
-                },
-                "url-key": {
-                    "title": "URL paper",
-                    "paper": url_paper,
-                    "topic_dir": topic_dir,
-                    "topic_id": "topic-id",
-                },
-                "doi-key": {
-                    "title": "DOI paper",
-                    "paper": doi_paper,
-                    "topic_dir": topic_dir,
-                    "topic_id": "topic-id",
-                },
-            }
-            tasks = [
-                {"id": "a", "kind": "review_uncertain", "paper": "local-key", "topic": "topic-id"},
-                {"id": "b", "kind": "missing_source", "paper": "external-key", "topic": "topic-id"},
-                {"id": "c", "kind": "review_uncertain", "paper": "url-key", "topic": "topic-id"},
-                {"id": "d", "kind": "review_uncertain", "paper": "doi-key", "topic": "topic-id"},
-            ]
-
-            enriched = enrich_tasks(tasks, {"topic-id": {"title": "Topic"}}, papers, output_dir)
-
-            self.assertEqual(enriched[0]["paper_pdf_url"], f"pdfs/topic-id/{filename}")
-            self.assertEqual(enriched[0]["paper_source_url"], "")
-            self.assertEqual(enriched[1]["paper_pdf_url"], "https://example.test/external.pdf")
-            self.assertEqual(enriched[1]["paper_source_url"], "")
-            self.assertEqual(enriched[2]["paper_pdf_url"], "")
-            self.assertEqual(enriched[2]["paper_source_url"], "https://example.test/article")
-            self.assertEqual(enriched[3]["paper_pdf_url"], "")
-            self.assertEqual(enriched[3]["paper_source_url"], "https://doi.org/10.1234/example")
-
-    def test_rejected_row_builds_one_line_filter_summary(self) -> None:
-        paper = {
-            "title": "Example paper",
-            "review": {
-                "stage": "full_text",
-                "filters": [
-                    {"id": "topic_match", "question": "Topic?", "answer": "yes"},
-                    {"id": "ai_exposure", "question": "AI exposure?", "answer": "no", "rationale": "No learner AI use."},
-                    {"id": "data_available", "question": "Data?", "answer": "no", "rationale": "No statement."},
-                ],
-            },
-        }
-
-        row = rejected_row(paper, review_file="topics/example/reviews/abc123.md")
-
-        self.assertEqual(row["failed_summary"], "2 failed: AI exposure, Data available")
-        self.assertEqual([item["label"] for item in row["failed"]], ["AI exposure", "Data available"])
-        self.assertEqual(row["review_file"], "topics/example/reviews/abc123.md")
+            cached = common.cached_pdf_path(topic_dir, paper)
+            cached.write_bytes(b"%PDF-1.7\ncache copy\n")
+            with patch.object(common, "LIBRARY", library):
+                url = publish_pdf("topic-id", topic_dir, paper, output_dir)
+                self.assertEqual(url, f"pdfs/topic-id/{paper_id(paper)}.pdf")
+                self.assertTrue((output_dir / url).samefile(cached))
+                (library / f"{paper_id(paper)}.pdf").write_bytes(b"%PDF-1.7\nlibrary copy\n")
+                url = publish_pdf("topic-id", topic_dir, paper, output_dir)
+                self.assertTrue((output_dir / url).samefile(library / f"{paper_id(paper)}.pdf"))
 
     def test_inventory_row_status_and_date_fallback(self) -> None:
-        paper = {
-            "title": "Older paper",
-            "year": 1990,
-            "venue": "Journal of Functional Programming",
-            "url": "https://example.test/older",
-        }
-        accepted = inventory_row(paper, {"decision": "accepted_for_human_review", "stage": "full_text"}, None)
-        self.assertEqual(accepted["date"], "1990")
-        self.assertEqual(accepted["sort_date"], "1990-01-01")
-        self.assertEqual(accepted["status"], "Accepted")
-        self.assertEqual(accepted["status_class"], "accepted")
-
-        awaiting = inventory_row(paper, None, {"action": "review", "reason": "new"})
-        self.assertEqual(awaiting["status"], "Awaiting review")
-        needs_source = inventory_row(paper, None, {"action": "fetch_source", "reason": "needs_source"})
-        self.assertEqual(needs_source["status"], "Needs source")
-        failed = inventory_row(paper, None, {"action": "review", "reason": "error"})
-        self.assertEqual(failed["status"], "Error")
-        discovered = inventory_row(paper, None, None)
-        self.assertEqual(discovered["status"], "Discovered")
-        rejected = inventory_row(paper, {"decision": "desk_rejected", "stage": "abstract"}, None)
-        self.assertEqual(rejected["status"], "Desk rejected (abstract)")
+        short = venue_shortener([{"name": "Journal of Functional Programming", "short": "JFP", "openalex_ids": ["S1"]}])
+        paper = {"title": "Older paper", "year": 1990, "venue": "Journal of Functional Programming", "url": "https://x.test/1"}
+        accepted = inventory_row(paper, status("accepted_for_human_review"), short)
+        self.assertEqual((accepted["date"], accepted["sort_date"]), ("1990", "1990-01-01"))
+        self.assertEqual((accepted["status"], accepted["status_class"]), ("Accepted", "accepted"))
+        self.assertEqual(accepted["venue"], "JFP")
+        self.assertEqual(inventory_row(paper, status(), short)["status"], "Awaiting review")
+        self.assertEqual(inventory_row(paper, status(needs_source=True), short)["status"], "Needs source")
+        self.assertEqual(inventory_row(paper, status("screen_passed", "abstract"), short)["status"], "Screen passed")
+        self.assertEqual(inventory_row(paper, status("desk_rejected", "abstract"), short)["status"], "Desk rejected (abstract)")
 
     def test_inventory_rows_sort_by_date_with_missing_dates_last(self) -> None:
-        rows = [
-            inventory_row({"title": "Older", "published_date": "1990-01-01"}, None, None),
-            inventory_row({"title": "Newest", "published_date": "2024-06-01"}, None, None),
-            inventory_row({"title": "Undated"}, None, None),
-        ]
+        short = venue_shortener([])
+        rows = [inventory_row(p, status(), short) for p in (
+            {"title": "Older", "published_date": "1990-01-01"}, {"title": "Newest", "published_date": "2024-06-01"}, {"title": "Undated"})]
         self.assertEqual([row["title"] for row in sort_inventory_rows(rows)], ["Newest", "Older", "Undated"])
 
-    def test_project_review_path_uses_topic_relative_review_file(self) -> None:
-        self.assertEqual(
-            project_review_path("example", {"review_file": "reviews/abc123.md"}),
-            "topics/example/reviews/abc123.md",
-        )
-        self.assertEqual(project_review_path("example", {}), "")
+    def test_venue_short_names_by_id_name_or_bracket(self) -> None:
+        short = venue_shortener([{"name": "International Conference on Functional Programming", "short": "ICFP", "openalex_ids": ["S42"]}])
+        self.assertEqual(short("Whatever OpenAlex calls it", "S42"), "ICFP")
+        self.assertEqual(short("International Conference on Functional Programming"), "ICFP")
+        self.assertEqual(short("ACM SIGPLAN Workshop on ML (ML)"), "ML")
+        self.assertEqual(short("Some Journal"), "Some Journal")
 
-    def test_load_topic_maps_legacy_important_questions(self) -> None:
+    def test_load_topic_reads_guidance_markdown(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             topic_dir = Path(tmp)
-            (topic_dir / "topic.yaml").write_text(
-                "id: legacy\nimportant_questions:\n  - Keep this\n",
-                encoding="utf-8",
-            )
-            topic = load_topic(topic_dir)
-            self.assertEqual(topic["specific_guidance"], ["Keep this"])
+            (topic_dir / "topic.yaml").write_text("id: g\ntitle: G\n", encoding="utf-8")
+            self.assertEqual(load_topic(topic_dir)["guidance"], "")
+            (topic_dir / "guidance.md").write_text("- Markdown guidance\n", encoding="utf-8")
+            self.assertEqual(load_topic(topic_dir)["guidance"], "- Markdown guidance")
 
-    def test_load_topic_reads_guidance_markdown_and_overrides_yaml(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            topic_dir = Path(tmp)
-            (topic_dir / "topic.yaml").write_text(
-                "id: guidance-topic\ntitle: Guidance topic\nspecific_guidance:\n  - YAML guidance\n",
-                encoding="utf-8",
-            )
-            (topic_dir / "guidance.md").write_text(
-                "# Guidance\n\n- Markdown guidance",
-                encoding="utf-8",
-            )
-            topic = load_topic(topic_dir)
-            self.assertEqual(topic["specific_guidance"], "# Guidance\n\n- Markdown guidance")
-
-    def test_load_topic_empty_guidance_falls_back_to_yaml(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            topic_dir = Path(tmp)
-            (topic_dir / "topic.yaml").write_text(
-                "id: guidance-topic\ntitle: Guidance topic\nspecific_guidance:\n  - YAML guidance\n",
-                encoding="utf-8",
-            )
-            (topic_dir / "guidance.md").write_text("  \n", encoding="utf-8")
-            topic = load_topic(topic_dir)
-            self.assertEqual(topic["specific_guidance"], ["YAML guidance"])
-
-    def test_specific_guidance_supports_list_string_and_override(self) -> None:
-        listed = specific_guidance_context({"specific_guidance": ["One", "Two"]}, {})
-        self.assertEqual(listed["specific_guidance_items"], ["One", "Two"])
-        prose = specific_guidance_context({"specific_guidance": "**Bold** guidance"}, {})
-        self.assertIn("Bold", str(prose["specific_guidance_html"]))
-        self.assertEqual(prose["specific_guidance_items"], [])
-        overridden = specific_guidance_context(
-            {"specific_guidance": ["Ignored"]},
-            {"specific_guidance": {"override": "Human replacement"}},
-        )
-        self.assertIn("Human replacement", str(overridden["specific_guidance_override"]))
-        self.assertEqual(overridden["specific_guidance_items"], ["Ignored"])
-
-    def test_grouped_open_tasks_groups_and_counts(self) -> None:
-        tasks = [
-            {"id": "b", "kind": "missing_source", "created_at": "2"},
-            {"id": "a", "kind": "config", "created_at": "1"},
-            {"id": "c", "kind": "missing_source", "created_at": "3"},
-        ]
-        groups = grouped_open_tasks(tasks)
-        self.assertEqual([group["kind"] for group in groups], ["config", "missing_source"])
-        self.assertEqual(groups[1]["count"], 2)
-        self.assertEqual([task["id"] for task in groups[1]["tasks"]], ["b", "c"])
-
-    def test_venue_matching_aliases(self) -> None:
-        self.assertTrue(venue_matches("Computers and Education", ["Computers & Education"]))
-        self.assertTrue(venue_matches("SIGCSE TS", ["SIGCSE Technical Symposium"]))
-        self.assertTrue(venue_matches("POPL", ["Symposium on Principles of Programming Languages"]))
-        self.assertFalse(venue_matches("Some Other Journal", ["Computers & Education"]))
-
-    def test_education_topic_retains_moved_global_filters(self) -> None:
+    def test_real_topics_load_with_venue_ids(self) -> None:
         global_cfg = load_global_config()
-        global_ids = [str(item.get("id")) for item in global_cfg.get("filters", []) or []]
-        self.assertNotIn("sufficient_data", global_ids)
-        self.assertNotIn("data_available", global_ids)
-
         education = load_topic(ROOT / "topics" / "cognitive-effects-of-ai-use")
         education_ids = [item["id"] for item in build_filters(education, global_cfg)]
         self.assertEqual(education_ids.count("sufficient_data"), 1)
-        self.assertEqual(education_ids.count("data_available"), 1)
-
-        pattern_matching = load_topic(ROOT / "topics" / "pattern-matching-compilation")
-        pattern_ids = [item["id"] for item in build_filters(pattern_matching, global_cfg)]
-        self.assertNotIn("sufficient_data", pattern_ids)
-        self.assertNotIn("data_available", pattern_ids)
-        self.assertEqual(pattern_matching["year_from"], 1960)
-        self.assertTrue(all(isinstance(venue, str) for venue in pattern_matching["preferred_venues"]))
+        pattern = load_topic(ROOT / "topics" / "pattern-matching-compilation")
+        self.assertNotIn("sufficient_data", [item["id"] for item in build_filters(pattern, global_cfg)])
+        self.assertEqual(pattern["year_from"], 1960)
+        for topic in (education, pattern):
+            for venue in topic["preferred_venues"]:
+                self.assertTrue(venue["name"])
+                self.assertIsInstance(venue["openalex_ids"], list)
+        self.assertTrue(openalex.venue_ids(pattern))
 
     def test_head_tail_text_preserves_both_ends(self) -> None:
-        text = "START" + ("x" * 1000) + "END"
-        result = head_tail_text(text, 200)
-        self.assertTrue(result.startswith("START"))
-        self.assertTrue(result.endswith("END"))
+        result = head_tail_text("START" + ("x" * 1000) + "END", 200)
+        self.assertTrue(result.startswith("START") and result.endswith("END"))
         self.assertIn("middle omitted", result)
-        self.assertLess(len(result), len(text))
 
-    def test_render_markdown_strips_html_comments(self) -> None:
-        rendered = render_markdown("<!-- generated note -->\n\nVisible text")
-        self.assertNotIn("generated note", rendered)
-        self.assertIn("Visible text", rendered)
+    def test_render_markdown(self) -> None:
+        rendered = render_markdown("<!-- note -->\n\n- **One**\n- Two")
+        self.assertNotIn("note", rendered)
+        self.assertIn("<li><strong>One</strong></li>", rendered)
 
-    def test_render_markdown_renders_bullet_lists(self) -> None:
-        rendered = render_markdown("- One\n- Two")
-        self.assertIn("<li>One</li>", rendered)
-        self.assertIn("<li>Two</li>", rendered)
-        self.assertNotIn("- One", rendered)
+    def test_derive_decision_rules(self) -> None:
+        self.assertEqual(derive_decision("full_text", {"a": {"answer": "yes"}, "b": {"answer": "no"}}), "desk_rejected")
+        self.assertEqual(derive_decision("full_text", {"a": {"answer": "uncertain"}}), "accepted_for_human_review")
+        self.assertEqual(derive_decision("abstract", {"a": {"answer": "no"}}), "desk_rejected")
+        self.assertEqual(derive_decision("abstract", {"a": {"answer": "uncertain"}}), "screen_passed")
 
-    def test_review_file_preserves_human_text_and_records_model(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            topic_dir = Path(tmp)
-            paper = {"key": "paper-1", "title": "A paper", "year": 2025}
-            save_paper(topic_dir, paper)
-            review = {
-                "decision": "accepted_for_human_review",
-                "stage": "full_text",
-                "confidence": "high",
-                "summary": "Auto summary.",
-                "filters": [{"id": "fit", "question": "Fits?", "answer": "yes", "rationale": ""}],
-                "fields": {"study_type": "survey"},
-                "reviewed_at": "2026-01-01T00:00:00+00:00",
-            }
-            path = write_review_record(topic_dir, paper, review, model="model-one")
-            text = path.read_text(encoding="utf-8")
-            self.assertIn("# Auto Review", text)
-            self.assertIn("# Human Review", text)
-            self.assertIn("model-one", text)
+    def test_topic_fields_extend_global_core(self) -> None:
+        global_cfg = load_global_config()
+        pattern = load_topic(ROOT / "topics" / "pattern-matching-compilation")
+        cognitive = load_topic(ROOT / "topics" / "cognitive-effects-of-ai-use")
+        pattern_ids = [item["id"] for item in build_fields(pattern, global_cfg)]
+        self.assertIn("research_question", pattern_ids)
+        self.assertIn("languages", pattern_ids)
+        self.assertNotIn("sample_size", pattern_ids)
+        self.assertIn("sample_size", [item["id"] for item in build_fields(cognitive, global_cfg)])
+        self.assertEqual([i["id"] for i in topic_indexes(pattern)], ["patterns", "schemes"])
+        self.assertEqual(topic_indexes(cognitive), [])
 
-            path.write_text(text.replace("<!-- Freeform notes.", "Human take.\n\n<!-- Freeform notes."), encoding="utf-8")
-            write_review_record(topic_dir, paper, {**review, "summary": "New auto."}, model="model-two")
-            loaded = load_review_record(topic_dir, paper)
-            self.assertEqual(loaded["human"], "Human take.")
-            self.assertEqual(loaded["summary"], "New auto.")
-            self.assertEqual(loaded["model"], "model-two")
+    def test_instruction_files_exist(self) -> None:
+        self.assertTrue(review.INSTRUCTIONS.exists())
+        self.assertTrue(summarise.INSTRUCTIONS.exists())
 
-            records = accepted_records(topic_dir, 10)
-            self.assertEqual(records[0]["summary"], "Human take.")
-            self.assertEqual(records[0]["auto_summary"], "New auto.")
-            self.assertEqual(records[0]["review_source"], "human")
-            self.assertEqual(records[0]["filters"][0]["id"], "fit")
-            self.assertEqual(records[0]["fields"], {"study_type": "survey"})
 
-    def test_validate_review_rejects_on_any_no(self) -> None:
-        filters = [
-            {"id": "a", "question": "A?"},
-            {"id": "b", "question": "B?"},
-        ]
-        fields = [{"id": "summary", "label": "Summary"}]
-        raw = {
-            "filters": [
-                {"id": "a", "answer": "yes", "rationale": "ok"},
-                {"id": "b", "answer": "no", "rationale": "fails"},
-            ],
-            "fields": {"summary": "text"},
-            "confidence": "high",
-        }
-        result = validate_review(raw, filters, fields)
-        self.assertEqual(result["decision"], "desk_rejected")
-        self.assertEqual(result["failed_filters"], ["b"])
+ABSTRACT_REVIEW = """---
+schema_version: 3
+paper_id: {pid}
+stage: abstract
+model: test-model
+reviewed_at: 2026-12-07
+filters:
+  fit: {{answer: {answer}, rationale: Because.}}
+---
 
-    def test_validate_review_uncertain_is_accepted_but_flagged(self) -> None:
-        filters = [{"id": "a", "question": "A?"}]
-        fields = [{"id": "summary", "label": "Summary"}]
-        raw = {"filters": [{"id": "a", "answer": "uncertain"}], "fields": {}, "confidence": "low"}
-        result = validate_review(raw, filters, fields)
-        self.assertEqual(result["decision"], "accepted_for_human_review")
-        self.assertEqual(result["uncertain_filters"], ["a"])
+# Human Review
 
-    def test_validate_screen_rejects_on_any_no(self) -> None:
-        filters = [
-            {"id": "a", "question": "A?"},
-            {"id": "b", "question": "B?"},
-        ]
-        raw = {
-            "filters": [
-                {"id": "a", "answer": "yes", "rationale": "ok"},
-                {"id": "b", "answer": "no", "rationale": "explicit mismatch"},
-            ],
-            "confidence": "high",
-        }
-        result = validate_screen(raw, filters)
-        self.assertEqual(result["decision"], "desk_rejected")
-        self.assertEqual(result["failed_filters"], ["b"])
-        self.assertEqual(result["stage"], "abstract")
+<!-- notes -->
+"""
 
-    def test_validate_screen_uncertain_passes(self) -> None:
-        filters = [{"id": "a", "question": "A?"}]
-        raw = {"filters": [{"id": "a", "answer": "uncertain"}], "confidence": "low"}
-        result = validate_screen(raw, filters)
-        self.assertEqual(result["decision"], "passed")
-        self.assertEqual(result["failed_filters"], [])
+FULL_REVIEW = """---
+schema_version: 3
+paper_id: {pid}
+stage: full_text
+model: test-model
+reviewed_at: 2026-12-07
+confidence: {confidence}
+filters:
+  fit: {{answer: {answer}, rationale: Because.}}
+fields:
+  study_type: experiment
+indexes:
+  patterns: {{nested: covered}}
+new_index_keys:
+  patterns:
+    nested: Constructor patterns inside constructor patterns.
+---
 
-    def test_build_screen_payload_uses_abstract_and_no_fields(self) -> None:
-        payload = build_screen_payload(
-            {"id": "t", "title": "Topic"},
-            {"filters": [{"id": "fit", "question": "Fits {{topic}}?", "instruction": ""}]},
-            {"title": "Paper", "abstract": "Abstract text"},
-            "Abstract text",
+# Summary
+
+A paper.
+
+# Review
+
+Weak design, big claims.
+
+# Human Review
+
+{human}
+"""
+
+
+class ReviewSyncTests(unittest.TestCase):
+    """worklist -> agent writes review file -> sync, with no network or model."""
+
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.topic_dir = Path(self.tmp.name) / "topic"
+        self.topic_dir.mkdir()
+        (self.topic_dir / "topic.yaml").write_text(
+            "id: loop-topic\ntitle: Loop topic\n"
+            "indexes:\n  - id: patterns\n    question: Which patterns?\n    values: [covered, mentioned]\n",
+            encoding="utf-8",
         )
-        self.assertEqual(payload["stage"], "abstract_screen")
-        self.assertEqual(payload["filters"][0]["question"], "Fits Topic?")
-        self.assertNotIn("fields", payload)
-        self.assertEqual(payload["paper"]["abstract"], "Abstract text")
+        self.paper = {"key": "paper-1", "title": "A paper", "year": 2024, "abstract": "x" * 300}
+        save_paper(self.topic_dir, self.paper)
+        self.pid = paper_id(self.paper)
+        (self.topic_dir / "reviews").mkdir()
+        self.site_cfg = {k: dict(v) for k, v in SITE_CFG.items()}
+        self.global_cfg = {
+            "filters": [{"id": "fit", "question": "Fits?", "instruction": ""}],
+            "fields": [{"id": "study_type", "label": "Study type", "instruction": ""}],
+        }
+        self.output: list = []
+        self.patches = [patch("builtins.print", side_effect=lambda *a, **k: self.output.append(" ".join(map(str, a))))]
+        for item in self.patches:
+            item.start()
 
-    def test_build_review_payload_excludes_abstract(self) -> None:
-        payload = build_payload(
-            {"id": "t", "title": "Topic"},
-            {"filters": [], "fields": []},
-            {"title": "Paper", "abstract": "Do not send this abstract"},
-            "Full text content",
-            1000,
+    def tearDown(self) -> None:
+        for item in reversed(self.patches):
+            item.stop()
+        self.tmp.cleanup()
+
+    def args(self, **overrides) -> SimpleNamespace:
+        return SimpleNamespace(**{"limit": None, "paper": None, "full_text": False, "dry_run": False, **overrides})
+
+    def worklist(self, fetch=None) -> dict:
+        with patch.object(review, "fetch_text", side_effect=fetch or AssertionError("must not fetch")):
+            return review.worklist_topic(self.topic_dir, self.site_cfg, self.global_cfg, self.args())
+
+    def sync(self) -> dict:
+        return review.sync_topic(self.topic_dir, self.site_cfg, self.global_cfg, self.args())
+
+    def write(self, template: str, **values) -> None:
+        values.setdefault("human", "<!-- notes -->")
+        values.setdefault("confidence", "high")
+        (self.topic_dir / "reviews" / f"{self.pid}.md").write_text(template.format(pid=self.pid, **values), encoding="utf-8")
+
+    def cache_text(self) -> None:
+        path = text_path(self.topic_dir, self.paper)
+        path.parent.mkdir(exist_ok=True)
+        path.write_text("full text " * 300, encoding="utf-8")
+
+    def state(self) -> dict:
+        return paper_status(self.topic_dir, self.paper, self.site_cfg)
+
+    def test_worklist_screens_abstract_inline_without_fetching(self) -> None:
+        counts = self.worklist()
+        self.assertEqual(counts["screen"], 1)
+        text = "\n".join(self.output)
+        self.assertIn("x" * 50, text)
+        self.assertIn("fit: Fits?", text)
+        self.assertIn("Index `patterns`", text)
+
+    def test_missing_full_text_never_falls_back_to_abstract(self) -> None:
+        self.paper["abstract"] = "short"
+        save_paper(self.topic_dir, self.paper)
+        self.assertTrue(self.state()["needs_text"])
+        counts = self.worklist(fetch=lambda *a: False)
+        self.assertEqual(counts["missing"], 1)
+        self.assertIn("[needs source]", "\n".join(self.output))
+
+    def test_abstract_rejection_ends_pending(self) -> None:
+        self.write(ABSTRACT_REVIEW, answer="'no'")
+        self.assertEqual(self.sync()["rejected"], 1)
+        self.assertFalse(self.state()["pending"])
+        self.assertEqual(load_review_record(self.topic_dir, self.paper)["decision"], "desk_rejected")
+
+    def test_screen_pass_then_full_text_review_and_index(self) -> None:
+        self.write(ABSTRACT_REVIEW, answer="uncertain")
+        self.assertEqual(self.sync()["screen_passed"], 1)
+        self.assertTrue(self.state()["needs_text"])
+
+        self.output.clear()
+        counts = self.worklist(fetch=lambda *a: (self.cache_text(), True)[1])
+        self.assertEqual(counts["full_text"], 1)
+        self.assertIn(f"cache/{self.pid}.txt", "\n".join(self.output))
+        self.assertFalse(self.state()["needs_source"])
+
+        self.write(FULL_REVIEW, answer="'yes'", human="My own note.")
+        self.assertEqual(self.sync()["accepted"], 1)
+        self.assertFalse(self.state()["pending"])
+        record = load_review_record(self.topic_dir, self.paper)
+        self.assertEqual(record["decision"], "accepted_for_human_review")
+        self.assertEqual(record["summary"], "A paper.")
+        self.assertEqual(record["review"], "Weak design, big claims.")
+        self.assertEqual(record["fields"]["study_type"], "experiment")
+        self.assertEqual(record["human"], "My own note.")
+        index = yaml.safe_load((self.topic_dir / "patterns.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(index["nested"]["papers"][self.pid]["value"], "covered")
+        self.assertIn("Constructor patterns", index["nested"]["description"])
+
+        records = summarise.accepted_records(self.topic_dir, 10)
+        self.assertEqual(records[0]["summary"], "My own note.")
+        self.assertEqual(records[0]["review_source"], "human")
+
+    def test_rejected_review_drops_out_of_index_but_keeps_vocabulary(self) -> None:
+        self.write(FULL_REVIEW, answer="'yes'")
+        self.sync()
+        self.write(FULL_REVIEW, answer="'no'")
+        self.sync()
+        index = yaml.safe_load((self.topic_dir / "patterns.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(index["nested"]["papers"], {})
+        self.assertTrue(index["nested"]["description"])
+
+    def test_problems_are_reported_and_paper_stays_pending(self) -> None:
+        self.write(FULL_REVIEW, answer="maybe")
+        path = self.topic_dir / "reviews" / f"{self.pid}.md"
+        path.write_text(path.read_text().replace("  study_type: experiment\n", ""), encoding="utf-8")
+        counts = self.sync()
+        self.assertEqual((counts["invalid"], counts["errors"]), (1, 1))
+        text = "\n".join(self.output)
+        self.assertIn("answer must be yes, no or uncertain", text)
+        self.assertIn("field study_type is missing", text)
+        self.assertTrue(self.state()["pending"])
+
+    def test_unknown_index_key_needs_description(self) -> None:
+        self.write(FULL_REVIEW.replace("new_index_keys:\n  patterns:\n    nested: Constructor patterns inside constructor patterns.\n", ""), answer="'yes'")
+        self.assertEqual(self.sync()["invalid"], 1)
+        self.assertIn("unknown key", "\n".join(self.output))
+
+
+class DiscoveryTests(unittest.TestCase):
+    def test_search_filters_by_venue_ids_and_pages_with_cursor(self) -> None:
+        topic = {"search_terms": ["a", "b"], "year_from": 1990, "year_to": None,
+                 "preferred_venues": [{"name": "V", "openalex_ids": ["S1", "S2"]}]}
+        work = lambda n: {"id": f"https://openalex.org/W{n}", "title": f"Paper {n}", "doi": f"https://doi.org/10.1/{n}"}  # noqa: E731
+        pages = {"*": ([work(1), work(2)], "c2"), "c2": ([work(3)], None)}
+        calls = []
+
+        def fake(url, params, timeout, retries):
+            calls.append(params)
+            results, cursor = pages[params["cursor"]]
+            return {"results": results, "meta": {"next_cursor": cursor}}
+
+        with patch.object(openalex, "http_json", side_effect=fake):
+            found = openalex.search(topic, {"max_results_per_term": 200}, "person@place.com")
+        self.assertEqual(sorted(p["openalex_id"] for p in found), ["W1", "W2", "W3"])
+        self.assertIn("primary_location.source.id:S1|S2", calls[0]["filter"])
+        self.assertIn("from_publication_date:1990-01-01", calls[0]["filter"])
+        self.assertEqual(calls[0]["mailto"], "person@place.com")
+        self.assertEqual(len(calls), 4)  # two pages for each of two terms
+
+    def test_discover_adds_new_and_fills_missing_fields(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            topic_dir = Path(tmp)
+            (topic_dir / "topic.yaml").write_text("id: d\ntitle: D\nsearch_terms: [x]\n", encoding="utf-8")
+            old = {"key": "doi:10.1/1", "doi": "10.1/1", "title": "Old", "abstract": "", "discovered_at": "2026-01-01"}
+            save_paper(topic_dir, old)
+            found = [{"doi": "10.1/1", "title": "Old", "abstract": "Now with an abstract", "venue_id": "S9"},
+                     {"doi": "10.1/2", "title": "New"}]
+            with patch.object(openalex, "search", return_value=found):
+                result = discover.discover_topic(topic_dir, SITE_CFG)
+            self.assertEqual((result["added"], result["updated"]), (1, 1))
+            papers = {p["doi"]: p for p in load_papers(topic_dir)}
+            self.assertEqual(papers["10.1/1"]["abstract"], "Now with an abstract")
+            self.assertEqual(papers["10.1/1"]["discovered_at"], "2026-01-01")
+            self.assertEqual(papers["10.1/1"]["venue_id"], "S9")
+            self.assertIn("10.1/2", papers)
+
+    def test_api_key_sent_as_header_from_env_or_file(self) -> None:
+        response = SimpleNamespace(status_code=200, ok=True, headers={}, json=lambda: {})
+        with tempfile.TemporaryDirectory() as tmp:
+            key_file = Path(tmp) / "openalex-key"
+            with patch.object(openalex, "KEY_FILE", key_file), patch.dict("os.environ", {}, clear=True), \
+                    patch("requests.get", return_value=response) as get:
+                openalex.http_json("https://x", {})
+                self.assertNotIn("Authorization", get.call_args.kwargs["headers"])
+                key_file.write_text("file-key\n", encoding="utf-8")
+                openalex.http_json("https://x", {})
+                self.assertEqual(get.call_args.kwargs["headers"]["Authorization"], "Bearer file-key")
+                with patch.dict("os.environ", {"OPENALEX_API_KEY": "env-key"}):
+                    openalex.http_json("https://x", {})
+                self.assertEqual(get.call_args.kwargs["headers"]["Authorization"], "Bearer env-key")
+                self.assertNotIn("api_key", get.call_args.kwargs["params"])
+
+    def test_daily_budget_is_not_retried(self) -> None:
+        response = SimpleNamespace(status_code=429, headers={}, ok=False,
+                                   json=lambda: {"reason": "daily_budget", "message": "come back tomorrow"})
+        with patch("requests.get", return_value=response) as get:
+            with self.assertRaises(openalex.OpenAlexError):
+                openalex.http_json("https://x", {}, 1, 3)
+        self.assertEqual(get.call_count, 1)
+
+
+class SourcesTests(unittest.TestCase):
+    def test_openalex_locations_prefer_repositories(self) -> None:
+        work = {
+            "locations": [
+                {"is_oa": True, "pdf_url": "https://dl.acm.org/doi/pdf/1", "landing_page_url": "https://doi.org/1", "source": {"type": "journal"}},
+                {"is_oa": True, "pdf_url": "https://arxiv.org/pdf/2401.1", "landing_page_url": "https://arxiv.org/abs/2401.1", "source": {"type": "repository"}},
+                {"is_oa": False, "pdf_url": None, "landing_page_url": "https://paywalled.example/1", "source": {"type": "journal"}},
+            ]
+        }
+        self.assertEqual(
+            openalex.locations(work),
+            ["https://arxiv.org/pdf/2401.1", "https://arxiv.org/abs/2401.1", "https://dl.acm.org/doi/pdf/1", "https://doi.org/1"],
         )
-        self.assertNotIn("abstract", payload["paper"])
-        self.assertEqual(payload["paper"]["text"], "Full text content")
 
-    def test_role_instruction_files_are_available(self) -> None:
-        for role in ("screen", "review", "summarise"):
-            self.assertTrue(llm.load_instructions(role))
+    def test_arxiv_lookup_matches_title_and_remembers(self) -> None:
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom">
+          <entry><id>http://arxiv.org/abs/9999.00001v1</id><title>Something Else Entirely</title></entry>
+          <entry><id>http://arxiv.org/abs/2407.11831v1</id><title>Haskelite: A Tracing Interpreter Based on a
+            Pattern-Matching Calculus</title></entry></feed>"""
+        response = SimpleNamespace(content=atom, raise_for_status=lambda: None)
+        paper = {"title": "Haskelite: A Tracing Interpreter Based on a Pattern-Matching Calculus"}
+        with patch("requests.get", return_value=response) as get, patch.object(sources, "ARXIV_DELAY", 0):
+            self.assertEqual(sources.arxiv_pdf_url(paper), "https://arxiv.org/pdf/2407.11831v1")
+            self.assertEqual(sources.arxiv_pdf_url(paper), "https://arxiv.org/pdf/2407.11831v1")
+        self.assertEqual(get.call_count, 1)
 
-    def test_missing_full_text_never_reviews_abstract(self) -> None:
+    def test_short_html_landing_page_is_not_full_text(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             topic_dir = Path(tmp)
-            (topic_dir / "topic.yaml").write_text(
-                "id: missing-topic\ntitle: Missing topic\nallow_abstract_review: true\n",
-                encoding="utf-8",
-            )
-            paper = {"key": "paper-1", "title": "A paper", "abstract": "x" * 300}
-            save_paper(topic_dir, paper)
-            queue = []
-            enqueue(queue, paper)
-            save_queue(topic_dir, queue)
-            site_cfg = {
-                "review": {
-                    "agent": "reviewer",
-                    "max_papers_per_run": 10,
-                    "delay_seconds": 0,
-                    "max_text_chars": 1000,
-                    "timeout_seconds": 5,
-                    "model": "",
-                    "abstract_screen": {"enabled": False},
-                },
-                "discovery": {"timeout_seconds": 1},
-            }
-            global_cfg = {
-                "filters": [{"id": "fit", "question": "Fits?", "instruction": ""}],
-                "fields": [],
-            }
-            args = SimpleNamespace(limit=None, paper=None, force=False, dry_run=False)
-            with (
-                patch.object(llm, "run_agent", side_effect=AssertionError("abstract must not be reviewed")),
-                patch.object(review, "fetch_source_text", return_value=("", None, "missing")),
-                patch.object(review, "write_log"),
-                patch.object(review, "add_task"),
-                patch.object(review, "resolve_matching", return_value=0),
-            ):
-                counts = review.review_topic(topic_dir, site_cfg, global_cfg, args)
+            page = "<html><body><p>" + "Abstract text. " * 200 + "</p></body></html>"
+            response = SimpleNamespace(content=page.encode(), text=page, headers={"content-type": "text/html"}, raise_for_status=lambda: None)
+            with patch("requests.get", return_value=response):
+                self.assertEqual(sources.try_url("https://x", topic_dir, {"key": "k"}, 5), "")
+            self.assertFalse(text_path(topic_dir, {"key": "k"}).exists())
 
-            saved = json.loads((topic_dir / "queue.json").read_text(encoding="utf-8"))
-            stored = load_papers(topic_dir)[0]
-            self.assertEqual(counts["skipped"], 1)
-            self.assertEqual(counts["reviewed"], 0)
-            self.assertEqual(len(saved), 1)
-            self.assertEqual(saved[0]["reason"], "needs_source")
-            self.assertEqual(stored["source_state"], "missing")
-            self.assertFalse(review_path(topic_dir, stored).exists())
-
-    def test_abstract_rejection_skips_full_text_fetch(self) -> None:
+    def test_failed_fetch_marks_needs_source_and_success_clears_it(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             topic_dir = Path(tmp)
-            (topic_dir / "topic.yaml").write_text("id: screen-topic\ntitle: Screen topic\n", encoding="utf-8")
-            paper = {"key": "paper-1", "title": "A paper", "abstract": "x" * 300}
+            paper = {"key": "k", "title": "No abstract"}
             save_paper(topic_dir, paper)
-            queue = []
-            enqueue(queue, paper)
-            save_queue(topic_dir, queue)
-            site_cfg = {
-                "review": {
-                    "agent": "reviewer",
-                    "max_papers_per_run": 10,
-                    "delay_seconds": 0,
-                    "max_text_chars": 1000,
-                    "timeout_seconds": 5,
-                    "model": "",
-                    "abstract_screen": {
-                        "enabled": True,
-                        "agent": "screener",
-                        "model": "",
-                        "min_abstract_chars": 20,
-                        "max_abstract_chars": 1000,
-                    },
-                },
-                "discovery": {"timeout_seconds": 1},
-            }
-            global_cfg = {
-                "filters": [{"id": "fit", "question": "Fits?", "instruction": ""}],
-                "fields": [],
-            }
-            args = SimpleNamespace(limit=None, paper=None, force=False, dry_run=False)
-            output = json.dumps(
-                {
-                    "filters": [{"id": "fit", "answer": "no", "rationale": "explicit mismatch"}],
-                    "confidence": "high",
-                }
-            )
-            with (
-                patch.object(llm, "run_agent", return_value=output) as runner,
-                patch.object(review, "fetch_source_text", side_effect=AssertionError("full text should not be fetched")),
-                patch.object(review, "write_log"),
-                patch.object(screen, "write_log"),
-                patch.object(review, "resolve_matching", return_value=0),
-            ):
-                counts = review.review_topic(topic_dir, site_cfg, global_cfg, args)
+            state = lambda: paper_status(topic_dir, paper, SITE_CFG)  # noqa: E731
+            self.assertTrue(state()["needs_text"])
+            self.assertFalse(state()["needs_source"])  # not tried yet: no human download
+            with patch.object(sources, "_fetch_text", return_value=False):
+                self.assertFalse(sources.fetch_text(topic_dir, paper, SITE_CFG))
+            self.assertTrue(state()["needs_source"])
+            def succeed(*args):
+                text_path(topic_dir, paper).write_text("t" * 500, encoding="utf-8")
+                return True
+            with patch.object(sources, "_fetch_text", side_effect=succeed):
+                self.assertTrue(sources.fetch_text(topic_dir, paper, SITE_CFG))
+            self.assertFalse(state()["needs_source"])
+            self.assertFalse(common.missing_marker(topic_dir, paper).exists())
 
-            saved = json.loads((topic_dir / "queue.json").read_text(encoding="utf-8"))
-            stored = load_papers(topic_dir)[0]
-            result = load_review_record(topic_dir, stored)
-            self.assertEqual(counts["abstract_rejected"], 1)
-            self.assertEqual(saved, [])
-            self.assertNotIn("status", stored)
-            self.assertEqual(result["decision"], "desk_rejected")
-            self.assertEqual(result["stage"], "abstract")
-            self.assertTrue(review_path(topic_dir, stored).exists())
-            self.assertEqual(runner.call_args.args[:2], ("screen", "screener"))
+    def test_inbox_matching_by_id_doi_and_title(self) -> None:
+        paper = {"key": "doi:10.1145/3586048", "paper_id": "aaa111bbb222", "doi": "10.1145/3586048", "title": "Live Pattern Matching with Typed Holes"}
+        other = {"key": "x", "paper_id": "ccc333ddd444", "doi": "10.1/other", "title": "A Different Paper Altogether"}
+        papers = [(Path("t"), paper), (Path("t"), other)]
+        self.assertEqual(sources.match_inbox_file("aaa111bbb222.pdf", "", papers), [papers[0]])
+        self.assertEqual(sources.match_inbox_file("download.pdf", "see https://doi.org/10.1145/3586048.", papers), [papers[0]])
+        self.assertEqual(sources.match_inbox_file("x.pdf", "LIVE PATTERN MATCHING\nWITH TYPED HOLES\nAuthors", papers), [papers[0]])
+        self.assertEqual(sources.match_inbox_file("x.pdf", "nothing relevant here", papers), [])
 
-    def test_abstract_screen_pass_continues_to_full_text(self) -> None:
+    def test_rebuild_restores_text_from_library(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            topic_dir = Path(tmp)
-            (topic_dir / "topic.yaml").write_text("id: screen-topic\ntitle: Screen topic\n", encoding="utf-8")
-            paper = {"key": "paper-1", "title": "A paper", "abstract": "x" * 300}
+            root = Path(tmp)
+            topic_dir = root / "topic"
+            topic_dir.mkdir()
+            paper = {"key": "doi:10.1/abc", "title": "A paper"}
             save_paper(topic_dir, paper)
-            queue = []
-            enqueue(queue, paper)
-            save_queue(topic_dir, queue)
-            site_cfg = {
-                "review": {
-                    "agent": "reviewer",
-                    "max_papers_per_run": 10,
-                    "delay_seconds": 0,
-                    "max_text_chars": 1000,
-                    "timeout_seconds": 5,
-                    "model": "",
-                    "abstract_screen": {
-                        "enabled": True,
-                        "agent": "screener",
-                        "model": "",
-                        "min_abstract_chars": 20,
-                        "max_abstract_chars": 1000,
-                    },
-                },
-                "discovery": {"timeout_seconds": 1},
-            }
-            global_cfg = {
-                "filters": [{"id": "fit", "question": "Fits?", "instruction": ""}],
-                "fields": [],
-            }
-            args = SimpleNamespace(limit=None, paper=None, force=False, dry_run=False)
-            screen_output = json.dumps(
-                {
-                    "filters": [{"id": "fit", "answer": "uncertain", "rationale": "not enough detail"}],
-                    "confidence": "medium",
-                }
-            )
-            review_output = json.dumps(
-                {
-                    "filters": [{"id": "fit", "answer": "yes", "rationale": "clear in full text"}],
-                    "fields": {},
-                    "confidence": "high",
-                    "summary": "A paper.",
-                }
-            )
+            (root / "library").mkdir()
+            (root / "library" / f"{paper_id(paper)}.pdf").write_bytes(b"%PDF-1.4 fake")
             with (
-                patch.object(llm, "run_agent", side_effect=[screen_output, review_output]) as runner,
-                patch.object(review, "fetch_source_text", return_value=("full text " * 300, None, "html")),
-                patch.object(review, "write_log"),
-                patch.object(screen, "write_log"),
-                patch.object(review, "resolve_matching", return_value=0),
+                patch.object(common, "LIBRARY", root / "library"),
+                patch.object(sources, "iter_topic_dirs", return_value=[topic_dir]),
+                patch.object(sources, "pdf_to_text", return_value="text " * 1000),
             ):
-                counts = review.review_topic(topic_dir, site_cfg, global_cfg, args)
+                self.assertEqual(sources.rebuild(), 1)
+                self.assertTrue(text_path(topic_dir, paper).exists())
+                self.assertEqual(sources.rebuild(), 0)
 
-            saved = json.loads((topic_dir / "queue.json").read_text(encoding="utf-8"))
-            stored = load_papers(topic_dir)[0]
-            result = load_review_record(topic_dir, stored)
-            self.assertEqual(counts["abstract_screened"], 1)
-            self.assertEqual(counts["accepted"], 1)
-            self.assertEqual(saved, [])
-            self.assertEqual(result["decision"], "accepted_for_human_review")
-            self.assertEqual(result["stage"], "full_text")
-            self.assertEqual(runner.call_count, 2)
-            self.assertEqual(runner.call_args_list[0].args[:2], ("screen", "screener"))
-            self.assertEqual(runner.call_args_list[1].args[:2], ("review", "reviewer"))
+    def test_process_inbox_files_pdf_and_unblocks_paper(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            topic_dir = root / "topic"
+            topic_dir.mkdir()
+            paper = {"key": "doi:10.1/abc", "doi": "10.1/abc", "title": "Compiling Pattern Matching to Good Decision Trees"}
+            save_paper(topic_dir, paper)
+            common.missing_marker(topic_dir, paper).parent.mkdir()
+            common.missing_marker(topic_dir, paper).touch()
+            self.assertTrue(paper_status(topic_dir, paper, SITE_CFG)["needs_source"])
+            inbox = root / "inbox"
+            inbox.mkdir()
+            (inbox / "maranget.pdf").write_bytes(b"%PDF-1.4 fake")
+            body = "Compiling Pattern Matching to Good Decision Trees\n" + "text " * 1000
+            with (
+                patch.object(common, "LIBRARY", root / "library"),
+                patch.object(sources, "pdf_to_text", return_value=body),
+                patch("builtins.print"),
+            ):
+                counts = sources.process_inbox(inbox, [topic_dir])
+                self.assertEqual(counts, {"filed": 1, "unmatched": 0})
+                self.assertFalse(paper_status(topic_dir, paper, SITE_CFG)["needs_source"])
+            self.assertFalse((inbox / "maranget.pdf").exists())
+            self.assertTrue((root / "library" / f"{paper_id(paper)}.pdf").exists())
+            self.assertFalse(common.cached_pdf_path(topic_dir, paper).exists())
 
-    def test_human_commentary_beats_ai_draft(self) -> None:
+
+class TodoTests(unittest.TestCase):
+    def test_questions_open_until_answered(self) -> None:
+        text = todo.QUESTIONS_HEADER + """
+## Should interpreters count as implementation?
+Paper: 6e93547b1e31
+
+Haskelite interprets nested patterns directly.
+
+## Index exhaustiveness separately?
+
+A: Yes.
+Keep it in schemes too.
+"""
+        questions = todo.parse_questions(text)
+        self.assertEqual([q["open"] for q in questions], [True, False])
+        self.assertEqual(questions[0]["paper"], "6e93547b1e31")
+        self.assertIn("directly", questions[0]["details"])
+        self.assertEqual(questions[1]["answer"], "Yes.\nKeep it in schemes too.")
+
+    def test_collect_lists_needs_source_and_open_questions(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            topic_dir = Path(tmp) / "t"
+            topic_dir.mkdir()
+            (topic_dir / "topic.yaml").write_text("id: t\ntitle: T\n", encoding="utf-8")
+            has_text = {"key": "a", "title": "Fine"}
+            blocked = {"key": "doi:10.1/b", "doi": "10.1/b", "title": "Blocked"}
+            unscreened = {"key": "c", "title": "Not screened yet", "abstract": "x" * 300}
+            for paper in (has_text, blocked, unscreened):
+                save_paper(topic_dir, paper)
+            text_path(topic_dir, has_text).parent.mkdir()
+            text_path(topic_dir, has_text).write_text("t" * 500, encoding="utf-8")
+            common.missing_marker(topic_dir, blocked).touch()  # the worklist tried and failed
+            todo.ask(topic_dir, "Is this in scope?", details="Context.", paper=paper_id(blocked))
+            with patch.object(todo, "load_site_config", return_value=SITE_CFG):
+                topics = todo.collect([topic_dir])
+            self.assertEqual([d["title"] for d in topics[0]["downloads"]], ["Blocked"])
+            self.assertEqual(topics[0]["downloads"][0]["link"], "https://doi.org/10.1/b")
+            self.assertEqual(topics[0]["downloads"][0]["filename"], f"{paper_id(blocked)}.pdf")
+            self.assertEqual([q["question"] for q in topics[0]["questions"]], ["Is this in scope?"])
+            self.assertEqual(todo.count(topics), 2)
+
+
+class NarrativeTests(unittest.TestCase):
+    def test_curated_file_beats_ai_draft(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             topic_dir = Path(tmp)
             (topic_dir / "narrative" / "drafts").mkdir(parents=True)
             (topic_dir / "narrative" / "drafts" / "history.md").write_text("AI draft text", encoding="utf-8")
-            annotations = {"history": {"commentary": "Human commentary"}}
-            section = narrative_section(topic_dir, {"id": "t"}, annotations, "history", "history.md")
-            self.assertEqual(section["source"], "human-commentary")
-            self.assertIn("Human commentary", str(section["primary"]))
-            self.assertIn("AI draft text", str(section["draft"]))
-
-    def test_override_removes_ai_draft(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            topic_dir = Path(tmp)
-            (topic_dir / "narrative" / "drafts").mkdir(parents=True)
-            (topic_dir / "narrative" / "drafts" / "history.md").write_text("AI draft text", encoding="utf-8")
-            annotations = {"history": {"override": "Human replacement"}}
-            section = narrative_section(topic_dir, {"id": "t"}, annotations, "history", "history.md")
-            self.assertEqual(section["source"], "human-override")
-            self.assertIsNone(section["draft"])
+            section = narrative_section(topic_dir, "history.md")
+            self.assertEqual(section["source"], "ai-draft")
+            self.assertIn("AI draft text", str(section["primary"]))
+            (topic_dir / "narrative" / "history.md").write_text("Curated text", encoding="utf-8")
+            section = narrative_section(topic_dir, "history.md")
+            self.assertEqual(section["source"], "curated")
+            self.assertNotIn("AI draft text", str(section["primary"]))
 
 
 if __name__ == "__main__":

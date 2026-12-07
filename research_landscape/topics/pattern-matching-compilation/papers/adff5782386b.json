@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1963571656",
+  "openalex_id": "W1963571656",
+  "title": "Fractal symbolic analysis",
+  "authors": [
+    "Vijay S. Menon",
+    "Keshav K. Pingali",
+    "Nikolay Mateev"
+  ],
+  "year": 2003,
+  "published_date": "2003-11-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/945885.945888",
+  "url": "https://doi.org/10.1145/945885.945888",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/945885.945888",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/945885.945888",
+    "https://doi.org/10.1145/945885.945888"
+  ],
+  "abstract": "Modern compilers restructure programs to improve their efficiency. Dependence analysis is the most widely used technique for proving the correctness of such transformations, but it suffers from the limitation that it considers only the memory locations read and written by a statement without considering what is being computed by that statement. Exploiting the semantics of program statements permits more transformations to be proved correct, and is critical for automatic restructuring of codes such as LU with partial pivoting. One approach to exploiting the semantics of program statements is symbolic analysis and comparison of programs. In principle, this technique is very powerful, but in practice, it is intractable for all but the simplest programs. In this paper, we propose a new form of symbolic analysis and comparison of programs which is appropriate for use in restructuring compilers. Fractal symbolic analysis is an approximate symbolic analysis that compares a program and its transformed version by repeatedly simplifying these programs until symbolic analysis becomes tractable while ensuring that equality of the simplified programs is sufficient to guarantee equality of the original programs. Fractal symbolic analysis combines some of the power of symbolic analysis with the tractability of dependence analysis. We discuss a prototype implementation of fractal symbolic analysis, and show how it can be used to solve the long-open problem of verifying the correctness of transformations required to improve the cache performance of LU factorization with partial pivoting.",
+  "is_oa": true,
+  "key": "doi:10.1145/945885.945888",
+  "paper_id": "adff5782386b",
+  "discovered_at": "2026-12-07T23:20:35.419812+00:00"
+}

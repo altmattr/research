@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2021028301",
+  "openalex_id": "W2021028301",
+  "title": "Look ma, no hashing, and no arrays neither",
+  "authors": [
+    "Jiazhen Cai",
+    "Robert A. Paige"
+  ],
+  "year": 1991,
+  "published_date": "1991-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/99583.99605",
+  "url": "https://doi.org/10.1145/99583.99605",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/99583.99605",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/99583.99605",
+    "https://doi.org/10.1145/99583.99605"
+  ],
+  "abstract": "It is generally assumed that hashing is essential to many algorithms related to efficient compilation; e.g., symbol table formation and maintenance, grammar manipulation, basic block optimization, and global optimization. This paper questions this assumption, and initiates development of an efficient alternative compiler methodology without hashing or sorting. Underlying this methodology are several generic algorithmic tools, among which special importance is given to Multiset Discrimination, which partitions a multiset into blocks of duplicate elements. We show how multiset discrimination, together with other tools, can be tailored to rid compilation of hashing without loss in asymptotic performance. Because of the simplicity of these tools, our results maybe of practical as well as theoretical interest. The various applications presented culminate with a new algorithm to solve iterated strength reduction folded with useless code elimination that runs in worst case asymptotic time and auxiliary space linear in the maximum text length of the initial and optimized programs.1. Introduction.with linear search time and a hash table. They also pro-An important practical and theoretical question in Computer Science is whether there are algorithms whose worst case performance can match the expected performance of solutions that utilize hashing. In the context of this broader question, we initiate an investigation of efficient compilation without hashing and, consequently, raise some doubts about the prevailing view that hashing (e.g., universal hashing [5]) is essential to the various 2. The research of this author was partiatly",
+  "is_oa": true,
+  "key": "doi:10.1145/99583.99605",
+  "paper_id": "335ea651298b",
+  "discovered_at": "2026-12-07T23:20:35.504954+00:00"
+}

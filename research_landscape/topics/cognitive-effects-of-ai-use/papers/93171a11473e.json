@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W7240553255",
+  "openalex_id": "W7240553255",
+  "title": "Clarifying Prompt Engineering for Direct User Interactions with Generative AI: An Integrative Review of Prompting Logics and the GRIP Framework",
+  "authors": [
+    "Muhammad Ali",
+    "Mian Muneeb",
+    "Gary K. W. Wong"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-01",
+  "venue": "Computers and Education Artificial Intelligence",
+  "doi": "10.1016/j.caeai.2026.100699",
+  "url": "https://doi.org/10.1016/j.caeai.2026.100699",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doi.org/10.1016/j.caeai.2026.100699"
+  ],
+  "abstract": "Prompt engineering has become central to the effective use of generative artificial intelligence (GenAI), yet much of the literature remains difficult for lay users and other non-experts to translate into practice. This integrative review clarifies what prompt engineering can reasonably mean for such users by focusing on prompting logics that are usable through direct interactions with GenAI, without technical intervention beyond prompting itself. Using a PRISMA-informed search process, we constructed a review corpus of 108 studies and analyzed it through inductive content analysis, from which we synthesized a prompt engineering taxonomy comprising 30 prompting logics. These logics were organized into three generalized prompting families, namely zero-shot, few-shot, and chain-of-thought prompting, alongside a smaller set of specialized prompting logics. Across these logics, we synthesized reported affordances, limitations, and example prompts. We argue that, in the context of direct user interactions, this literature is better understood not as an ever-expanding inventory of named methods, but as a set of related prompting logics with distinct and sometimes overlapping practical uses. Building on these findings, we develop the Goal-Responsive Interactions and Prompting (GRIP) framework, which suggests that prompting is best understood in relation to the goals at hand. Under relatively flexible goals, users may benefit from a more partner-like mode of interaction, often through iterative context-building. Under relatively specified goals, they may benefit from a more tool-like mode of interaction, in which prompt design helps structure the task more explicitly. We further identify attention marking as an interactional practice that may support targeted feedback and help users enact GRIP. For non-experts, effective prompting may therefore depend less on memorizing methods than on learning when to frame, scaffold, or structure human–GenAI interactions in relation to their goals, context, and constraints. Finally, we outline directions for future research to support the empirical examination of GRIP.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.caeai.2026.100699",
+  "paper_id": "93171a11473e",
+  "discovered_at": "2026-12-07T07:10:23.275388+00:00",
+  "updated_at": "2026-12-07T07:29:42.916325+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

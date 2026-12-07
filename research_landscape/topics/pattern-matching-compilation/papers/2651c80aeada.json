@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W3008747696",
+  "openalex_id": "W3008747696",
+  "title": "Introducing the pseudorandom value generator selection in the compilation toolchain",
+  "authors": [
+    "Michael Leonard",
+    "Simone Campanoni"
+  ],
+  "year": 2020,
+  "published_date": "2020-02-22",
+  "venue": "Proceedings of the CGO/Proceedings of the ... CGO",
+  "venue_id": "S4393918247",
+  "doi": "10.1145/3368826.3377906",
+  "url": "https://doi.org/10.1145/3368826.3377906",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3368826.3377906",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3368826.3377906",
+    "https://doi.org/10.1145/3368826.3377906"
+  ],
+  "abstract": "As interest in randomization has grown within the computing community, the number of pseudorandom value generators (PRVGs) at developers' disposal dramatically increased. Today, developers lack the tools necessary to obtain optimal behavior from their PRVGs. We provide the first deep study into the tradeoffs among the PRVGs in the C++ standard, finding no silver bullet for all programs and architectures. With this in mind, we have built PRV Jeeves, the first fully automatic PRVG selector. We demonstrate that when compiling widely-used, highly optimized programs with PRV Jeeves, we are able to cut execution time by 34% on average. This enhancement comes at no cost to developers.",
+  "is_oa": true,
+  "key": "doi:10.1145/3368826.3377906",
+  "paper_id": "2651c80aeada",
+  "discovered_at": "2026-12-07T23:20:35.426826+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7239435619",
+  "openalex_id": "W7239435619",
+  "title": "Rethinking doctoral careers in an AI-reshaped academy",
+  "authors": [
+    "Sandeep Puri",
+    "Rameshwar Dubey"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-23",
+  "venue": "Innovations in Education and Teaching International",
+  "doi": "10.1080/14703297.2026.2769320",
+  "url": "https://doi.org/10.1080/14703297.2026.2769320",
+  "pdf_url": "https://researchonline.ljmu.ac.uk/id/eprint/29941/3/Rethinking%20Doctoral%20Careers%20in%20an%20AI-reshaped%20academy.pdf",
+  "source_urls": [
+    "https://researchonline.ljmu.ac.uk/id/eprint/29941/3/Rethinking%20Doctoral%20Careers%20in%20an%20AI-reshaped%20academy.pdf",
+    "https://researchonline.ljmu.ac.uk/id/eprint/29941/"
+  ],
+  "abstract": "Doctoral education is increasingly misaligned with academic and professional labour markets, a tension sharpened by the integration of artificial intelligence (AI) into research and teaching. This opinion piece argues that AI is changing not only academic productivity but also what counts as valuable scholarly work. As literature synthesis, data analysis, and writing become easier, doctoral value increasingly lies in judgement, problem framing, methodological reasoning, originality, and critical interpretation. Building on two decades of doctoral reform advocacy, the paper argues that AI raises the stakes of that agenda: doctoral education should shift from a narrow pipeline into academic employment to a broader platform for developing transferable, AI-resilient capabilities. It outlines five implications: embedding AI literacy, revising assessment beyond output volume, treating non-academic careers as core outcomes, building supervisors’ capacity for AI-mediated research, and making career outcome transparency central to programme design. For each, it identifies accountability, costs, and measures of progress.",
+  "is_oa": true,
+  "key": "doi:10.1080/14703297.2026.2769320",
+  "paper_id": "74e282f8da64",
+  "discovered_at": "2026-12-07T07:08:23.416009+00:00",
+  "updated_at": "2026-12-07T07:28:14.429212+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2085070867",
+  "openalex_id": "W2085070867",
+  "title": "Task-oriented programming in a pure functional language",
+  "authors": [
+    "Rinus Plasmeijer",
+    "Bas Lijnse",
+    "Steffen Michels",
+    "Peter Achten",
+    "Pieter Koopman"
+  ],
+  "year": 2012,
+  "published_date": "2012-09-19",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/2370776.2370801",
+  "url": "https://doi.org/10.1145/2370776.2370801",
+  "pdf_url": "https://repository.ubn.ru.nl/bitstream/handle/2066/103802/1/103802.pdf",
+  "source_urls": [
+    "https://repository.ubn.ru.nl/bitstream/handle/2066/103802/1/103802.pdf",
+    "http://hdl.handle.net/2066/103802",
+    "https://hdl.handle.net/2066/103802"
+  ],
+  "abstract": "Task-Oriented Programming (TOP) is a novel programming paradigm for the construction of distributed systems where users work together on the internet. When multiple users collaborate, they need to interact with each other frequently. TOP supports the definition of tasks that react to the progress made by others. With TOP, complex multi-user interactions can be programmed in a declarative style just by defining the tasks that have to be accomplished, thus eliminating the need to worry about the implementation detail that commonly frustrates the development of applications for this domain. TOP builds on four core concepts: tasks that represent computations or work to do which have an observable value that may change over time, data sharing enabling tasks to observe each other while the work is in progress, generic type driven generation of user interaction, and special combinators for sequential and parallel task composition. The semantics of these core concepts is defined in this paper. As an example we present the iTask3 framework, which embeds TOP in the functional programming language Clean.",
+  "is_oa": true,
+  "key": "doi:10.1145/2370776.2370801",
+  "paper_id": "ddab686a4242",
+  "discovered_at": "2026-12-07T23:20:35.512367+00:00"
+}

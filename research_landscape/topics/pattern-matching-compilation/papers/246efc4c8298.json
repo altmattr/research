@@ -1,0 +1,36 @@
+{
+  "source": "openalex",
+  "source_id": "W3210291382",
+  "openalex_id": "W3210291382",
+  "title": "Cogent: uniqueness types and certifying compilation",
+  "authors": [
+    "Liam O’Connor",
+    "Zilin Chen",
+    "Christine Rizkallah",
+    "Vincent Jackson",
+    "Sidney Amani",
+    "Gerwin Klein",
+    "Toby Murray",
+    "Thomas Arthur Leck Sewell",
+    "Gabriele Keller"
+  ],
+  "year": 2021,
+  "published_date": "2021-10-27",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s095679682100023x",
+  "url": "https://doi.org/10.1017/s095679682100023x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/47AC86F02534818B95A56FA1A283A0A6/S095679682100023Xa.pdf/div-class-title-cogent-uniqueness-types-and-certifying-compilation-div.pdf",
+  "source_urls": [
+    "https://www.research.ed.ac.uk/en/publications/947b5525-2229-4132-b26c-0087bf107f3f",
+    "https://dspace.library.uu.nl/handle/1874/425411",
+    "https://hdl.handle.net/11343/302525",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/47AC86F02534818B95A56FA1A283A0A6/S095679682100023Xa.pdf/div-class-title-cogent-uniqueness-types-and-certifying-compilation-div.pdf",
+    "https://doi.org/10.1017/s095679682100023x"
+  ],
+  "abstract": "This paper presents a framework aimed at significantly reducing the cost of proving functional correctness for low-level operating systems components. The framework is designed around a new functional programming language, Cogent. A central aspect of the language is its uniqueness type system, which eliminates the need for a trusted runtime or garbage collector while still guaranteeing memory safety, a crucial property for safety and security. Moreover, it allows us to assign two semantics to the language: The first semantics is imperative, suitable for efficient C code generation, and the second is purely functional, providing a user-friendly interface for equational reasoning and verification of higher-level correctness properties. The refinement theorem connecting the two semantics allows the compiler to produce a proof via translation validation certifying the correctness of the generated C code with respect to the semantics of the Cogent source program. We have demonstrated the effectiveness of our framework for implementation and for verification through two file system implementations.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679682100023x",
+  "paper_id": "246efc4c8298",
+  "discovered_at": "2026-12-07T23:20:35.427328+00:00"
+}

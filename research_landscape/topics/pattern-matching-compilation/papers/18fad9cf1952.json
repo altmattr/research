@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W2979374757",
+  "openalex_id": "W2979374757",
+  "title": "Safer smart contract programming with Scilla",
+  "authors": [
+    "Ilya Sergey",
+    "Vaivaswatha Nagaraj",
+    "Jacob Johannsen",
+    "Amrit Kumar",
+    "Anton Trunov",
+    "Ken Chan Guan Hao"
+  ],
+  "year": 2019,
+  "published_date": "2019-10-10",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3360611",
+  "url": "https://doi.org/10.1145/3360611",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3360611",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3360611",
+    "https://doi.org/10.1145/3360611"
+  ],
+  "abstract": "The rise of programmable open distributed consensus platforms based on the blockchain technology has aroused a lot of interest in replicated stateful computations, aka smart contracts. As blockchains are used predominantly in financial applications, smart contracts frequently manage millions of dollars worth of virtual coins. Since smart contracts cannot be updated once deployed, the ability to reason about their correctness becomes a critical task. Yet, the de facto implementation standard, pioneered by the Ethereum platform, dictates smart contracts to be deployed in a low-level language, which renders independent audit and formal verification of deployed code infeasible in practice. We report an ongoing experiment held with an industrial blockchain vendor on designing, evaluating, and deploying Scilla, a new programming language for safe smart contracts. Scilla is positioned as an intermediate-level language, suitable to serve as a compilation target and also as an independent programming framework. Taking System F as a foundational calculus, Scilla offers strong safety guarantees by means of type soundness. It provides a clean separation between pure computational, state-manipulating, and communication aspects of smart contracts, avoiding many known pitfalls due to execution in a byzantine environment. We describe the motivation, design principles, and semantics of Scilla, and we report on Scilla use cases provided by the developer community. Finally, we present a framework for lightweight verification of Scilla programs, and showcase it with two domain-specific analyses on a suite of real-world use cases.",
+  "is_oa": true,
+  "key": "doi:10.1145/3360611",
+  "paper_id": "18fad9cf1952",
+  "discovered_at": "2026-12-07T23:20:35.472016+00:00"
+}

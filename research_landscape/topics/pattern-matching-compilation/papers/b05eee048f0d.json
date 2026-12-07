@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2007005677",
+  "openalex_id": "W2007005677",
+  "title": "Computing constructor forms with non terminating rewrite programs",
+  "authors": [
+    "Isabelle Gnaedig",
+    "Hélène Kirchner"
+  ],
+  "year": 2006,
+  "published_date": "2006-07-10",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/1140335.1140351",
+  "url": "https://doi.org/10.1145/1140335.1140351",
+  "pdf_url": "https://hal.inria.fr/inria-00112083/file/ppdp51-gnaedig-pour-hal.pdf",
+  "source_urls": [
+    "https://hal.inria.fr/inria-00112083/file/ppdp51-gnaedig-pour-hal.pdf",
+    "https://inria.hal.science/inria-00112083"
+  ],
+  "abstract": "In the context of the study of rule-based programming, we focus in this paper on the property of C-reducibility, expressing that every term reduces to a constructor term on at least one of its rewriting derivations. This property implies completeness of function definitions, and enables to stop evaluations of a program on a constructor form, even if the program is not terminating. We propose an inductive procedure proving C-reducibility of rewriting. The rewriting relation on ground terms is simulated through an abstraction mechanism and narrowing. The induction hypothesis allows assuming that terms smaller than the starting terms rewrite into a constructor term. The existence of the induction ordering is checked during the proof process, by ensuring satisfiability of ordering constraints. The proof is constructive, in the sense that the branch leading to a constructor term can be computed from the proof trees establishing C-reducibility for every term.",
+  "is_oa": true,
+  "key": "doi:10.1145/1140335.1140351",
+  "paper_id": "b05eee048f0d",
+  "discovered_at": "2026-12-07T23:20:35.435725+00:00"
+}

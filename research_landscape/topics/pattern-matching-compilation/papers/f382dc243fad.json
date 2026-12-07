@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2110122404",
+  "openalex_id": "W2110122404",
+  "title": "Open data types and open functions",
+  "authors": [
+    "Andres Löh",
+    "Ralf Thomas Walter Hinze"
+  ],
+  "year": 2006,
+  "published_date": "2006-07-10",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/1140335.1140352",
+  "url": "https://doi.org/10.1145/1140335.1140352",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "The problem of supporting the modular extensibility of both data and functions in one programming language at the same time is known as the expression problem. Functional languages traditionally make it easy to add new functions, but extending data (adding new data constructors) requires modifying existing code. We present a semantically and syntactically lightweight variant of open data types and open functions as a solution to the expression problem in the Haskell language. Constructors of open data types and equations of open functions may appear scattered throughout a program with several modules. The intended semantics is as follows: the program should behave as if the data types and functions were closed, defined in one place. The order of function equations is determined by best-fit pattern matching, where a specific pattern takes precedence over an unspecific one. We show that our solution is applicable to the expression problem, generic programming, and exceptions. We sketch two implementations: a direct implementation of the semantics, and a scheme based on mutually recursive modules that permits separate compilation",
+  "is_oa": false,
+  "key": "doi:10.1145/1140335.1140352",
+  "paper_id": "f382dc243fad",
+  "discovered_at": "2026-12-07T23:20:35.496762+00:00"
+}

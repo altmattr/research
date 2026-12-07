@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4244946062",
+  "openalex_id": "W4244946062",
+  "title": "Sequent calculus as a compiler intermediate language",
+  "authors": [
+    "Paul Downen",
+    "Luke Maurer",
+    "Zena M. Ariola",
+    "Simon Jones"
+  ],
+  "year": 2016,
+  "published_date": "2016-09-04",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/3022670.2951931",
+  "url": "https://doi.org/10.1145/3022670.2951931",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=2951931&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=2951931&type=pdf",
+    "https://doi.org/10.1145/3022670.2951931"
+  ],
+  "abstract": "The λ-calculus is popular as an intermediate language for practical compilers. But in the world of logic it has a lesser-known twin, born at the same time, called the sequent calculus. Perhaps that would make for a good intermediate language, too? To explore this question we designed Sequent Core, a practically-oriented core calculus based on the sequent calculus, and used it to re-implement a substantial chunk of the Glasgow Haskell Compiler.",
+  "is_oa": true,
+  "key": "doi:10.1145/3022670.2951931",
+  "paper_id": "4ce7a2c2f347",
+  "discovered_at": "2026-12-07T23:20:35.516681+00:00"
+}

@@ -6,38 +6,49 @@ description: >-
 
 search_terms:
   - >-
-    "cognitive effects of AI use" OR "generative AI" AND
+    ("cognitive effects of AI use" OR "generative AI") AND
     ("critical thinking" OR "higher-order thinking" OR cognition OR learning)
   - >-
     ("AI chatbot" OR "generative AI" OR "large language model") AND
     ("critical thinking" OR "cognitive" OR "metacognition") AND education
 
-providers:
-  - openalex
-  - semantic_scholar
-  - crossref
-  - manual
-
 year_from: 2020
 year_to: null
 
 preferred_venues:
-  - Computers & Education
-  - "Computers and Education: Artificial Intelligence"
-  - British Journal of Educational Technology
-  - IEEE Transactions on Education
-  - ACM Transactions on Computing Education
-  - Journal of Educational Computing Research
-  - International Journal of Educational Technology in Higher Education
-  - Innovations in Education and Teaching International
-  - Assessment & Evaluation in Higher Education
-  - SIGCSE Technical Symposium
-  - ITiCSE
-  - ICER
-  - ACE
-  - ACSW
-  - Frontiers in Education
-  - IEEE EDUCON
+  - name: "Computers & Education"
+    short: "C&E"
+    openalex_ids: [S4210172634]
+  - name: "IEEE Transactions on Education"
+    short: "IEEE ToE"
+    openalex_ids: [S207741693]
+  - name: "ACM Transactions on Computing Education"
+    short: "TOCE"
+    openalex_ids: [S2764465379]
+  - name: "Journal of Educational Computing Research"
+    short: "JECR"
+    openalex_ids: [S127795871]
+  - name: "International Journal of Educational Technology in Higher Education"
+    short: "IJETHE"
+    openalex_ids: [S4210201537]
+  - name: "SIGCSE Technical Symposium"
+    short: "SIGCSE TS"
+    openalex_ids: [S4363608709]
+  - name: "ITiCSE"
+    short: "ITiCSE"
+    openalex_ids: [S7407087813]
+  - name: "ICER"
+    short: "ICER"
+    openalex_ids: [S7407085948]
+  - name: "ACE"
+    short: "ACE"
+    openalex_ids: [S4306417782]  # Australasian Computing Education Conference
+  - name: "ACSW"
+    short: "ACSW"
+    openalex_ids: [S4306524001]
+  - name: "IEEE EDUCON"
+    short: "EDUCON"
+    openalex_ids: [S4363607828]
 
 subquestions:
   - What cognitive outcomes are measured, and how are they operationalised?
@@ -67,20 +78,19 @@ topic_filters:
     question: Does the paper report primary empirical evidence or a systematic review or meta-analysis?
     instruction: Opinion pieces, editorials, and purely conceptual papers should fail this filter.
 
-display_fields:
-  - year
-  - venue
-  - title
-  - authors
-  - study_type
-  - sample_size
-  - key_findings
-  - evidence_strength
-  - doi
-  - url
-
-narrative:
-  history: narrative/history.md
-  known_results: narrative/known-results.md
-  current_questions: narrative/current-questions.md
-  annotations: narrative/annotations.yaml
+topic_fields:
+  - id: population
+    label: Population and setting
+    instruction: Participants, discipline, institution type, country, and setting.
+  - id: sample_size
+    label: Sample size
+    instruction: Number of participants, papers, or data points, with units.
+  - id: intervention
+    label: Intervention or exposure
+    instruction: What the participants did or were exposed to.
+  - id: comparison
+    label: Comparison or control
+    instruction: Control condition, comparator, or "none reported".
+  - id: outcomes
+    label: Outcome measures
+    instruction: Measures used and whether they are validated.

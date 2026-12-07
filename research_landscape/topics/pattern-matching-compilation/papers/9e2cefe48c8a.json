@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2109724767",
+  "openalex_id": "W2109724767",
+  "title": "Industrial strength compiler construction with equations",
+  "authors": [
+    "Lutz H. Hamel"
+  ],
+  "year": 1992,
+  "published_date": "1992-08-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/142137.142145",
+  "url": "https://doi.org/10.1145/142137.142145",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/142137.142145",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/142137.142145",
+    "https://doi.org/10.1145/142137.142145"
+  ],
+  "abstract": "Industrial strength compilers need not only be robust and efficient but also understandable, maintainable, and extensible. To make compilers more manageable there has been a strong trend towards the high-level specification of the different phases of the compilation process. However, the high-level specification of one phase - the semantic analysis - has not been very successful in terms of production quality standards. In this paper we propose the use of a language based on equations for the specification of the semantic analysis phase of compilers.",
+  "is_oa": true,
+  "key": "doi:10.1145/142137.142145",
+  "paper_id": "9e2cefe48c8a",
+  "discovered_at": "2026-12-07T23:20:35.404569+00:00"
+}

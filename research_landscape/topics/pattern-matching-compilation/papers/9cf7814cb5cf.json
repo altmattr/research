@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4399850898",
+  "openalex_id": "W4399850898",
+  "title": "Syntactic Code Search with Sequence-to-Tree Matching: Supporting Syntactic Search with Incomplete Code Fragments",
+  "authors": [
+    "Gabriel Matute",
+    "Wode Ni",
+    "Titus Barik",
+    "Alvin Cheung",
+    "Sarah Chasins"
+  ],
+  "year": 2024,
+  "published_date": "2024-06-20",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3656460",
+  "url": "https://doi.org/10.1145/3656460",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3656460",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3656460",
+    "https://doi.org/10.1145/3656460"
+  ],
+  "abstract": "Lightweight syntactic analysis tools like Semgrep and Comby leverage the tree structure of code, making them more expressive than string and regex search. Unlike traditional language frameworks (e.g., ESLint) that analyze codebases via explicit syntax tree manipulations, these tools use query languages that closely resemble the source language. However, state-of-the-art matching techniques for these tools require queries to be complete and parsable snippets, which makes in-progress query specifications useless. We propose a new search architecture that relies only on tokenizing (not parsing) a query. We introduce a novel language and matching algorithm to support tree-aware wildcards on this architecture by building on tree automata. We also present stsearch, a syntactic search tool leveraging our approach. In contrast to past work, our approach supports syntactic search even for previously unparsable queries. We show empirically that stsea rch can support all tokenizable queries, while still providing results comparable to Semgrep for existing queries. Our work offers evidence that lightweight syntactic code search can accept in-progress specifications, potentially improving support for interactive settings. CCS Concepts: • Software and its engineering → Formal language definitions; Software maintenance tools; • Information systems → Query representation; • Theory of computation → Tree languages.",
+  "is_oa": true,
+  "key": "doi:10.1145/3656460",
+  "paper_id": "9cf7814cb5cf",
+  "discovered_at": "2026-12-07T23:20:35.412743+00:00"
+}

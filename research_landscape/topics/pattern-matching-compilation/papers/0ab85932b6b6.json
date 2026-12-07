@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2754883653",
+  "openalex_id": "W2754883653",
+  "title": "Quoted staged rewriting: a practical approach to library-defined optimizations",
+  "authors": [
+    "Lionel Parreaux",
+    "Amir Shaikhha",
+    "Christoph E. Koch"
+  ],
+  "year": 2017,
+  "published_date": "2017-10-23",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/3170492.3136043",
+  "url": "https://doi.org/10.1145/3170492.3136043",
+  "pdf_url": "",
+  "source_urls": [],
+  "abstract": "Staging has proved a successful technique for programmatically removing code abstractions, thereby allowing for faster program execution while retaining a high-level interface for the programmer. Unfortunately, techniques based on staging suffer from a number of problems — ranging from practicalities to fundamental limitations — which have prevented their widespread adoption. We introduce Quoted Staged Rewriting (QSR), an approach that uses type-safe, pattern matching-enabled quasiquotes to define optimizations. The approach is “staged” in two ways: first, rewrite rules can execute arbitrary code during pattern matching and code reconstruction, leveraging the power and flexibility of staging; second, library designers can orchestrate the application of successive rewriting phases (stages). The advantages of using quasiquote-based rewriting are that library designers never have to deal directly with the intermediate representation (IR), and that it allows for non-intrusive optimizations — in contrast with staging, it is not necessary to adapt the entire library and user programs to accommodate optimizations. We show how Squid, a Scala macro-based framework, enables QSR and renders library-defined optimizations more practical than ever before: library designers write domain-specific optimizers that users invoke transparently on delimited portions of their code base. As a motivating example we describe an implementation of stream fusion (a well-known deforestation technique) that is both simpler and more powerful than the state of the art, and can readily be used by Scala programmers with no knowledge of metaprogramming.",
+  "is_oa": false,
+  "key": "doi:10.1145/3170492.3136043",
+  "paper_id": "0ab85932b6b6",
+  "discovered_at": "2026-12-07T23:20:35.513440+00:00"
+}

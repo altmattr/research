@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W1989439909",
+  "openalex_id": "W1989439909",
+  "title": "Functional programming with graphs",
+  "authors": [
+    "Martin Erwig"
+  ],
+  "year": 1997,
+  "published_date": "1997-08-01",
+  "venue": "ACM SIGPLAN International Conference on Functional Programming (ICFP)",
+  "venue_id": "S7407086784",
+  "doi": "10.1145/258948.258955",
+  "url": "https://doi.org/10.1145/258948.258955",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258948.258955",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/258948.258955",
+    "https://doi.org/10.1145/258948.258955"
+  ],
+  "abstract": "Graph algorithms expressed in functional languages often suffer from their inherited imperative, state-based style. In particular, this impedes formal program manipulation. We show how to model persistent graphs in functional languages by graph constructors. This provides a decompositional view of graphs which is very close to that of data types and leads to a \"more fictional\" formulation of graph algorithms. Graph constructors enable the definition of general fold operations for graphs. We present a promotion theorem for one of these folds that allows program fusion and the elimination of intermediate results. Fusion is not restricted to the elimination of tree-like structures, and we prove another theorem that facilitates the elimination of intermediate graphs. We describe an ML-implementation of persistent graphs which efficiently supports the presented fold operators. For example, depth-first-search expressed by a fold over a functional graph has the same complexity as the corresponding imperative algorithm.",
+  "is_oa": true,
+  "key": "doi:10.1145/258948.258955",
+  "paper_id": "8f12b4c4cf60",
+  "discovered_at": "2026-12-07T23:20:35.522362+00:00"
+}

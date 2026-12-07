@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W4387667125",
+  "openalex_id": "W4387667125",
+  "title": "Data Extraction via Semantic Regular Expression Synthesis",
+  "authors": [
+    "Qiaochu Chen",
+    "Arko Banerjee",
+    "Çağatay Demiralp",
+    "Greg Durrett",
+    "Işıl Dillig"
+  ],
+  "year": 2023,
+  "published_date": "2023-10-16",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3622863",
+  "url": "https://doi.org/10.1145/3622863",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3622863",
+  "source_urls": [
+    "https://arxiv.org/pdf/2305.10401",
+    "http://arxiv.org/abs/2305.10401",
+    "https://hdl.handle.net/1721.1/152906",
+    "https://dl.acm.org/doi/pdf/10.1145/3622863",
+    "https://doi.org/10.1145/3622863"
+  ],
+  "abstract": "Many data extraction tasks of practical relevance require not only syntactic pattern matching but also semantic reasoning about the content of the underlying text. While regular expressions are very well suited for tasks that require only syntactic pattern matching, they fall short for data extraction tasks that involve both a syntactic and semantic component. To address this issue, we introduce semantic regexes, a generalization of regular expressions that facilitates combined syntactic and semantic reasoning about textual data. We also propose a novel learning algorithm that can synthesize semantic regexes from a small number of positive and negative examples. Our proposed learning algorithm uses a combination of neural sketch generation and compositional type-directed synthesis for fast and effective generalization from a small number of examples. We have implemented these ideas in a new tool called Smore and evaluated it on representative data extraction tasks involving several textual datasets. Our evaluation shows that semantic regexes can better support complex data extraction tasks than standard regular expressions and that our learning algorithm significantly outperforms existing tools, including state-of-the-art neural networks and program synthesis tools.",
+  "is_oa": true,
+  "key": "doi:10.1145/3622863",
+  "paper_id": "9fafc83cc4e4",
+  "discovered_at": "2026-12-07T23:20:35.520333+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W1891864543",
+  "openalex_id": "W1891864543",
+  "title": "River: an intermediate language for stream processing",
+  "authors": [
+    "Robert Soulé",
+    "Martin J. Hirzel",
+    "Buğra Gedik",
+    "Robert Grimm"
+  ],
+  "year": 2015,
+  "published_date": "2015-06-05",
+  "venue": "Software Practice and Experience",
+  "venue_id": "S122199241",
+  "doi": "10.1002/spe.2338",
+  "url": "https://doi.org/10.1002/spe.2338",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.2338",
+  "source_urls": [
+    "http://hdl.handle.net/11693/36943",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.2338",
+    "https://doi.org/10.1002/spe.2338"
+  ],
+  "abstract": "This paper presents both a calculus for stream processing, named Brooklet, and its realization as an intermediate language, named River. Because River is based on Brooklet, it has a formal semantics that enables reasoning about the correctness of source translations and optimizations. River builds on Brooklet by addressing the real-world details that the calculus elides. We evaluated our system by implementing front-ends for three streaming languages, and three important optimizations, and a back-end for the System S distributed streaming runtime. Overall, we significantly lower the barrier to entry for new stream-processing languages and thus grow the ecosystem of this crucial style of programming. Copyright © 2015 John Wiley & Sons, Ltd.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.2338",
+  "paper_id": "b27108ae7365",
+  "discovered_at": "2026-12-07T23:20:35.516025+00:00"
+}

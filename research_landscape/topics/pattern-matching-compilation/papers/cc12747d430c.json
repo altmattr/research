@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2952114832",
+  "openalex_id": "W2952114832",
+  "title": "Certifying and reasoning about cost annotations of functional programs",
+  "authors": [
+    "Roberto M. Amadio",
+    "Yann Régis-Gianas"
+  ],
+  "year": 2011,
+  "published_date": "2011-10-11",
+  "venue": "Higher-Order and Symbolic Computation",
+  "venue_id": "S4210185928",
+  "doi": "10.48550/arxiv.1110.2350",
+  "url": "https://doi.org/10.48550/arxiv.1110.2350",
+  "pdf_url": "https://arxiv.org/pdf/1110.2350",
+  "source_urls": [
+    "https://arxiv.org/pdf/1110.2350",
+    "https://hal.inria.fr/inria-00629473",
+    "http://arxiv.org/abs/1110.2350",
+    "https://inria.hal.science/inria-00629473"
+  ],
+  "abstract": "We present a so-called labelling method to insert cost annotations in a higher-order functional program, to certify their correctness with respect to a standard compilation chain to assembly code including safe memory management, and to reason on them in a higher-order Hoare logic.",
+  "is_oa": true,
+  "key": "doi:10.48550/arxiv.1110.2350",
+  "paper_id": "cc12747d430c",
+  "discovered_at": "2026-12-07T23:20:35.506627+00:00"
+}

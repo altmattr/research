@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2019747072",
+  "openalex_id": "W2019747072",
+  "title": "Parametricity and Proving Free Theorems for Functional-Logic Languages",
+  "authors": [
+    "Stefan Mehner",
+    "Daniel Seidel",
+    "Lutz Straßburger",
+    "Janis Voigtländer"
+  ],
+  "year": 2014,
+  "published_date": "2014-09-08",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/2643135.2643147",
+  "url": "https://doi.org/10.1145/2643135.2643147",
+  "pdf_url": "https://hal.inria.fr/hal-01092357/file/ppdp2014-final.pdf",
+  "source_urls": [
+    "https://hal.inria.fr/hal-01092357/file/ppdp2014-final.pdf",
+    "https://inria.hal.science/hal-01092357"
+  ],
+  "abstract": "The goal of this paper is to provide the required foundations for establishing free theorems -- statements about program equivalence, guaranteed by polymorphic types -- for the functional-logic programming language Curry. For the sake of presentation we restrict ourselves to a language fragment that we call CuMin, and that has the characteristic features of Curry (both functional and logic). We present a new denotational semantics based on partially ordered sets without limits. We then introduce an intermediate language called SaLT that is essentially a lambda-calculus extended with an abstract set type, and again give a denotational semantics. We show that the standard (logical relations) techniques can be applied to obtain a general parametricity theorem for SaLT and derive free theorems from it. Via a translation from CuMin to SaLT that fits the respective semantics, we then derive free theorems for CuMin.",
+  "is_oa": true,
+  "key": "doi:10.1145/2643135.2643147",
+  "paper_id": "bbd36f7b3bc6",
+  "discovered_at": "2026-12-07T23:20:35.531200+00:00"
+}

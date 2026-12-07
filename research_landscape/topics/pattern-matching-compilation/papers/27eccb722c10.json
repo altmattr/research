@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1985608943",
+  "openalex_id": "W1985608943",
+  "title": "Affix grammar driven code generation",
+  "authors": [
+    "Mahadevan Ganapathi",
+    "Charles N. Fischer"
+  ],
+  "year": 1985,
+  "published_date": "1985-10-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/4472.4486",
+  "url": "https://doi.org/10.1145/4472.4486",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/4472.4486",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/4472.4486",
+    "https://doi.org/10.1145/4472.4486"
+  ],
+  "abstract": "Affix grammars are used to describe the instruction set of a target architecture for purposes of compiler code generation. A code generator is obtained automatically for a compiler using attributed parsing techniques. A compiler built on this model can automatically perform most popular machine-dependent optimizations, including peephole optimizations. Code generators based on this model demonstrate retargetability for the VAX 1 -11, iAPX 2 -86, Z-8000 3, PDP 4 -11, MC-68000, NS32032, FOM, and IBM-370 architectures.",
+  "is_oa": true,
+  "key": "doi:10.1145/4472.4486",
+  "paper_id": "27eccb722c10",
+  "discovered_at": "2026-12-07T23:20:35.411637+00:00"
+}

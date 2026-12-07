@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W4414988645",
+  "openalex_id": "W4414988645",
+  "title": "Coinductive Proofs of Regular Expression Equivalence in Zero Knowledge",
+  "authors": [
+    "John C. Kolesar",
+    "Shan Ali",
+    "Timos Antonopoulos",
+    "Ružica Piskač"
+  ],
+  "year": 2025,
+  "published_date": "2025-10-09",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3763063",
+  "url": "https://doi.org/10.1145/3763063",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3763063",
+  "source_urls": [
+    "https://arxiv.org/pdf/2504.01198",
+    "http://arxiv.org/abs/2504.01198",
+    "https://dl.acm.org/doi/pdf/10.1145/3763063",
+    "https://doi.org/10.1145/3763063"
+  ],
+  "abstract": "Zero-knowledge (ZK) protocols enable software developers to provide proofs of their programs’ correctness to other parties without revealing the programs themselves. Regular expressions are pervasive in real-world software, and zero-knowledge protocols have been developed in the past for the problem of checking whether an individual string appears in the language of a regular expression, but no existing protocol addresses the more complex PSPACE-complete problem of proving that two regular expressions are equivalent. We introduce Crêpe, the first ZK protocol for encoding regular expression equivalence proofs and also the first ZK protocol to target a PSPACE-complete problem. Crêpe uses a custom calculus of proof rules based on regular expression derivatives and coinduction, and we introduce a sound and complete algorithm for generating proofs in our format. We test Crêpe on a suite of hundreds of regular expression equivalence proofs. Crêpe can validate large proofs in only a few seconds each.",
+  "is_oa": true,
+  "key": "doi:10.1145/3763063",
+  "paper_id": "d8f2ad7feec2",
+  "discovered_at": "2026-12-07T23:20:35.467870+00:00"
+}

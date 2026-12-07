@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2402520726",
+  "openalex_id": "W2402520726",
+  "title": "Verified decision procedures for MSO on words based on derivatives of regular expressions",
+  "authors": [
+    "Dmitriy Traytel",
+    "Tobias Nipkow"
+  ],
+  "year": 2015,
+  "published_date": "2015-11-05",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796815000246",
+  "url": "https://doi.org/10.1017/s0956796815000246",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/18DCED718D5D525252C97EFA3501B4A4/S0956796815000246a.pdf/div-class-title-verified-decision-procedures-for-mso-on-words-based-on-derivatives-of-regular-expressions-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/18DCED718D5D525252C97EFA3501B4A4/S0956796815000246a.pdf/div-class-title-verified-decision-procedures-for-mso-on-words-based-on-derivatives-of-regular-expressions-div.pdf",
+    "https://doi.org/10.1017/s0956796815000246"
+  ],
+  "abstract": "Monadic second-order logic on finite words is a decidable yet expressive logic into which many decision problems can be encoded. Since MSO formulas correspond to regular languages, equivalence of MSO formulas can be reduced to the equivalence of some regular structures (e.g., automata). This paper presents a verified functional decision procedure for MSO formulas that is not based on automata but on regular expressions. Functional languages are ideally suited for this task: regular expressions are data types and functions on them are defined by pattern matching and recursion and are verified by structural induction. Decision procedures for regular expression equivalence have been formalized before, usually based on Brzozowski derivatives. Yet, for a straightforward embedding of MSO formulas into regular expressions, an extension of regular expressions with a projection operation is required. We prove total correctness and completeness of an equivalence checker for regular expressions extended in that way. We also define a language-preserving translation of formulas into regular expressions with respect to two different semantics of MSO. Our results have been formalized and verified in the theorem prover Isabelle. Using Isabelle's code generation facility, this yields purely functional, formally verified programs that decide equivalence of MSO formulas.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796815000246",
+  "paper_id": "169c73ac5b50",
+  "discovered_at": "2026-12-07T23:20:35.525471+00:00"
+}

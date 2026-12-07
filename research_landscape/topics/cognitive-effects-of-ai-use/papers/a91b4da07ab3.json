@@ -1,0 +1,34 @@
+{
+  "source": "openalex",
+  "source_id": "W7223216598",
+  "openalex_id": "W7223216598",
+  "title": "Effects of question-chain prompting on self-regulated learning, metacognition, and achievement in a generative AI environment",
+  "authors": [
+    "Xiuyu Lin",
+    "Shan Li",
+    "Yijing Zhu",
+    "Hang Ju",
+    "Guozhu Ding"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-23",
+  "venue": "International Journal of Educational Technology in Higher Education",
+  "doi": "10.1186/s41239-026-00632-7",
+  "url": "https://doi.org/10.1186/s41239-026-00632-7",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00632-7.pdf",
+  "source_urls": [
+    "https://doaj.org/article/9eb62c4223024bd8909afa053494f544",
+    "https://doi.org/10.6084/m9.figshare.c.8791862",
+    "https://doi.org/10.6084/m9.figshare.c.8791862.v1",
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00632-7.pdf",
+    "https://doi.org/10.1186/s41239-026-00632-7"
+  ],
+  "abstract": "Generative artificial intelligence (GenAI) offers learners immediate and personalized support, yet unguided interaction may encourage passive use and weaken self-regulated learning (SRL). This study examined whether question-chain prompting can support SRL in human-AI interaction. A quasi-experiment was conducted with 83 undergraduates enrolled in a television program production course. A control group used free-form questioning, whereas two experimental groups used either a progressive or a divergent question-chain strategy. Data included GenAI interaction logs, post-task reflections, metacognitive awareness measures, and course grades. This study found that both question-chain groups demonstrated significantly more learning-strategy and learning-monitoring behaviors than the control group. Reflection data further indicated differences in students’ approaches to human-AI collaboration, although these differences should be interpreted cautiously because the reflection prompts differed by condition. Moreover, both experimental groups scored significantly higher than the control group on knowledge of cognition, regulation of cognition, and academic achievement. No significant differences were found between the progressive and divergent question-chain approaches. The findings suggest that question-chain prompting, implemented as an instructional package of specific, sequenced, and required questions, can promote more active engagement during human-AI interaction and support metacognitive development and learning performance. Question chains offer a practical approach for guiding students’ use of GenAI in educational settings.",
+  "is_oa": true,
+  "key": "doi:10.1186/s41239-026-00632-7",
+  "paper_id": "a91b4da07ab3",
+  "discovered_at": "2026-12-07T07:10:23.277016+00:00",
+  "updated_at": "2026-12-07T07:29:51.352848+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

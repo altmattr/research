@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4402210707",
+  "openalex_id": "W4402210707",
+  "title": "Grammar-based Pattern Matching and Type Checking for Difference Data Structures",
+  "authors": [
+    "Naoki Yamamoto",
+    "Kazunori Ueda"
+  ],
+  "year": 2024,
+  "published_date": "2024-09-09",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/3678232.3678243",
+  "url": "https://doi.org/10.1145/3678232.3678243",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3678232.3678243",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3678232.3678243",
+    "https://doi.org/10.1145/3678232.3678243"
+  ],
+  "abstract": "We propose to extend the concept of difference lists to general data structures and call them difference data structures. Difference lists are well-known in logic programming as a data structure that realizes constant-time concatenation by retaining a reference to the tail as well as the head of the list. In recent years, they are also called list segments and appear as a typical example of separation logic, a logic for handling heaps and pointers. Difference data structures can be utilized to discuss various important concepts in programming languages including functions, evaluation contexts, and continuations, in a unified setting. To handle such structures succinctly and safely, we base this work on a graph rewriting language. We propose a typing method for graph rewriting languages based on graph grammar, which covers structures beyond algebraic data types, to allow users to define difference data types for two different major applications, i.e., (i) users can describe powerful pattern matching with user-defined shapes and (ii) the implementation can statically type-check operations on difference data structures efficiently. Our method introduces the concept of difference at the meta-level, i.e., difference data types are automatically derived from the base data type defined by graph grammar so that we can treat the base structure and difference structure uniformly without type conversion.",
+  "is_oa": true,
+  "key": "doi:10.1145/3678232.3678243",
+  "paper_id": "7ece7ca8ad77",
+  "discovered_at": "2026-12-07T23:20:35.513220+00:00"
+}

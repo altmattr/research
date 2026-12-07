@@ -1,62 +1,33 @@
 version: 1
+# Core fields filled in for every paper (full-text stage). Bibliographic
+# metadata (authors, year, venue, DOI, URL) comes from the paper record, not
+# the reviewer. Topics add their own with `topic_fields` in topic.yaml.
 fields:
-  - id: citation
-    label: Citation
-    instruction: Full citation in author, year, title, venue order.
-  - id: authors
-    label: Authors
-    instruction: Author list as a semicolon-separated string.
-  - id: year
-    label: Year
-    instruction: Publication year as a four-digit number.
-  - id: venue
-    label: Venue
-    instruction: Journal or conference name.
-  - id: doi
-    label: DOI
-    instruction: DOI without the https://doi.org/ prefix, or an empty string.
-  - id: url
-    label: URL
-    instruction: Canonical paper URL.
   - id: research_question
     label: Research question
     instruction: The paper's stated research question or aim.
   - id: study_type
     label: Study type
-    instruction: Experiment, quasi-experiment, survey, case study, systematic review, meta-analysis, theoretical paper, or other.
-  - id: population
-    label: Population and setting
-    instruction: Participants, discipline, institution type, country, and setting.
-  - id: sample_size
-    label: Sample size
-    instruction: Number of participants, papers, or data points, with units.
-  - id: intervention
-    label: Intervention or exposure
-    instruction: What the participants did or were exposed to.
-  - id: comparison
-    label: Comparison or control
-    instruction: Control condition, comparator, or "none reported".
-  - id: outcomes
-    label: Outcome measures
-    instruction: Measures used and whether they are validated.
+    instruction: The kind of paper, in the topic's own terms (e.g. experiment, systematic review, formal semantics, implementation report).
   - id: main_claims
     label: Main claims
     instruction: The concrete claims the authors make.
   - id: key_findings
     label: Key findings
-    instruction: Key numbers with direction and units where reported.
+    instruction: Key results, with numbers, direction and units where reported.
   - id: limitations
     label: Limitations
     instruction: Limitations stated by the authors plus obvious threats to validity.
   - id: data_availability
-    label: Data availability
-    instruction: Whether data or materials are available and where.
+    label: Data and artefact availability
+    instruction: Whether data, code, proofs or other artefacts are available and where.
   - id: evidence_strength
     label: Evidence strength
-    instruction: Brief appraisal of whether the design supports the claims.
+    instruction: Brief appraisal of whether the evidence supports the claims.
   - id: relevance
     label: Relevance
     instruction: Why this paper matters for the topic.
+
 filters:
   - id: topic_match
     question: "Does the paper address the topic: {{topic}}?"

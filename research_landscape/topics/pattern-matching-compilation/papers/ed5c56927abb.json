@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2143964278",
+  "openalex_id": "W2143964278",
+  "title": "Two for the price of one: composing partial evaluation and compilation",
+  "authors": [
+    "Michael Sperber",
+    "Peter J. Thiemann"
+  ],
+  "year": 1997,
+  "published_date": "1997-05-01",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/258915.258935",
+  "url": "https://doi.org/10.1145/258915.258935",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258916.258935",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/258916.258935",
+    "https://doi.org/10.1145/258915.258935"
+  ],
+  "abstract": "One of the flagship applications of partial evaluation is compilation and compiler generation. However, partial evaluation is usually expressed as a source-to-source transformation for high-level languages, whereas realistic compilers produce object code. We close this gap by composing a partial evaluator with a compiler by automatic means. Our work is a successful application of several meta-computation techniques to build the system, both in theory and in practice. The composition is an application of deforestation or fusion. The result is a run-time code generation system built from existing components. Its applications are numerous. For example, it allows the language designer to perform interpreter-based experiments with a source-to-source version of the partial evaluator before building a realistic compiler which generates object code automatically.",
+  "is_oa": true,
+  "key": "doi:10.1145/258915.258935",
+  "paper_id": "ed5c56927abb",
+  "discovered_at": "2026-12-07T23:20:35.496952+00:00"
+}

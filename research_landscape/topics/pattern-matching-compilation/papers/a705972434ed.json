@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2033393158",
+  "openalex_id": "W2033393158",
+  "title": "“Maximal-munch” tokenization in linear time",
+  "authors": [
+    "Thomas Reps"
+  ],
+  "year": 1998,
+  "published_date": "1998-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/276393.276394",
+  "url": "https://doi.org/10.1145/276393.276394",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/276393.276394",
+  "source_urls": [
+    "http://digital.library.wisc.edu/1793/60118",
+    "https://dl.acm.org/doi/pdf/10.1145/276393.276394",
+    "https://doi.org/10.1145/276393.276394"
+  ],
+  "abstract": "The lexical-analysis (or scanning) phase of a compiler attempts to partition an input string into a sequence of tokens. The convention in most languages is that the input is scanned left to right, and each token identified is a “maximal munch” of the remaining input—the longest prefix of the remaining input that is a token of the language. Although most of the standard compiler textbooks present a way to perform maximal-munch tokenization, the algorithm they describe is one that, for certain sets of token definitions, can cause the scanner to exhibit quadratic behavior in the worst case. In the article, we show that maximal-munch tokenization can always be performed in time linear in the size of the input.",
+  "is_oa": true,
+  "key": "doi:10.1145/276393.276394",
+  "paper_id": "a705972434ed",
+  "discovered_at": "2026-12-07T23:20:35.441896+00:00"
+}

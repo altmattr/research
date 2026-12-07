@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1977279860",
+  "openalex_id": "W1977279860",
+  "title": "Denali: A practical algorithm for generating optimal code",
+  "authors": [
+    "Rajeev Joshi",
+    "Greg Nelson",
+    "Yunhong Zhou"
+  ],
+  "year": 2006,
+  "published_date": "2006-11-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1186632.1186633",
+  "url": "https://doi.org/10.1145/1186632.1186633",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1186632.1186633",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/1186632.1186633",
+    "https://doi.org/10.1145/1186632.1186633"
+  ],
+  "abstract": "This article presents a design for the Denali-2 superoptimizer, which will generate minimum-instruction-length machine code for realistic machine architectures using automatic theorem-proving technology: specifically, using E-graph matching (a technique for pattern matching in the presence of equality information) and Boolean satisfiability solving. This article presents a precise definition of the underlying automatic programming problem solved by the Denali-2 superoptimizer. It sketches the E-graph matching phase and presents a detailed exposition and proof of soundness of the reduction of the automatic programming problem to the Boolean satisfiability problem.",
+  "is_oa": true,
+  "key": "doi:10.1145/1186632.1186633",
+  "paper_id": "1c886a61ac23",
+  "discovered_at": "2026-12-07T23:20:35.457034+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W3093192154",
+  "openalex_id": "W3093192154",
+  "title": "Program equivalence for assisted grading of functional programs",
+  "authors": [
+    "Joshua Clune",
+    "Vijay Ramamurthy",
+    "Ruben Martins",
+    "Umut A. Acar"
+  ],
+  "year": 2020,
+  "published_date": "2020-11-13",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3428239",
+  "url": "https://doi.org/10.1145/3428239",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3428239",
+  "source_urls": [
+    "https://arxiv.org/pdf/2010.08051",
+    "http://arxiv.org/abs/2010.08051",
+    "https://dl.acm.org/doi/pdf/10.1145/3428239",
+    "https://doi.org/10.1145/3428239"
+  ],
+  "abstract": "In courses that involve programming assignments, giving meaningful feedback to students is an important challenge. Human beings can give useful feedback by manually grading the programs but this is a time-consuming, labor intensive, and usually boring process. Automatic graders can be fast and scale well but they usually provide poor feedback. Although there has been research on improving automatic graders, research on scaling and improving human grading is limited. We propose to scale human grading by augmenting the manual grading process with an equivalence algorithm that can identify the equivalences between student submissions. This enables human graders to give targeted feedback for multiple student submissions at once. Our technique is conservative in two aspects. First, it identifies equivalence between submissions that are algorithmically similar, e.g., it cannot identify the equivalence between quicksort and mergesort. Second, it uses formal methods instead of clustering algorithms from the machine learning literature. This allows us to prove a soundness result that guarantees that submissions will never be clustered together in error. Despite only reporting equivalence when there is algorithmic similarity and the ability to formally prove equivalence, we show that our technique can significantly reduce grading time for thousands of programming submissions from an introductory functional programming course.",
+  "is_oa": true,
+  "key": "doi:10.1145/3428239",
+  "paper_id": "029d8cacecf9",
+  "discovered_at": "2026-12-07T23:20:35.484891+00:00"
+}

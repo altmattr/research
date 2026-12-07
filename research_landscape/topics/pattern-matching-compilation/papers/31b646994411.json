@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2564450724",
+  "openalex_id": "W2564450724",
+  "title": "Interactive data representation migration: exploiting program dependence to aid program transformation",
+  "authors": [
+    "Krishna Narasimhan",
+    "Christoph Reichenbach",
+    "Julia Lawall"
+  ],
+  "year": 2017,
+  "published_date": "2017-01-02",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "venue_id": "S7407087554",
+  "doi": "10.1145/3018882.3018890",
+  "url": "https://doi.org/10.1145/3018882.3018890",
+  "pdf_url": "https://hal.inria.fr/hal-01408266/document",
+  "source_urls": [
+    "https://hal.inria.fr/hal-01408266/document",
+    "https://inria.hal.science/hal-01408266",
+    "https://lup.lub.lu.se/record/6dbdcc38-7fe4-4ad8-81f1-f23ad5efb9b4"
+  ],
+  "abstract": "Data representation migration is a program transformation that involves changing the type of a particular data structure, and then updating all of the operations that somehow depend on that data structure according to the new type. Changing the data representation can provide benefits such as improving efficiency and improving the quality of the computed results. Performing such a transformation is challenging, because it requires applying data-type specific changes to code fragments that may be widely scattered throughout the source code, connected by dataflow dependencies. Refactoring systems are typically sensitive to dataflow dependencies, but are not programmable with respect to the features of particular data types. Existing program transformation languages provide the needed flexibility, but do not concisely support reasoning about dataflow dependencies. To address the needs of data representation migration, we propose a new approach to program transformation that relies on a notion of semantic dependency: every transformation step propagates the transformation process onward to code that somehow depends on the transformed code. Our approach provides a declarative transformation-specification language, for expressing typespecific transformation rules. We further provide scoped rules, a mechanism for guiding rule application, and tags, a device for simple program analysis within our framework, to enable more powerful program transformations. We have implemented a prototype transformation system based on these ideas for C and C++ code and evaluate it against three example specifications, including vectorization, transformation of integers to big integers, and transformation of array-of-structures data types to structure-of-arrays format. Our evaluation shows that our approach can improve program performance and the precision of the computed results, and that it scales to programs of up to 3700 lines.",
+  "is_oa": true,
+  "key": "doi:10.1145/3018882.3018890",
+  "paper_id": "31b646994411",
+  "discovered_at": "2026-12-07T23:20:35.474032+00:00"
+}

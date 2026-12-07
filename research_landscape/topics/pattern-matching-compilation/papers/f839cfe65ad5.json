@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2806852593",
+  "openalex_id": "W2806852593",
+  "title": "Type variables in patterns",
+  "authors": [
+    "Richard A. Eisenberg",
+    "Joachim Breitner",
+    "Simon Jones"
+  ],
+  "year": 2018,
+  "published_date": "2018-09-17",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/3299711.3242753",
+  "url": "https://doi.org/10.1145/3299711.3242753",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3299711.3242753",
+  "source_urls": [
+    "https://arxiv.org/pdf/1806.03476",
+    "http://arxiv.org/abs/1806.03476",
+    "https://dl.acm.org/doi/pdf/10.1145/3299711.3242753",
+    "https://doi.org/10.1145/3299711.3242753"
+  ],
+  "abstract": "For many years, GHC has implemented an extension to Haskell that allows type variables to be bound in type signatures and patterns, and to scope over terms. This extension was never properly specified. We rectify that oversight here. With the formal specification in hand, the otherwise-labyrinthine path toward a design for binding type variables in patterns becomes blindingly clear. We thus extend ScopedTypeVariables to bind type variables explicitly, obviating the Proxy workaround to the dustbin of history.",
+  "is_oa": true,
+  "key": "doi:10.1145/3299711.3242753",
+  "paper_id": "f839cfe65ad5",
+  "discovered_at": "2026-12-07T23:20:35.453164+00:00"
+}

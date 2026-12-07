@@ -1,0 +1,37 @@
+{
+  "source": "openalex",
+  "source_id": "W7170141766",
+  "openalex_id": "W7170141766",
+  "title": "Efficient Extraction for Effectful E-graphs",
+  "authors": [
+    "Oliver Flatt",
+    "Anjali Pal",
+    "Yihong Zhang",
+    "Ryan Tjoa",
+    "Kirsten Graham",
+    "Alex Fischman",
+    "Chandrakana Nandi",
+    "Eli A. Rosenthal",
+    "Zachary Tatlock",
+    "Haobin Ni"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-01",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3839530",
+  "url": "https://doi.org/10.1145/3839530",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3839530?download=true",
+  "source_urls": [
+    "https://arxiv.org/pdf/2609.31887",
+    "https://arxiv.org/abs/2609.31887",
+    "https://doi.org/10.5281/zenodo.21479729",
+    "https://dl.acm.org/doi/pdf/10.1145/3839530?download=true",
+    "https://doi.org/10.1145/3839530"
+  ],
+  "abstract": "E-graphs have enabled recent advances in program optimization, synthesis, and verification, yet remain difficult to apply to effectful programs whose memory and I/O operations must respect execution order. Existing effect-aware extraction algorithms rely on integer linear programming (ILP) and dominate total runtime. We introduce statewalk DP, a new extraction algorithm that enforces effect ordering efficiently without external solvers. We prove that finding any effect-safe extraction is NP-complete, but show that statewalk DP is tractable in statewalk width, a parameter that measures the complexity of dataflow interactions among effects. In practice, statewalk width generally remains small, enabling statewalk DP to achieve order-of-magnitude speedups over ILP extraction while producing programs comparable to LLVM across our benchmarks. We implement the algorithm in eggcc, a prototype e-graph-based compiler for imperative Bril programs, and demonstrate that effect-aware extraction is no longer a bottleneck.",
+  "is_oa": true,
+  "key": "doi:10.1145/3839530",
+  "paper_id": "12948aecd13f",
+  "discovered_at": "2026-12-07T23:20:35.435968+00:00"
+}

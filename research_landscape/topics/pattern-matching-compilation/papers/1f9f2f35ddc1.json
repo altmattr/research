@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2921453367",
+  "openalex_id": "W2921453367",
+  "title": "Kinds are calling conventions",
+  "authors": [
+    "Paul Downen",
+    "Zena M. Ariola",
+    "Simon Jones",
+    "Richard A. Eisenberg"
+  ],
+  "year": 2020,
+  "published_date": "2020-08-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3408986",
+  "url": "https://doi.org/10.1145/3408986",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3408986",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3408986",
+    "https://doi.org/10.1145/3408986"
+  ],
+  "abstract": "A language supporting polymorphism is a boon to programmers: they can express complex ideas once and reuse functions in a variety of situations. However, polymorphism is pain for compilers tasked with producing efficient code that manipulates concrete values. This paper presents a new intermediate language that allows for efficient static compilation, while still supporting flexible polymorphism. Specifically, it permits polymorphism over not only the types of values, but also the representation of values, the arity of primitive machine functions, and the evaluation order of arguments---all three of which are useful in practice. The key insight is to encode information about a value's calling convention in the kind of its type, rather than in the type itself.",
+  "is_oa": true,
+  "key": "doi:10.1145/3408986",
+  "paper_id": "1f9f2f35ddc1",
+  "discovered_at": "2026-12-07T23:20:35.509640+00:00"
+}

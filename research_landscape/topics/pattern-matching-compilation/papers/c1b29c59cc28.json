@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W1967041135",
+  "openalex_id": "W1967041135",
+  "title": "Intensional analysis of quantified types",
+  "authors": [
+    "Bratin Saha",
+    "Valery Trifonov",
+    "Zhong Shao"
+  ],
+  "year": 2003,
+  "published_date": "2003-03-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/641888.641889",
+  "url": "https://doi.org/10.1145/641888.641889",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/641888.641889",
+  "source_urls": [
+    "http://oai.dtic.mil/oai/oai?&verb=getRecord&metadataPrefix=html&identifier=ADA436494",
+    "https://dl.acm.org/doi/pdf/10.1145/641888.641889",
+    "https://doi.org/10.1145/641888.641889"
+  ],
+  "abstract": "Compilers for polymorphic languages can use run-time type inspection to support advanced implementation techniques such as tagless garbage collection, polymorphic marshalling, and flattened data structures. Intensional type analysis is a type-theoretic framework for expressing and certifying such type-analyzing computations. Unfortunately, existing approaches to intensional analysis do not work well on quantified types such as existential or polymorphic types. This makes it impossible to code (in a type-safe language) applications such as garbage collection, persistency, or marshalling which must be able to examine the type of any run-time value. We present a typed intermediate language that supports the analysis of quantified types. In particular, we provide both type-level and term-level constructs for analyzing quantified types. Our system supports structural induction on quantified types yet type-checking remains decidable. We also show that our system is compatible with a type-erasure semantics.",
+  "is_oa": true,
+  "key": "doi:10.1145/641888.641889",
+  "paper_id": "c1b29c59cc28",
+  "discovered_at": "2026-12-07T23:20:35.530489+00:00"
+}

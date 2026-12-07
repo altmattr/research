@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W2895718634",
+  "openalex_id": "W2895718634",
+  "title": "One tool, many languages: language-parametric transformation with incremental parametric syntax",
+  "authors": [
+    "James Koppel",
+    "Varot Premtoon",
+    "Armando Solar-Lezama"
+  ],
+  "year": 2018,
+  "published_date": "2018-10-24",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3276492",
+  "url": "https://doi.org/10.1145/3276492",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3276492",
+  "source_urls": [
+    "https://arxiv.org/pdf/1707.04600",
+    "http://arxiv.org/abs/1707.04600",
+    "https://dl.acm.org/doi/pdf/10.1145/3276492",
+    "https://doi.org/10.1145/3276492"
+  ],
+  "abstract": "We present a new approach for building source-to-source transformations that can run on multiple programming languages, based on a new way of representing programs called incremental parametric syntax. We implement this approach in Haskell in our Cubix system, and construct incremental parametric syntaxes for C, Java, JavaScript, Lua, and Python. We demonstrate a whole-program refactoring tool that runs on all of them, along with three smaller transformations that each run on several. Our evaluation shows that (1) once a transformation is written, little work is required to configure it for a new language (2) transformations built this way output readable code which preserve the structure of the original, according to participants in our human study, and (3) our transformations can still handle language corner-cases, as validated on compiler test suites.",
+  "is_oa": true,
+  "key": "doi:10.1145/3276492",
+  "paper_id": "ba41f56b4813",
+  "discovered_at": "2026-12-07T23:20:35.512574+00:00"
+}

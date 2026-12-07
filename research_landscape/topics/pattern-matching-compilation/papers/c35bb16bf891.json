@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4379537250",
+  "openalex_id": "W4379537250",
+  "title": "Mosaic: An Interoperable Compiler for Tensor Algebra",
+  "authors": [
+    "Manya Bansal",
+    "Olivia Hsu",
+    "Kunle Olukotun",
+    "Fredrik Kjølstad"
+  ],
+  "year": 2023,
+  "published_date": "2023-06-06",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3591236",
+  "url": "https://doi.org/10.1145/3591236",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3591236",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3591236",
+    "https://doi.org/10.1145/3591236"
+  ],
+  "abstract": "We introduce Mosaic, a sparse tensor algebra compiler that can bind tensor expressions to external functions of other tensor algebra libraries and compilers. Users can extend Mosaic by adding new functions and bind a sub-expression to a function using a scheduling API. Mosaic substitutes the bound sub-expressions with calls to the external functions and automatically generates the remaining code using a default code generator. As the generated code is fused by default, users can productively leverage both fusion and calls to specialized functions within the same compiler. We demonstrate the benefits of our dual approach by showing that calling hand-written CPU and specialized hardware functions can provide speedups of up to 206× against fused code in some cases, while generating fused code can provide speedups of up to 3.57× against code that calls external functions in other cases. Mosaic also offers a search system that can automatically map an expression to a set of registered external functions. Both the explicit binding and automatic search are verified by Mosaic. Additionally, the interface for adding new external functions is simple and general. Currently, 38 external functions have been added to Mosaic, with each addition averaging 20 lines of code.",
+  "is_oa": true,
+  "key": "doi:10.1145/3591236",
+  "paper_id": "c35bb16bf891",
+  "discovered_at": "2026-12-07T23:20:35.403901+00:00"
+}

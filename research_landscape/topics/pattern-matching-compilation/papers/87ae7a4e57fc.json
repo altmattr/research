@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W2152540097",
+  "openalex_id": "W2152540097",
+  "title": "A reflective functional language for hardware design and theorem proving",
+  "authors": [
+    "Jim Grundy",
+    "Tom Melham",
+    "John W. O’Leary"
+  ],
+  "year": 2005,
+  "published_date": "2005-10-28",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796805005757",
+  "url": "https://doi.org/10.1017/s0956796805005757",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FB955BDD939520270BA0B07796CD08FC/S0956796805005757a.pdf/div-class-title-a-reflective-functional-language-for-hardware-design-and-theorem-proving-div.pdf",
+  "source_urls": [
+    "https://ora.ox.ac.uk/objects/uuid:be969e96-91b2-482e-ae15-fba510edeb77/files/m7d31c81b34a906c30b860030a3c13cfb",
+    "https://ora.ox.ac.uk/objects/uuid:f1ac5b6b-3c8d-4c84-985d-1138bc68151c/files/ma0d47c4dea4cb7267af356413747aa6f",
+    "https://ora.ox.ac.uk/objects/uuid:be969e96-91b2-482e-ae15-fba510edeb77",
+    "https://ora.ox.ac.uk/objects/uuid:f1ac5b6b-3c8d-4c84-985d-1138bc68151c",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FB955BDD939520270BA0B07796CD08FC/S0956796805005757a.pdf/div-class-title-a-reflective-functional-language-for-hardware-design-and-theorem-proving-div.pdf",
+    "https://doi.org/10.1017/s0956796805005757"
+  ],
+  "abstract": "This paper introduces reFLect, a functional programming language with reflection features intended for applications in hardware design and verification. The reFLect language is strongly typed and similar to ML, but has quotation and antiquotation constructs. These may be used to construct and decompose expressions in the reFLect language itself. The paper motivates and presents the syntax and type system of this language, which brings together a new combination of pattern-matching and reflection features targeted specifically at our application domain. It also gives an operational semantics based on a novel use of contexts as expression constructors, and it presents a scheme for compiling reFLect programs using the same context mechanism.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796805005757",
+  "paper_id": "87ae7a4e57fc",
+  "discovered_at": "2026-12-07T23:20:35.395450+00:00"
+}

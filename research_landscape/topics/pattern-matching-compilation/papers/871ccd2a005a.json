@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W1998594782",
+  "openalex_id": "W1998594782",
+  "title": "Polynomial-time inverse computation for accumulative functions with multiple data traversals",
+  "authors": [
+    "Kazutaka Matsuda",
+    "Kazuhiro Inaba",
+    "Keisuke Nakano"
+  ],
+  "year": 2012,
+  "published_date": "2012-03-01",
+  "venue": "LISP and Symbolic Computation",
+  "venue_id": "S4210228303",
+  "doi": "10.1007/s10990-013-9097-8",
+  "url": "https://doi.org/10.1007/s10990-013-9097-8",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10990-013-9097-8.pdf",
+  "source_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s10990-013-9097-8.pdf",
+    "https://doi.org/10.1007/s10990-013-9097-8"
+  ],
+  "abstract": "The problem of inverse computation has many potential applications such as serialization/deserialization, providing support for undo, and test-case generation for software testing. In this paper, we propose an inverse computation method that always terminates for a class of functions known as parameter-linear macro tree transducers, which involve multiple data traversals and the use of accumulations. The key to our method is the observation that a function in the class can be regarded as a non-accumulative context-generating transformation without multiple data traversals. Accordingly, we demonstrate that it is easy to achieve terminating inverse computation for the class by context-wise memoization of the inverse computation results. We also show that when we use a tree automaton to express the inverse computation results, the inverse computation runs in time polynomial to the size of the original output and the textual program size.",
+  "is_oa": true,
+  "key": "doi:10.1007/s10990-013-9097-8",
+  "paper_id": "871ccd2a005a",
+  "discovered_at": "2026-12-07T23:20:35.479855+00:00"
+}

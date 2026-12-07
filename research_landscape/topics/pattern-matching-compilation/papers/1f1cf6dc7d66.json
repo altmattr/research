@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7114999971",
+  "openalex_id": "W7114999971",
+  "title": "Formalizing Weighted Pushdown Systems in Isabelle/HOL",
+  "authors": [
+    "Anders Schlichtkrull",
+    "Morten Konggaard Schou"
+  ],
+  "year": 2025,
+  "published_date": "2025-09-10",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "venue_id": "S7407088704",
+  "doi": "10.1145/3756907.3756912",
+  "url": "https://doi.org/10.1145/3756907.3756912",
+  "pdf_url": "",
+  "source_urls": [
+    "https://vbn.aau.dk/ws/files/808280834/3756907.3756912.pdf",
+    "https://vbn.aau.dk/da/publications/ce3d2739-dad0-4e33-9683-1c6d30eea833",
+    "https://doi.org/10.1145/3756907.3756912"
+  ],
+  "abstract": "Pushdown systems are a fundamental formalism in computer science with applications in model checking and program analysis. As a generalization, weighted pushdown systems associate transitions in pushdown systems with weights, thus allowing one to calculate the cost of reaching configurations, where the cost is measured over an algebraic structure. Several model checkers and program analysis tools apply libraries for weighted pushdown system reachability. In this paper, we formalize weighted pushdown systems in Isabelle/HOL. Specifically, we formally prove the correctness of an algorithm for reachability in such systems and extract a verified implementation of the algorithm as a functional program. This requires us to formalize bounded idempotent semirings and sums over countably infinite sets of their elements, as well as saturation procedures that compute these sums. We use differential testing to compare our implementation with a state-of-the-art implementation called PDAAAL. Our testing revealed an error in PDAAAL which we have remedied.",
+  "is_oa": true,
+  "key": "doi:10.1145/3756907.3756912",
+  "paper_id": "1f1cf6dc7d66",
+  "discovered_at": "2026-12-07T23:20:35.468367+00:00"
+}

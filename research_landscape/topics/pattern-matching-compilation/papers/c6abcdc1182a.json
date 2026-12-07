@@ -18,6 +18,11 @@
   "key": "doi:10.1145/2643135.2643158",
   "paper_id": "c6abcdc1182a",
   "discovered_at": "2026-12-07T01:41:12.526197+00:00",
-  "updated_at": "2026-12-07T01:41:12.526204+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:15.242740+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://hal.archives-ouvertes.fr/hal-01054667/file/ppdp-declarative-pattern-version-Hal.pdf",
+    "https://hal.science/hal-01054667"
+  ],
+  "venue_id": "S7407088704"
 }

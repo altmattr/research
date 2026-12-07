@@ -1,0 +1,30 @@
+{
+  "source": "openalex",
+  "source_id": "W4363676382",
+  "openalex_id": "W4363676382",
+  "title": "Parameterized Algebraic Protocols",
+  "authors": [
+    "Andreia Mordido",
+    "Janek Spaderna",
+    "Peter J. Thiemann",
+    "Vasco Thudichum Vasconcelos"
+  ],
+  "year": 2023,
+  "published_date": "2023-06-06",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3591277",
+  "url": "https://doi.org/10.1145/3591277",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3591277",
+  "source_urls": [
+    "https://arxiv.org/pdf/2304.03764",
+    "http://arxiv.org/abs/2304.03764",
+    "https://dl.acm.org/doi/pdf/10.1145/3591277",
+    "https://doi.org/10.1145/3591277"
+  ],
+  "abstract": "We propose algebraic protocols that enable the definition of protocol templates and session types analogous to the definition of domain-specific types with algebraic datatypes. Parameterized algebraic protocols subsume all regular as well as most context-free and nested session types and, at the same time, replace the expensive superlinear algorithms for type checking by a nominal check that runs in linear time. Algebraic protocols in combination with polymorphism increase expressiveness and modularity by facilitating new ways of parameterizing and composing session types.",
+  "is_oa": true,
+  "key": "doi:10.1145/3591277",
+  "paper_id": "47b326dd85e0",
+  "discovered_at": "2026-12-07T23:20:35.459803+00:00"
+}

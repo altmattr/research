@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2053004159",
+  "openalex_id": "W2053004159",
+  "title": "Orchestrating interactions among parallel computations",
+  "authors": [
+    "Susan L. Graham",
+    "Steven E. Lucco",
+    "Oliver J. Sharp"
+  ],
+  "year": 1993,
+  "published_date": "1993-06-01",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/155090.155100",
+  "url": "https://doi.org/10.1145/155090.155100",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/155090.155100",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/155090.155100",
+    "https://doi.org/10.1145/155090.155100"
+  ],
+  "abstract": "Many parallel programs contain multiple sub-computations, each with distinct communication and load balancing requirements. The traditional approach to compiling such programs is to impose a processor synchronization barrier between sub-computations, optimizing each as a separate entity. This paper develops a methodology for managing the interactions among sub-computations, avoiding strict synchronization where concurrent or pipelined relationships are possible. Our approach to compiling parallel programs has two components: symbolic data access analysis and adaptive runtime support. We summarize the data access behavior of sub-computations (such as loop nests) and split them to expose concurrency and pipelining opportunities. The split transformation has been incorporated into an extended FORTRAN compiler, which outputs a FORTRAN 77 program augmented with calls to library routines written in C and a coarse-grained dataflow graph summarizing the exposed parallelism. The compiler encodes symbolic information, including loop bounds and communication requirements, for an adaptive runtime system, which uses runtime information to improve the scheduling efficiency of irregular sub-computations. The runtime system incorporates algorithms that allocate processing resources to concurrently executing sub-computations and choose communication granularity. We have demonstrated that these dynamic techniques substantially improve performance on a range of production applications including climate modeling and x-ray tomography, expecially when large numbers of processors are available.",
+  "is_oa": true,
+  "key": "doi:10.1145/155090.155100",
+  "paper_id": "30e2c8d0a9a6",
+  "discovered_at": "2026-12-07T23:20:35.417083+00:00"
+}

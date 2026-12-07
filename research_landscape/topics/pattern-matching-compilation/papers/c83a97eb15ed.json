@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W1991234099",
+  "openalex_id": "W1991234099",
+  "title": "Verified interoperable implementations of security protocols",
+  "authors": [
+    "Karthikeyan Bhargavan",
+    "Cédric Fournet",
+    "Andrew D. Gordon",
+    "Stephen Tse"
+  ],
+  "year": 2008,
+  "published_date": "2008-12-01",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "venue_id": "S41449414",
+  "doi": "10.1145/1452044.1452049",
+  "url": "https://doi.org/10.1145/1452044.1452049",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/1452044.1452049",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/1452044.1452049",
+    "https://doi.org/10.1145/1452044.1452049"
+  ],
+  "abstract": "We present an architecture and tools for verifying implementations of security protocols. Our implementations can run with both concrete and symbolic implementations of cryptographic algorithms. The concrete implementation is for production and interoperability testing. The symbolic implementation is for debugging and formal verification. We develop our approach for protocols written in F#, a dialect of ML, and verify them by compilation to ProVerif, a resolution-based theorem prover for cryptographic protocols. We establish the correctness of this compilation scheme, and we illustrate our approach with protocols for Web Services security.",
+  "is_oa": true,
+  "key": "doi:10.1145/1452044.1452049",
+  "paper_id": "c83a97eb15ed",
+  "discovered_at": "2026-12-07T23:20:35.502134+00:00"
+}

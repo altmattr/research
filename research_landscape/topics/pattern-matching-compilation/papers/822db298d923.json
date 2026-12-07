@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W3188083979",
+  "openalex_id": "W3188083979",
+  "title": "Extracting functional programs from Coq, in Coq",
+  "authors": [
+    "Danil Annenkov",
+    "Mikkel Milo",
+    "Jakob Botsch Nielsen",
+    "Bas Spitters"
+  ],
+  "year": 2022,
+  "published_date": "2022-08-22",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796822000077",
+  "url": "https://doi.org/10.1017/s0956796822000077",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ACA1A3F43DD4EA96646F705BC2F8E370/S0956796822000077a.pdf/div-class-title-extracting-functional-programs-from-coq-in-coq-div.pdf",
+  "source_urls": [
+    "https://arxiv.org/pdf/2108.02995",
+    "http://arxiv.org/abs/2108.02995",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ACA1A3F43DD4EA96646F705BC2F8E370/S0956796822000077a.pdf/div-class-title-extracting-functional-programs-from-coq-in-coq-div.pdf",
+    "https://pure.au.dk/ws/files/221015064/2108.02995v1.pdf",
+    "https://doi.org/10.1017/s0956796822000077",
+    "https://pure.au.dk/portal/en/publications/44b6289b-5b80-4282-9c0e-df5571674e48",
+    "https://pure.au.dk/portal/en/publications/e53940c1-9b48-4c55-8462-d0872659e097"
+  ],
+  "abstract": "We implement extraction of Coq programs to functional languages based on MetaCoq’s certified erasure. We extend the MetaCoq erasure output language with typing information and use it as an intermediate representation, which we call ${\\lambda^T_\\square}$. We complement the extraction functionality with a full pipeline that includes several standard transformations (e.g. eta-expansion and inlining) implemented in a proof-generating manner along with a verified optimisation pass removing unused arguments. We prove the pass correct wrt. a conventional call-by-value operational semantics of functional languages. From the optimised ${\\lambda^T_\\square}$ representation, we obtain code in two functional smart contract languages, Liquidity and CameLIGO, the functional language Elm, and a subset of the multi-paradigm language for systems programming Rust. Rust is currently gaining popularity as a language for smart contracts, and we demonstrate how our extraction can be used to extract smart contract code for the Concordium network. The development is done in the context of the ConCert framework that enables smart contract verification. We contribute with two verified real-world smart contracts (boardroom voting and escrow), which we use, among other examples, to exemplify the applicability of the pipeline. In addition, we develop a verified web application and extract it to fully functional Elm code. In total, this gives us a way to write dependently typed programs in Coq, verify, and then extract them to several target languages while retaining a small trusted computing base of only MetaCoq and the pretty-printers into these languages.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796822000077",
+  "paper_id": "822db298d923",
+  "discovered_at": "2026-12-07T23:20:35.520560+00:00"
+}

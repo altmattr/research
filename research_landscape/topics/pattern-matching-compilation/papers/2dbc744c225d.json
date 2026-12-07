@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W2898152370",
+  "openalex_id": "W2898152370",
+  "title": "Incrementalizing lattice-based program analyses in Datalog",
+  "authors": [
+    "Tamás Szabó",
+    "Gábor Bergmann",
+    "Sebastian Thore Erdweg",
+    "Markus Voelter"
+  ],
+  "year": 2018,
+  "published_date": "2018-10-24",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3276509",
+  "url": "https://doi.org/10.1145/3276509",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3276509",
+  "source_urls": [
+    "https://real.mtak.hu/113768/1/3276509.pdf",
+    "https://publikationen.bibliothek.kit.edu/1000188588",
+    "http://real.mtak.hu/113768/1/3276509.pdf",
+    "http://resolver.tudelft.nl/uuid:03263723-4cdd-446f-8792-03ed6404cc85",
+    "https://doi.org/10.5445/ir/1000188588",
+    "https://dl.acm.org/doi/pdf/10.1145/3276509",
+    "https://doi.org/10.1145/3276509"
+  ],
+  "abstract": "Program analyses detect errors in code, but when code changes frequently as in an IDE, repeated re-analysis from-scratch is unnecessary: It leads to poor performance unless we give up on precision and recall. Incremental program analysis promises to deliver fast feedback without giving up on precision or recall by deriving a new analysis result from the previous one. However, Datalog and other existing frameworks for incremental program analysis are limited in expressive power: They only support the powerset lattice as representation of analysis results, whereas many practically relevant analyses require custom lattices and aggregation over lattice values. To this end, we present a novel algorithm called DRedL that supports incremental maintenance of recursive lattice-value aggregation in Datalog. The key insight of DRedL is to dynamically recognize increasing replacements of old lattice values by new ones, which allows us to avoid the expensive deletion of the old value. We integrate DRedL into the analysis framework IncA and use IncA to realize incremental implementations of strong-update points-to analysis and string analysis for Java. As our performance evaluation demonstrates, both analyses react to code changes within milliseconds.",
+  "is_oa": true,
+  "key": "doi:10.1145/3276509",
+  "paper_id": "2dbc744c225d",
+  "discovered_at": "2026-12-07T23:20:35.529230+00:00"
+}

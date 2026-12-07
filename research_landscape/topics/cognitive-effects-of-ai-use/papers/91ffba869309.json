@@ -1,0 +1,33 @@
+{
+  "source": "openalex",
+  "source_id": "W7236556405",
+  "openalex_id": "W7236556405",
+  "title": "How teachers judge creativity in generative AI-assisted student work: A cross-cultural pathway model for higher education assessment",
+  "authors": [
+    "Longyu Zhang",
+    "Guanbo Liang",
+    "Yisiyang Yuan",
+    "Cong Fang",
+    "Yue Wu",
+    "Stephen Jia Wang",
+    "Shijian Luo"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-20",
+  "venue": "Computers and Education Artificial Intelligence",
+  "doi": "10.1016/j.caeai.2026.100694",
+  "url": "https://doi.org/10.1016/j.caeai.2026.100694",
+  "pdf_url": "",
+  "source_urls": [
+    "https://doaj.org/article/15c6965ed3d1484891737cc9583fecc8",
+    "https://doi.org/10.1016/j.caeai.2026.100694"
+  ],
+  "abstract": "Generative artificial intelligence (GenAI) is changing how students produce GenAI-assisted artifacts and how teachers evaluate their creative qualities in higher education. Yet little research has examined how teachers perceive the creativity of student artifacts produced through human–AI interaction. This study develops and validates a context-sensitive pathway model of teachers’ product-level creativity judgments and examines implications for process-aware assessment in GenAI-assisted learning. A sequential mixed-methods design combined focus groups with higher education teachers (N = 20) and a survey of higher education teachers in China and the United States (N = 654). Data were analyzed using PLS-SEM, multi-group analysis, and artificial neural networks as a prediction-oriented robustness check. Novelty, resolution, aesthetics, and affect formed a shared evaluative core across the two groups. Compared with U.S. teachers, diversity and transferability showed stronger associations with perceived creativity among Chinese teachers, whereas inspiration and affect showed stronger associations among U.S. teachers. These between-group differences should be interpreted as context-associated rather than uniquely culture-driven. For educational assessment, the findings support combining product-level criteria with process evidence of student contribution, including prompts, revision histories, and reflective rationales. The study contributes to GenAI assessment research by explaining how teachers judge the perceived creativity of GenAI-assisted artifacts while distinguishing artifact-level evaluation from attribution of student creativity.",
+  "is_oa": true,
+  "key": "doi:10.1016/j.caeai.2026.100694",
+  "paper_id": "91ffba869309",
+  "discovered_at": "2026-12-07T07:10:23.269786+00:00",
+  "updated_at": "2026-12-07T07:28:24.410796+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "arxiv_id": ""
+}

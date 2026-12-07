@@ -1,0 +1,31 @@
+{
+  "source": "openalex",
+  "source_id": "W3212295967",
+  "openalex_id": "W3212295967",
+  "title": "Type-level programming with match types",
+  "authors": [
+    "Olivier Blanvillain",
+    "Jonathan Immanuel Brachthäuser",
+    "Maxime Kjaer",
+    "Martin Odersky"
+  ],
+  "year": 2022,
+  "published_date": "2022-01-12",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3498698",
+  "url": "https://doi.org/10.1145/3498698",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3498698",
+  "source_urls": [
+    "https://infoscience.epfl.ch/bitstreams/68106452-4f1e-46c8-8a14-2e7b39aa4c6b/download",
+    "http://infoscience.epfl.ch/record/290019",
+    "http://infoscience.epfl.ch/record/293561",
+    "https://dl.acm.org/doi/pdf/10.1145/3498698",
+    "https://doi.org/10.1145/3498698"
+  ],
+  "abstract": "Type-level programming is becoming more and more popular in the realm of functional programming. However, the combination of type-level programming and subtyping remains largely unexplored in practical programming languages. This paper presents match types, a type-level equivalent of pattern matching. Match types integrate seamlessly into programming languages with subtyping and, despite their simplicity, offer significant additional expressiveness. We formalize the feature of match types in a calculus based on System F sub and prove its soundness. We practically evaluate our system by implementing match types in the Scala 3 reference compiler, thus making type-level programming readily available to a broad audience of programmers.",
+  "is_oa": true,
+  "key": "doi:10.1145/3498698",
+  "paper_id": "093709a46101",
+  "discovered_at": "2026-12-07T23:20:35.450759+00:00"
+}

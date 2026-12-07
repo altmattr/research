@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2136678187",
+  "openalex_id": "W2136678187",
+  "title": "A functional toolkit for morphological and phonological processing, application to a Sanskrit tagger",
+  "authors": [
+    "Gérard Huet"
+  ],
+  "year": 2005,
+  "published_date": "2005-01-07",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796804005416",
+  "url": "https://doi.org/10.1017/s0956796804005416",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/52F91F2AB03C5A222F1E85AFD0899629/S0956796804005416a.pdf/div-class-title-a-functional-toolkit-for-morphological-and-phonological-processing-application-to-a-sanskrit-tagger-div.pdf",
+  "source_urls": [
+    "https://hal.science/hal-00424306",
+    "https://oskar-bordeaux.fr/handle/20.500.12278/198305",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/52F91F2AB03C5A222F1E85AFD0899629/S0956796804005416a.pdf/div-class-title-a-functional-toolkit-for-morphological-and-phonological-processing-application-to-a-sanskrit-tagger-div.pdf",
+    "https://doi.org/10.1017/s0956796804005416"
+  ],
+  "abstract": "We present the Zen toolkit for morphological and phonological processing of natural languages. This toolkit is presented in literate programming style, in the Pidgin ML subset of the Objective Caml functional programming language. This toolkit is based on a systematic representation of finite state automata and transducers as decorated lexical trees. All operations on the state space data structures use the zipper technology, and a uniform sharing functor permits systematic maximum sharing as dags. A particular case of lexical maps is specially convenient for building invertible morphological operations such as inflected forms dictionaries, using a notion of differential word. As a particular application, we describe a general method for tagging a natural language text given as a phoneme stream by analysing possible euphonic liaisons between words belonging to a lexicon of inflected forms. The method uses the toolkit methodology by constructing a non-deterministic transducer, implementing rational rewrite rules, by mechanical decoration of a trie representation of the lexicon index. The algorithm is linear in the size of the lexicon. A coroutine interpreter is given, and its correctness and completeness are formally proved. An application to the segmentation of Sanskrit by sandhi analysis is demonstrated.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796804005416",
+  "paper_id": "25ebb7fee179",
+  "discovered_at": "2026-12-07T23:20:35.433086+00:00"
+}

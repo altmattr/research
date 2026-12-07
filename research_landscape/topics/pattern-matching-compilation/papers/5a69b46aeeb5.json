@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W2068336423",
+  "openalex_id": "W2068336423",
+  "title": "Type error slicing in implicitly typed higher-order languages",
+  "authors": [
+    "Christian Haack",
+    "J. B. Wells"
+  ],
+  "year": 2004,
+  "published_date": "2004-03-01",
+  "venue": "Science of Computer Programming",
+  "venue_id": "S21029587",
+  "doi": "10.1016/j.scico.2004.01.004",
+  "url": "https://doi.org/10.1016/j.scico.2004.01.004",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S016764230400005X/pdf",
+  "source_urls": [
+    "http://hdl.handle.net/2066/161692",
+    "https://www.sciencedirect.com/science/article/pii/S016764230400005X/pdf",
+    "https://doi.org/10.1016/j.scico.2004.01.004"
+  ],
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/j.scico.2004.01.004",
+  "paper_id": "5a69b46aeeb5",
+  "discovered_at": "2026-12-07T23:20:35.485363+00:00"
+}

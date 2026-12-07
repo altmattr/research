@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2160701881",
+  "openalex_id": "W2160701881",
+  "title": "Inlining as staged computation",
+  "authors": [
+    "Stefan Monnier",
+    "Zhong Shao"
+  ],
+  "year": 2003,
+  "published_date": "2003-05-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796802004616",
+  "url": "https://doi.org/10.1017/s0956796802004616",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AC9DC073D315A61870C3D85FEBF23657/S0956796802004616a.pdf/div-class-title-inlining-as-staged-computation-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AC9DC073D315A61870C3D85FEBF23657/S0956796802004616a.pdf/div-class-title-inlining-as-staged-computation-div.pdf",
+    "https://doi.org/10.1017/s0956796802004616"
+  ],
+  "abstract": "Inlining and specialization appear in various forms throughout the implementation of modern programming languages. From mere compiler optimizations to sophisticated techniques in partial evaluation, they are omnipresent, yet each application is treated differently. This paper is an attempt at uncovering the relations between inlining (as done in production compilers) and staged computation (as done in partial evaluators) in the hope of bringing together the research advances in both fields. Using a two-level lambda calculus as the intermediate language, we show how to model inlining as a staged computation while avoiding unnecessary code duplication. The new framework allows us to define inlining annotations formally and to reason about their interactions with module code. In fact, we present a cross-module inlining algorithm that inlines all functions marked inlinable, even in the presence of ML-style parameterized modules.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796802004616",
+  "paper_id": "e94f15afb726",
+  "discovered_at": "2026-12-07T23:20:35.420414+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W4410038819",
+  "openalex_id": "W4410038819",
+  "title": "A Mostly CPS, Partly ANF Translation of Dependent Types",
+  "authors": [
+    "Youyou Cong",
+    "Hironori Kawazoe",
+    "Hidehiko Masuhara"
+  ],
+  "year": 2024,
+  "published_date": "2024-08-26",
+  "venue": "Implementation and Application of Functional Languages",
+  "venue_id": "S4306418865",
+  "doi": "10.1145/3723325.3723341",
+  "url": "https://doi.org/10.1145/3723325.3723341",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3723325.3723341",
+  "source_urls": [
+    "http://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100925118",
+    "https://dl.acm.org/doi/pdf/10.1145/3723325.3723341",
+    "https://doi.org/10.1145/3723325.3723341"
+  ],
+  "abstract": "Type-preserving compilation is an approach to building reliable compilers. The technique has recently been extended to dependently typed languages, but existing approaches have practical and theoretical shortcomings. We present a dependent-type-preserving translation into continuation-passing style (CPS). As improvements from previous work, our translation yields no administrative redexes, and its output can be typed using standard typing rules. This is achieved by defining an auxiliary translation that produces let -represented continuations in selected cases. The unique design makes the output of the translation partly look like A-normal form (ANF).",
+  "is_oa": true,
+  "key": "doi:10.1145/3723325.3723341",
+  "paper_id": "c60e143331c2",
+  "discovered_at": "2026-12-07T23:20:35.511310+00:00"
+}

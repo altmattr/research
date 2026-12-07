@@ -17,6 +17,11 @@
   "key": "doi:10.1017/s0956796800001179",
   "paper_id": "06348eafc2fc",
   "discovered_at": "2026-12-07T01:41:12.529703+00:00",
-  "updated_at": "2026-12-07T01:41:12.529710+00:00",
-  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+  "updated_at": "2026-12-07T07:31:45.678060+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3388FFCCA872572087B8D1678D752F44/S0956796800001179a.pdf/div-class-title-safe-fusion-of-functional-expressions-ii-further-improvements-a-href-fn01-ref-type-fn-a-div.pdf",
+    "https://doi.org/10.1017/s0956796800001179"
+  ],
+  "venue_id": "S12266929"
 }

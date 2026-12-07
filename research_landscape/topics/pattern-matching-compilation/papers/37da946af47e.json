@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4396214415",
+  "openalex_id": "W4396214415",
+  "title": "Persimmon: Nested Family Polymorphism with Extensible Variant Types",
+  "authors": [
+    "Anastasiya Kravchuk-Kirilyuk",
+    "Gary Feng",
+    "Jonas Iskander",
+    "Yizhou Zhang",
+    "Nada Amin"
+  ],
+  "year": 2024,
+  "published_date": "2024-04-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3649836",
+  "url": "https://doi.org/10.1145/3649836",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3649836",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3649836",
+    "https://doi.org/10.1145/3649836"
+  ],
+  "abstract": "Many obstacles stand in the way of modular, extensible code. Some language constructs, such as pattern matching, are not easily extensible. Inherited code may not be type safe in the presence of extended types. The burden of setting up design patterns can discourage users, and parameter clutter can make the code less readable. Given these challenges, it is no wonder that extensibility often gives way to code duplication. We present our solution: Persimmon, a functional system with nested family polymorphism, extensible variant types, and extensible pattern matching. Most constructs in our language are built-in \"extensibility hooks,\" cutting down on the parameter clutter and user burden associated with extensible code. Persimmon preserves the relationships between nested families upon inheritance, enabling extensibility at a large scale. Since nested family polymorphism can express composable extensions, Persimmon supports mixins via an encoding. We show how Persimmon can be compiled into a functional language without extensible variants with our translation to Scala. Finally, we show that our system is sound by proving the properties of progress and preservation.",
+  "is_oa": true,
+  "key": "doi:10.1145/3649836",
+  "paper_id": "37da946af47e",
+  "discovered_at": "2026-12-07T23:20:35.456336+00:00"
+}

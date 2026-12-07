@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W2537703000",
+  "openalex_id": "W2537703000",
+  "title": "Reflections on LMS: exploring front-end alternatives",
+  "authors": [
+    "Tiark Rompf"
+  ],
+  "year": 2016,
+  "published_date": "2016-10-30",
+  "venue": "Symposium on Scala",
+  "venue_id": "S4306420996",
+  "doi": "10.1145/2998392.2998399",
+  "url": "https://doi.org/10.1145/2998392.2998399",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=2998399&type=pdf",
+  "source_urls": [
+    "https://dl.acm.org/ft_gateway.cfm?id=2998399&type=pdf",
+    "https://doi.org/10.1145/2998392.2998399"
+  ],
+  "abstract": "Metaprogramming techniques to generate code at runtime in a general-purpose meta-language have seen a surge of interest in recent years, driven by the widening performance gap between high-level languages and emerging hardware platforms. In the context of Scala, the LMS (Lightweight Modular Staging) framework has contributed to ``abstraction without regret''--high-level programming without performance penalty--in a number of challenging domains, through runtime code generation and embedded compiler pipelines based on stacks of DSLs. Based on this experience, this paper crystallizes some of the design decisions of LMS and discusses potential alternatives, which maintain the underlying spirit but differ in implementation choices: specifically, strategies for realizing more flexible front-end embeddings using type classes instead of higher-kinded types, and strategies for type-safe metaprogramming with untyped intermediate representations.",
+  "is_oa": true,
+  "key": "doi:10.1145/2998392.2998399",
+  "paper_id": "7b65e8697c68",
+  "discovered_at": "2026-12-07T23:20:35.414632+00:00"
+}

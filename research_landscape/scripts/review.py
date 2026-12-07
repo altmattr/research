@@ -1,443 +1,373 @@
 #!/usr/bin/env python3
-"""Review queued papers with the opencode reviewer agent."""
+"""Review support for an agent working in-session. No model calls.
+
+The agent writes review files directly (format in scripts/review.md); this
+script lists the work and keeps everything derived from those files in step.
+
+  worklist  Print the topic's criteria (filters, fields, indexes) and the next
+            N papers to review: abstracts to screen inline, or the path of the
+            fetched full text. Pending means no final review file yet;
+            papers with no retrievable text are marked needs source.
+  sync      Check every review file and rebuild the topic's index files
+            (e.g. patterns.yaml). Decisions are computed from the filter
+            answers. Idempotent; exits 1 if any review file has problems.
+  status    Counts per topic.
+"""
 
 from __future__ import annotations
 
 import argparse
-import html
-import json
-import re
-import shutil
-import subprocess
+import signal
 import sys
-import time
+import textwrap
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+import yaml
+
 from common import (
+    ANSWERS,
+    FRONT_MATTER_RE,
     atomic_write_text,
+    build_fields,
     build_filters,
-    dequeue,
-    enqueue,
-    ensure_dir,
-    extract_json_object,
     find_paper,
     get_topic_dir,
     head_tail_text,
     iter_topic_dirs,
     load_global_config,
     load_papers,
-    load_queue,
+    load_review_record,
     load_site_config,
     load_topic,
-    now_iso,
+    load_yaml,
     paper_id,
-    paper_label,
-    review_path,
-    save_paper,
-    save_queue,
-    stable_id,
-    write_log,
-    write_review_record,
+    paper_status,
+    rel,
+    text_path,
+    topic_indexes,
+    top_level_sections,
 )
-import llm
-from screen import screen_as_review, screen_paper
-from todo import add_task, resolve_matching
+from sources import fetch_text, process_inbox
+
+INSTRUCTIONS = Path(__file__).resolve().parent / "review.md"
+CONFIDENCE = {"high", "medium", "low"}
+STAGES = {"abstract", "full_text"}
 
 
-
-def _text_path(topic_dir: Path, paper: Dict[str, Any]) -> Path:
-    value = str(paper.get("text_path") or "")
-    if value:
-        path = Path(value)
-        return path if path.is_absolute() else topic_dir / path
-    return topic_dir / "cache" / f"{stable_id(paper.get('key', ''), length=16)}.txt"
+# ---------------------------------------------------------------- worklist
 
 
-def _strip_html(raw: str) -> str:
-    raw = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", raw)
-    raw = re.sub(r"(?i)<br\s*/?>", "\n", raw)
-    raw = re.sub(r"(?i)</p>", "\n\n", raw)
-    text = re.sub(r"(?s)<[^>]+>", " ", raw)
-    text = html.unescape(text)
-    text = re.sub(r"[ \t]+", " ", text)
-    text = re.sub(r"\n\s*\n\s*\n+", "\n\n", text)
-    return text.strip()
+def load_index(topic_dir: Path, index: Dict[str, Any]) -> Dict[str, Dict[str, Any]]:
+    data = load_yaml(topic_dir / index["file"], {}) or {}
+    out: Dict[str, Dict[str, Any]] = {}
+    if isinstance(data, dict):
+        for key, value in data.items():
+            if isinstance(value, dict):
+                out[str(key)] = {
+                    "description": str(value.get("description") or ""),
+                    "papers": value.get("papers") if isinstance(value.get("papers"), dict) else {},
+                }
+    return out
 
 
-def fetch_source_text(topic_dir: Path, paper: Dict[str, Any], timeout: int = 30) -> Tuple[str, Optional[Path], str]:
-    """Try to obtain readable full text for a paper."""
-    text_path = _text_path(topic_dir, paper)
-    if text_path.exists() and text_path.stat().st_size > 200:
-        return text_path.read_text(encoding="utf-8", errors="replace"), text_path, "cached"
-
-    import requests
-
-    headers = {"User-Agent": "research-landscape-generator/1.0"}
-    candidates = [str(paper.get("pdf_url") or ""), str(paper.get("url") or "")]
-    cache_dir = ensure_dir(topic_dir / "cache")
-    for candidate in [value for value in candidates if value]:
-        try:
-            response = requests.get(candidate, headers=headers, timeout=timeout, allow_redirects=True)
-            response.raise_for_status()
-        except Exception:
-            continue
-        content_type = response.headers.get("content-type", "").lower()
-        is_pdf = "pdf" in content_type or candidate.lower().endswith(".pdf")
-        if is_pdf:
-            pdf_path = cache_dir / f"{stable_id(paper.get('key', ''), length=16)}.pdf"
-            pdf_path.write_bytes(response.content)
-            pdftotext = shutil.which("pdftotext")
-            if pdftotext:
-                result = subprocess.run(
-                    [pdftotext, str(pdf_path), str(text_path)],
-                    capture_output=True,
-                    text=True,
-                )
-                if result.returncode == 0 and text_path.exists():
-                    text = text_path.read_text(encoding="utf-8", errors="replace")
-                    if len(text.strip()) > 200:
-                        return text, text_path, "pdf"
+def criteria_text(topic_dir: Path, topic: Dict[str, Any], global_cfg: Dict[str, Any]) -> str:
+    wrap = lambda text, indent: textwrap.fill(text, 100, initial_indent=indent, subsequent_indent=indent)  # noqa: E731
+    lines = ["Filters (answer all, both stages):"]
+    for item in build_filters(topic, global_cfg):
+        lines.append(f"  {item['id']}: {item['question']}")
+        if item.get("instruction"):
+            lines.append(wrap(item["instruction"], "      "))
+    lines.append("Fields (full text only):")
+    for item in build_fields(topic, global_cfg):
+        lines.append(f"  {item['id']}: {item['instruction']}")
+    for index in topic_indexes(topic):
+        entries = load_index(topic_dir, index)
+        lines.append(f"Index `{index['id']}` (full text only; {index['file']}): {index['question']}")
+        lines.append(f"  values: {' | '.join(index['values'])}")
+        if entries:
+            for key, entry in sorted(entries.items()):
+                lines.append(f"  - {key} ({len(entry['papers'])} papers): {entry['description']}")
         else:
-            text = _strip_html(response.text)
-            if len(text) > 1500:
-                atomic_write_text(text_path, text)
-                return text, text_path, "html"
-    return "", None, "missing"
+            lines.append("  (no keys yet: define new ones under new_index_keys)")
+    return "\n".join(lines)
 
 
-def build_payload(topic: Dict[str, Any], global_cfg: Dict[str, Any], paper: Dict[str, Any], text: str, max_chars: int) -> Dict[str, Any]:
-    topic_name = str(topic.get("title") or topic.get("id"))
-    filters = build_filters(topic, global_cfg)
-    fields = [
-        {
-            "id": str(item.get("id")),
-            "label": str(item.get("label") or item.get("id")),
-            "instruction": str(item.get("instruction") or ""),
-        }
-        for item in global_cfg.get("fields", []) or []
-    ]
-    truncated = head_tail_text(text, max_chars)
-    return {
-        "topic": {
-            "id": topic.get("id"),
-            "title": topic_name,
-            "description": topic.get("description", ""),
-        },
-        "filters": filters,
-        "fields": fields,
-        "paper": {
-            "title": paper.get("title"),
-            "authors": paper.get("authors"),
-            "year": paper.get("year"),
-            "venue": paper.get("venue"),
-            "doi": paper.get("doi"),
-            "url": paper.get("url"),
-            "text": truncated,
-            "text_truncated": len(text) > max_chars,
-        },
-    }
-
-
-def validate_review(raw: Dict[str, Any], filters: List[Dict[str, str]], fields: List[Dict[str, str]]) -> Dict[str, Any]:
-    answers = {str(item.get("id")): item for item in raw.get("filters", []) or [] if isinstance(item, dict)}
-    normalized_filters: List[Dict[str, str]] = []
-    for item in filters:
-        answer = answers.get(item["id"], {})
-        value = str(answer.get("answer", "uncertain")).lower()
-        if value not in {"yes", "no", "uncertain"}:
-            value = "uncertain"
-        normalized_filters.append(
-            {
-                "id": item["id"],
-                "question": item["question"],
-                "answer": value,
-                "rationale": str(answer.get("rationale") or "").strip(),
-            }
-        )
-    extracted = raw.get("fields") if isinstance(raw.get("fields"), dict) else {}
-    normalized_fields = {}
-    for item in fields:
-        value = extracted.get(item["id"], "")
-        if isinstance(value, (dict, list)):
-            value = json.dumps(value, ensure_ascii=False)
-        normalized_fields[item["id"]] = "" if value is None else str(value)
-    if any(item["answer"] == "no" for item in normalized_filters):
-        decision = "desk_rejected"
-    else:
-        decision = "accepted_for_human_review"
-    confidence = str(raw.get("confidence") or "low").lower()
-    if confidence not in {"high", "medium", "low"}:
-        confidence = "low"
-    return {
-        "stage": "full_text",
-        "decision": decision,
-        "model_decision": raw.get("decision", ""),
-        "confidence": confidence,
-        "filters": normalized_filters,
-        "failed_filters": [item["id"] for item in normalized_filters if item["answer"] == "no"],
-        "uncertain_filters": [item["id"] for item in normalized_filters if item["answer"] == "uncertain"],
-        "fields": normalized_fields,
-        "summary": str(raw.get("summary") or "").strip(),
-        "reviewed_at": now_iso(),
-    }
-
-
-def write_review_card(topic_dir: Path, paper: Dict[str, Any], review: Dict[str, Any], model: str = "") -> Path:
-    return write_review_record(topic_dir, paper, review, model=model)
-
-
-def review_topic(topic_dir: Path, site_cfg: Dict[str, Any], global_cfg: Dict[str, Any], args: argparse.Namespace) -> Dict[str, int]:
+def worklist_topic(topic_dir: Path, site_cfg: Dict[str, Any], global_cfg: Dict[str, Any], args: argparse.Namespace) -> Dict[str, int]:
     topic = load_topic(topic_dir)
     topic_id = str(topic["id"])
     papers = load_papers(topic_dir)
-    queue = load_queue(topic_dir)
-    by_id = {paper_id(paper): paper for paper in papers}
-    max_papers = args.limit or int(site_cfg["review"].get("max_papers_per_run", 10))
-    delay = float(site_cfg["review"].get("delay_seconds", 1))
-    max_chars = int(site_cfg["review"].get("max_text_chars", 30000))
-    timeout = int(site_cfg["review"].get("timeout_seconds", 600))
-    profiles = llm.load_profiles()
-    review_profile = llm.resolve_profile(site_cfg["review"], profiles, role="review")
-    llm.validate_profile(review_profile)
-    agent = str(review_profile.get("agent") or "review")
-    model = str(review_profile.get("model") or "")
-    screen_cfg = site_cfg["review"].get("abstract_screen") or {}
-    screen_enabled = bool(screen_cfg.get("enabled", True))
-    screen_profile = llm.resolve_profile(screen_cfg, profiles, fallback=review_profile, role="screen")
-    if screen_enabled:
-        llm.validate_profile(screen_profile)
-    screen_agent = str(screen_profile.get("agent") or "screen")
-    screen_model = str(screen_profile.get("model") or "")
-    min_abstract_chars = int(screen_cfg.get("min_abstract_chars", 200))
-    max_abstract_chars = int(screen_cfg.get("max_abstract_chars", 5000))
-    counts = {
-        "reviewed": 0,
-        "accepted": 0,
-        "rejected": 0,
-        "skipped": 0,
-        "failed": 0,
-        "abstract_screened": 0,
-        "abstract_rejected": 0,
-    }
+    limit = args.limit or int(site_cfg["review"]["max_papers_per_run"])
+    max_abstract = int(site_cfg["review"]["max_abstract_chars"])
+    counts = {"pending": 0, "screen": 0, "full_text": 0, "missing": 0}
+    items: List[str] = []
 
-    for paper in papers:
-        if review_path(topic_dir, paper).exists():
-            key = str(paper.get("key") or "")
-            resolve_matching(paper=key, kind="review_failed")
-            resolve_matching(paper=key, kind="missing_source")
-
-    candidates: List[Tuple[Dict[str, Any], Optional[Dict[str, Any]]]] = []
     if args.paper:
         paper = find_paper(papers, args.paper)
-        if paper and (args.force or not review_path(topic_dir, paper).exists()):
-            candidates.append((paper, next((item for item in queue if item.get("paper_id") == paper_id(paper)), None)))
-    elif args.force:
-        candidates = [(paper, next((item for item in queue if item.get("paper_id") == paper_id(paper)), None)) for paper in papers]
+        if not paper:
+            print(f"paper not found: {args.paper}", file=sys.stderr)
+            return {"errors": 1}
+        selected = [(paper, {"needs_text": True})]
     else:
-        for entry in queue:
-            paper = by_id.get(str(entry.get("paper_id") or ""))
-            if paper:
-                candidates.append((paper, entry))
-    candidates = candidates[:max_papers]
+        selected = [(paper, status) for paper in papers if (status := paper_status(topic_dir, paper, site_cfg))["pending"]]
+    counts["pending"] = len(selected)
 
-    for paper, entry in candidates:
-        key = str(paper.get("key") or "")
-        screen = None
-        if screen_enabled:
-            screen, screened = screen_paper(
-                topic_dir,
-                topic,
-                global_cfg,
-                paper,
-                agent=screen_agent,
-                model=screen_model,
-                profile=screen_profile,
-                timeout=timeout,
-                force=args.force,
-                dry_run=args.dry_run,
-                min_abstract_chars=min_abstract_chars,
-                max_abstract_chars=max_abstract_chars,
+    for paper, status in selected:
+        if counts["screen"] + counts["full_text"] >= limit:
+            break
+        pid = paper_id(paper)
+        heading = f"{paper.get('title') or paper.get('key')} ({paper.get('year') or 'n.d.'}, {paper.get('venue') or 'venue not reported'})"
+        if not status["needs_text"] and not args.full_text:
+            counts["screen"] += 1
+            items.append(
+                f"[screen] {pid}  {heading}\n"
+                + textwrap.fill(head_tail_text(str(paper.get("abstract") or "").strip(), max_abstract), 100, initial_indent="    ", subsequent_indent="    ")
             )
-            if screened:
-                counts["abstract_screened"] += 1
-            if screen and screen.get("decision") == "desk_rejected":
-                review = screen_as_review(screen)
-                review["model"] = str(screen.get("model") or screen_model or "unknown")
-                review["agent_profile"] = str(screen.get("profile") or screen_profile.get("name") or "")
-                paper["source_state"] = "abstract"
-                paper["updated_at"] = now_iso()
-                if not args.dry_run:
-                    save_paper(topic_dir, paper)
-                    write_review_card(topic_dir, paper, review, model=review["model"])
-                    dequeue(queue, paper)
-                    save_queue(topic_dir, queue)
-                    resolve_matching(paper=key)
-                counts["reviewed"] += 1
-                counts["rejected"] += 1
-                counts["abstract_rejected"] += 1
-                write_log("review", f"{key} in {topic_id}: desk_rejected at abstract screen")
-                if delay:
-                    time.sleep(delay)
-                continue
-
-        text, text_path, source_state = fetch_source_text(
-            topic_dir,
-            paper,
-            timeout=int(site_cfg["discovery"].get("timeout_seconds", 30)),
-        )
-        if not text:
-            paper["source_state"] = "missing"
-            paper["updated_at"] = now_iso()
-            if not args.dry_run:
-                save_paper(topic_dir, paper)
-                failed_entry = enqueue(queue, paper, action="fetch_source", reason="needs_source")
-                failed_entry["attempts"] = int(failed_entry.get("attempts") or 0) + 1
-                save_queue(topic_dir, queue)
-            counts["skipped"] += 1
-            add_task(
-                "missing_source",
-                f"Could not obtain full text for {paper_label(paper)}",
-                topic=topic_id,
-                paper=key,
-                action="Add a PDF URL or manual full text, then run review again.",
-            )
-            write_log("review", f"missing source for {key} in {topic_id}")
             continue
-
-        if text_path:
-            paper["text_path"] = str(text_path.relative_to(topic_dir))
-        paper["source_state"] = source_state
-        paper["updated_at"] = now_iso()
-        payload = build_payload(topic, global_cfg, paper, text, max_chars)
-        filters = payload["filters"]
-        fields = payload["fields"]
-        if args.dry_run:
-            print(f"[dry-run] would review {key} ({len(text)} chars, source={source_state})")
-            counts["reviewed"] += 1
+        path = text_path(topic_dir, paper)
+        tried = status.get("needs_source") and not args.paper  # failed before: wait for a human download
+        if not path.exists() and (args.dry_run or tried or not fetch_text(topic_dir, paper, site_cfg)):
+            counts["missing"] += 1
+            items.append(f"[needs source] {pid}  {heading}")
             continue
-        try:
-            output = llm.run_agent("review", agent, payload, timeout=timeout, model=model, profile=review_profile, guidance_text=topic.get("specific_guidance", ""))
-            raw = extract_json_object(output)
-            review = validate_review(raw, filters, fields)
-        except Exception as exc:  # noqa: BLE001 - external process boundary
-            paper["updated_at"] = now_iso()
-            if not args.dry_run:
-                save_paper(topic_dir, paper)
-                failed_entry = enqueue(
-                    queue,
-                    paper,
-                    action="review",
-                    reason="error",
-                    error=str(exc)[:1000],
-                )
-                failed_entry["attempts"] = int(failed_entry.get("attempts") or 0) + 1
-                save_queue(topic_dir, queue)
-            counts["failed"] += 1
-            add_task(
-                "review_failed",
-                f"Review failed for {paper_label(paper)}: {str(exc)[:300]}",
-                topic=topic_id,
-                paper=key,
-                action="Run review again, or review the paper manually.",
-            )
-            write_log("review", f"review failed for {key} in {topic_id}: {str(exc)[:1000]}")
-            continue
+        counts["full_text"] += 1
+        items.append(f"[full text] {pid}  {heading}\n    text: {rel(path)} ({path.stat().st_size:,} bytes)")
 
-        review["model"] = model or "unknown"
-        review["agent_profile"] = review_profile.get("name") or ""
-        paper["updated_at"] = now_iso()
-        if not args.dry_run:
-            save_paper(topic_dir, paper)
-            write_review_card(topic_dir, paper, review, model=model)
-            dequeue(queue, paper)
-            save_queue(topic_dir, queue)
-            resolve_matching(paper=key)
-        counts["reviewed"] += 1
-        if review["decision"] == "accepted_for_human_review":
-            counts["accepted"] += 1
-        else:
-            counts["rejected"] += 1
-        if review.get("uncertain_filters"):
-            add_task(
-                "review_uncertain",
-                f"Review is uncertain for {paper_label(paper)}",
-                topic=topic_id,
-                paper=key,
-                action="Check these filters: " + ", ".join(review["uncertain_filters"]),
-            )
-        if review.get("confidence") == "low":
-            add_task(
-                "review_uncertain",
-                f"Low-confidence review for {paper_label(paper)}",
-                topic=topic_id,
-                paper=key,
-                action="Check the extracted fields and filter answers.",
-            )
-        write_log(
-            "review",
-            f"{key} in {topic_id}: {review['decision']} ({review['confidence']})",
-        )
-        if delay:
-            time.sleep(delay)
-
-    if not args.dry_run:
-        save_queue(topic_dir, queue)
+    print(f"== {topic_id}: {counts['pending']} pending; showing {counts['screen']} to screen, "
+          f"{counts['full_text']} for full text, {counts['missing']} without source")
+    if not items:
+        return counts
+    guidance = topic_dir / "guidance.md"
+    print(f"Instructions: {rel(INSTRUCTIONS)}" + (f"   Guidance: {rel(guidance)}" if guidance.exists() else ""))
+    print(f"Write: {rel(topic_dir / 'reviews')}/<paper_id>.md   then: python3 scripts/review.py sync --topic {topic_id}\n")
+    print(criteria_text(topic_dir, topic, global_cfg))
+    print()
+    for number, item in enumerate(items, 1):
+        print(f"{number}. {item}\n")
     return counts
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Review queued papers.")
-    parser.add_argument("--topic", help="Only review this topic id")
-    parser.add_argument("--paper", help="Only review this paper key or paper id")
-    parser.add_argument("--limit", type=int, help="Maximum papers to review per topic")
-    parser.add_argument("--force", action="store_true", help="Re-review already reviewed papers")
-    parser.add_argument("--dry-run", action="store_true")
-    args = parser.parse_args()
+# ---------------------------------------------------------------- checking
+
+
+def read_front_matter(path: Path) -> Tuple[Optional[Dict[str, Any]], str, str]:
+    """(meta or None, body, error)."""
+    text = path.read_text(encoding="utf-8", errors="replace")
+    match = FRONT_MATTER_RE.match(text)
+    if not match:
+        return None, text, "no YAML front matter (--- ... ---)"
+    try:
+        meta = yaml.safe_load(match.group(1))
+    except yaml.YAMLError as exc:
+        return None, match.group(2), f"front matter is not valid YAML: {str(exc).splitlines()[0]}"
+    if not isinstance(meta, dict):
+        return None, match.group(2), "front matter is not a mapping"
+    return meta, match.group(2), ""
+
+
+def check_review(
+    path: Path,
+    meta: Dict[str, Any],
+    body: str,
+    paper: Optional[Dict[str, Any]],
+    filters: List[Dict[str, str]],
+    fields: List[Dict[str, str]],
+    indexes: List[Dict[str, Any]],
+    known_keys: Dict[str, set],
+) -> List[str]:
+    problems: List[str] = []
+    name = path.stem
+    if paper is None:
+        problems.append(f"no paper with id {name} in papers/")
+    if str(meta.get("paper_id") or name) != name:
+        problems.append(f"paper_id {meta.get('paper_id')!r} does not match the file name")
+    stage = str(meta.get("stage") or "")
+    if stage not in STAGES:
+        problems.append(f"stage must be one of {sorted(STAGES)}")
+    if not str(meta.get("model") or "").strip():
+        problems.append("model is missing")
+
+    raw_filters = meta.get("filters")
+    if not isinstance(raw_filters, dict):
+        problems.append("filters must be a mapping of filter id -> {answer, rationale}")
+        raw_filters = {}
+    expected = [item["id"] for item in filters]
+    for filter_id in expected:
+        entry = raw_filters.get(filter_id)
+        if not isinstance(entry, dict):
+            problems.append(f"filter {filter_id} is missing")
+            continue
+        if str(entry.get("answer", "")).lower() not in ANSWERS:
+            problems.append(f"filter {filter_id}: answer must be yes, no or uncertain")
+        if not str(entry.get("rationale") or "").strip():
+            problems.append(f"filter {filter_id}: rationale is empty")
+    for extra in sorted(set(raw_filters) - set(expected)):
+        problems.append(f"unknown filter {extra}")
+
+    sections = top_level_sections(body)
+    if "human review" not in sections:
+        problems.append("missing '# Human Review' section")
+    if stage != "full_text":
+        return problems
+
+    if str(meta.get("confidence") or "").lower() not in CONFIDENCE:
+        problems.append("confidence must be high, medium or low")
+    raw_fields = meta.get("fields")
+    if not isinstance(raw_fields, dict):
+        problems.append("fields must be a mapping of field id -> text")
+        raw_fields = {}
+    expected_fields = [item["id"] for item in fields]
+    for field_id in expected_fields:
+        if field_id not in raw_fields:
+            problems.append(f"field {field_id} is missing")
+    for extra in sorted(set(raw_fields) - set(expected_fields)):
+        problems.append(f"unknown field {extra}")
+    for section in ("summary", "review"):
+        if not sections.get(section):
+            problems.append(f"'# {section.capitalize()}' section is missing or empty")
+
+    raw_indexes = meta.get("indexes") if isinstance(meta.get("indexes"), dict) else {}
+    new_keys = meta.get("new_index_keys") if isinstance(meta.get("new_index_keys"), dict) else {}
+    declared = {index["id"]: index for index in indexes}
+    for index_id, index in declared.items():
+        entries = raw_indexes.get(index_id)
+        if not isinstance(entries, dict):
+            problems.append(f"index {index_id} is missing (use {{}} if nothing applies)")
+            continue
+        for key, value in entries.items():
+            if index["values"] and str(value) not in index["values"]:
+                problems.append(f"index {index_id}.{key}: value must be one of {index['values']}")
+            if key not in known_keys.get(index_id, set()) and not str((new_keys.get(index_id) or {}).get(key) or "").strip():
+                problems.append(f"index {index_id}.{key}: unknown key; describe it under new_index_keys.{index_id}")
+    for index_id in sorted(set(raw_indexes) - set(declared)):
+        problems.append(f"unknown index {index_id}")
+    return problems
+
+
+# ---------------------------------------------------------------- sync
+
+
+def rebuild_index(
+    topic_dir: Path,
+    index: Dict[str, Any],
+    reviews: List[Tuple[Dict[str, Any], Dict[str, Any], Dict[str, Any]]],
+) -> int:
+    """Rewrite one index file: keep every description, rebuild every papers map."""
+    entries = load_index(topic_dir, index)
+    for _, meta, _ in reviews:
+        new_keys = meta.get("new_index_keys") if isinstance(meta.get("new_index_keys"), dict) else {}
+        for key, description in (new_keys.get(index["id"]) or {}).items():
+            entries.setdefault(str(key), {"description": str(description).strip(), "papers": {}})
+            if not entries[str(key)]["description"]:
+                entries[str(key)]["description"] = str(description).strip()
+    for entry in entries.values():
+        entry["papers"] = {}
+    for paper, meta, record in reviews:
+        if record["decision"] != "accepted_for_human_review":
+            continue
+        for key, value in ((meta.get("indexes") or {}).get(index["id"]) or {}).items():
+            if str(key) in entries:
+                entries[str(key)]["papers"][paper_id(paper)] = {
+                    "value": str(value),
+                    "paper": f"{paper.get('title')} ({paper.get('year') or 'n.d.'})",
+                }
+    data = {key: {"description": entries[key]["description"], "papers": dict(sorted(entries[key]["papers"].items()))} for key in sorted(entries)}
+    header = (
+        f"# {index['id']}: {index['question']}\n"
+        "# Generated by `review.py sync` from accepted reviews. Descriptions may be edited;\n"
+        "# each key's `papers` map is rebuilt on every sync.\n"
+    )
+    atomic_write_text(topic_dir / index["file"], header + yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=100))
+    return len(data)
+
+
+def sync_topic(topic_dir: Path, site_cfg: Dict[str, Any], global_cfg: Dict[str, Any], args: argparse.Namespace) -> Dict[str, int]:
+    topic = load_topic(topic_dir)
+    topic_id = str(topic["id"])
+    papers = load_papers(topic_dir)
+    by_id = {paper_id(paper): paper for paper in papers}
+    filters = build_filters(topic, global_cfg)
+    fields = build_fields(topic, global_cfg)
+    indexes = topic_indexes(topic)
+    known_keys = {index["id"]: set(load_index(topic_dir, index)) for index in indexes}
+    counts = {"accepted": 0, "rejected": 0, "screen_passed": 0, "invalid": 0, "errors": 0}
+    valid: List[Tuple[Dict[str, Any], Dict[str, Any], Dict[str, Any]]] = []
+
+    review_dir = topic_dir / "reviews"
+    for path in sorted(review_dir.glob("*.md")) if review_dir.exists() else []:
+        meta, body, error = read_front_matter(path)
+        paper = by_id.get(path.stem)
+        problems = [error] if error else check_review(path, meta or {}, body, paper, filters, fields, indexes, known_keys)
+        if problems:
+            counts["invalid"] += 1
+            print(f"  PROBLEM {rel(path)}")
+            for problem in problems:
+                print(f"     - {problem}")
+            continue
+        record = load_review_record(topic_dir, paper)
+        assert record is not None and paper is not None
+        valid.append((paper, meta or {}, record))
+        counts[{"accepted_for_human_review": "accepted", "desk_rejected": "rejected"}.get(record["decision"], "screen_passed")] += 1
+
+    if args.dry_run:
+        print(f"== {topic_id}: [dry-run] {counts}")
+        return counts
+
+    index_sizes = {index["id"]: rebuild_index(topic_dir, index, valid) for index in indexes}
+    counts["errors"] = counts["invalid"]
+    summary = (f"== {topic_id}: accepted={counts['accepted']} rejected={counts['rejected']} "
+               f"screen_passed={counts['screen_passed']} invalid={counts['invalid']} "
+               f"pending={len(papers) - counts['accepted'] - counts['rejected']}")
+    if index_sizes:
+        summary += " indexes: " + ", ".join(f"{key}={size} keys" for key, size in index_sizes.items())
+    print(summary)
+    return counts
+
+
+# ---------------------------------------------------------------- status
+
+
+def status_topic(topic_dir: Path, site_cfg: Dict[str, Any], global_cfg: Dict[str, Any], args: argparse.Namespace) -> Dict[str, int]:
+    topic_id = str(load_topic(topic_dir)["id"])
+    decisions: Dict[str, int] = {}
+    pending = needs_source = 0
+    for paper in load_papers(topic_dir):
+        status = paper_status(topic_dir, paper, site_cfg)
+        pending += status["pending"]
+        needs_source += status["needs_source"]
+        if status["decision"]:
+            decisions[status["decision"]] = decisions.get(status["decision"], 0) + 1
+    reviewed = ", ".join(f"{key}={value}" for key, value in sorted(decisions.items())) or "none"
+    print(f"== {topic_id}: pending {pending} ({needs_source} need source); reviews: {reviewed}")
+    return {}
+
+
+COMMANDS = {"worklist": worklist_topic, "sync": sync_topic, "status": status_topic}
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description="Review support for an in-session agent (no model calls).")
+    parser.add_argument("command", choices=sorted(COMMANDS))
+    parser.add_argument("--topic", help="Only this topic id")
+    parser.add_argument("--paper", help="worklist: just this paper key or id (also for re-reviewing)")
+    parser.add_argument("--limit", type=int, help="worklist: papers per topic (default review.max_papers_per_run)")
+    parser.add_argument("--full-text", action="store_true", help="worklist: skip abstract screening")
+    parser.add_argument("--dry-run", action="store_true", help="do not download or write anything")
+    args = parser.parse_args(argv)
+    signal.signal(signal.SIGPIPE, signal.SIG_DFL)  # quiet exit when piped into head
 
     site_cfg = load_site_config()
     global_cfg = load_global_config()
-    if not shutil.which("opencode"):
-        add_task(
-            "model",
-            "The opencode executable is not available on PATH",
-            action="Install opencode or fix PATH before running review.",
-        )
-        print("opencode not found", file=sys.stderr)
-        return 2
-
     topic_dirs = [get_topic_dir(args.topic)] if args.topic else iter_topic_dirs()
     if not topic_dirs:
         print("No topics found", file=sys.stderr)
         return 1
-    totals = {
-        "reviewed": 0,
-        "accepted": 0,
-        "rejected": 0,
-        "skipped": 0,
-        "failed": 0,
-        "abstract_screened": 0,
-        "abstract_rejected": 0,
-    }
+    if args.command == "worklist" and not args.dry_run:
+        process_inbox()
+    errors = 0
     for topic_dir in topic_dirs:
-        try:
-            counts = review_topic(topic_dir, site_cfg, global_cfg, args)
-        except llm.AgentConfigError as exc:
-            add_task(
-                "model",
-                str(exc),
-                action="Check config/agents.yaml, config/site.yaml, and .env credentials.",
-            )
-            print(str(exc), file=sys.stderr)
-            return 2
-        for key, value in counts.items():
-            totals[key] += value
-        print(
-            f"{topic_dir.name}: reviewed={counts['reviewed']} accepted={counts['accepted']} "
-            f"rejected={counts['rejected']} abstract_rejected={counts['abstract_rejected']} "
-            f"skipped={counts['skipped']} failed={counts['failed']}"
-        )
-    return 0
+        errors += int(COMMANDS[args.command](topic_dir, site_cfg, global_cfg, args).get("errors", 0))
+    return 1 if errors else 0
 
 
 if __name__ == "__main__":

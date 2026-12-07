@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4234546424",
+  "openalex_id": "W4234546424",
+  "title": "Statically checkable pattern abstractions",
+  "authors": [
+    "Manuel A. Fähndrich",
+    "John Boyland"
+  ],
+  "year": 1997,
+  "published_date": "1997-08-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/258949.258957",
+  "url": "https://doi.org/10.1145/258949.258957",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258949.258957",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/258949.258957",
+    "https://doi.org/10.1145/258949.258957"
+  ],
+  "abstract": "Pattern abstractions increase the expressiveness of pattern matthing, enabling the programmer to describe a broader class of regular forests with patterns. Furthermore, pattern abstractions support code reuse and code factoring, features that facilitate maintenance and evolution of code. Past research on pattern abstractions has generally ignored the aspect of compile-time checks for exhaustiveness and redundancy. In this paper we propose a class of expressive patterns that admits these compile-time checks.",
+  "is_oa": true,
+  "key": "doi:10.1145/258949.258957",
+  "paper_id": "333de8eb148b",
+  "discovered_at": "2026-12-07T23:20:35.398637+00:00",
+  "arxiv_id": ""
+}

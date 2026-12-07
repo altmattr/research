@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-07T09:38:11.682986+00:00",
+  "source_keys": [
+    "doi:10.1145/3689746",
+    "doi:10.1145/3632893"
+  ],
+  "source_hash": "55142d18b644a011",
+  "paper_count": 2,
+  "model": "claude-opus-5-5"
+}

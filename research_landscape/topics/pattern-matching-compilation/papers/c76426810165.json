@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W1976580128",
+  "openalex_id": "W1976580128",
+  "title": "Correctness of monadic state: an imperative call-by-need calculus",
+  "authors": [
+    "Zena M. Ariola",
+    "Amr Sabry"
+  ],
+  "year": 1998,
+  "published_date": "1998-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/268946.268952",
+  "url": "https://doi.org/10.1145/268946.268952",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/268946.268952",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/268946.268952",
+    "https://doi.org/10.1145/268946.268952"
+  ],
+  "abstract": "The extension of Haskell with a built-in state monad combines mathematical elegance with operational efficiency: -Semantically, at the source language level, constructs that act on the state are viewed as functions that pass an explicit store data structure around. -Operationally, at the implementation level, constructs that act on the state are viewed as statements whose evaluation has the side-effect of updating the implicit global store in place. There are several unproven conjectures that the two views are consistent. Recently, we have noted that the consistency of the two views is far from obvious: all it takes for the implementation to become unsound is one judiciously-placed beta-step in the optimization phase of the compiler. This discovery motivates the current paper in which we formalize and show the correctness of the implementation of monadic state. For the proof, we first design a typed call-by-need language that models the intermediate language of the compiler, together with a type-preserving compilation map. Second, we show that the compilation is semantics-preserving by proving that the compilation of every source axiom yields an observational equivalence of the target language. Because of the wide semantic gap between the source and target languages, we perform this last step using an additional intermediate language. The imperative call-by-need λ-Calculus is of independent interest for reasoning about system-level Haskell code providing services such as memo-functions, generation of new names, etc., and is the starting point for reasoning about the space usage of Haskell programs.",
+  "is_oa": true,
+  "key": "doi:10.1145/268946.268952",
+  "paper_id": "c76426810165",
+  "discovered_at": "2026-12-07T23:20:35.423844+00:00"
+}

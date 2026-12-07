@@ -1,0 +1,32 @@
+{
+  "source": "openalex",
+  "source_id": "W4281950471",
+  "openalex_id": "W4281950471",
+  "title": "IRDL: an IR definition language for SSA compilers",
+  "authors": [
+    "Mathieu Fehr",
+    "Jeff Niu",
+    "River Riddle",
+    "Mehdi Amini",
+    "Zhendong Su",
+    "Tobias Grosser"
+  ],
+  "year": 2022,
+  "published_date": "2022-06-09",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/3519939.3523700",
+  "url": "https://doi.org/10.1145/3519939.3523700",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3519939.3523700",
+  "source_urls": [
+    "http://hdl.handle.net/20.500.11850/557152",
+    "https://doi.org/10.3929/ethz-b-000557152",
+    "https://dl.acm.org/doi/pdf/10.1145/3519939.3523700",
+    "https://doi.org/10.1145/3519939.3523700"
+  ],
+  "abstract": "Designing compiler intermediate representations (IRs) is often a manual process that makes exploration and innovation in this space costly. Developers typically use general-purpose programming languages to design IRs. As a result, IR implementations are verbose, manual modifications are expensive, and designing tooling for the inspection or generation of IRs is impractical. While compilers relied historically on a few slowly evolving IRs, domain-specific optimizations and specialized hardware motivate compilers to use and evolve many IRs. We facilitate the implementation of SSA-based IRs by introducing IRDL, a domain-specific language to define IRs. We analyze all 28 domain-specific IRs developed as part of LLVM's MLIR project over the last two years and demonstrate how to express these IRs exclusively in IRDL while only rarely falling back to IRDL's support for generic C++ extensions. By enabling the concise and explicit specification of IRs, we provide foundations for developing effective tooling to automate the compiler construction process.",
+  "is_oa": true,
+  "key": "doi:10.1145/3519939.3523700",
+  "paper_id": "3006efc9f8da",
+  "discovered_at": "2026-12-07T23:20:35.529752+00:00"
+}

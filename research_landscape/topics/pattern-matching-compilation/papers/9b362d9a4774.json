@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W2619614312",
+  "openalex_id": "W2619614312",
+  "title": "Miniphases: compilation using modular and efficient tree transformations",
+  "authors": [
+    "Dmitry Petrashko",
+    "Ondřej Lhoták",
+    "Martin Odersky"
+  ],
+  "year": 2017,
+  "published_date": "2017-06-14",
+  "venue": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+  "venue_id": "S4393917474",
+  "doi": "10.1145/3062341.3062346",
+  "url": "https://doi.org/10.1145/3062341.3062346",
+  "pdf_url": "https://infoscience.epfl.ch/bitstreams/8ab72c0a-8aa6-4dee-a704-3504938dc316/download",
+  "source_urls": [
+    "https://infoscience.epfl.ch/bitstreams/8ab72c0a-8aa6-4dee-a704-3504938dc316/download",
+    "https://infoscience.epfl.ch/handle/20.500.14299/137727",
+    "http://infoscience.epfl.ch/record/228518"
+  ],
+  "abstract": "Production compilers commonly perform dozens of transformations on an intermediate representation. Running those transformations in separate passes harms performance. One approach to recover performance is to combine transformations by hand in order to reduce number of passes. Such an approach harms modularity, and thus makes it hard to maintain and evolve a compiler over the long term, and makes reasoning about performance harder. This paper describes a methodology that allows a compiler writer to define multiple transformations separately, but fuse them into a single traversal of the intermediate representation when the compiler runs. This approach has been implemented in a compiler for the Scala language. Our performance evaluation indicates that this approach reduces the running time of tree transformations by 35% and shows that this is due to improved cache friendliness. At the same time, the approach improves total memory consumption by reducing the object tenuring rate by 50%. This approach enables compiler writers to write transformations that are both modular and fast at the same time.",
+  "is_oa": true,
+  "key": "doi:10.1145/3062341.3062346",
+  "paper_id": "9b362d9a4774",
+  "discovered_at": "2026-12-07T23:20:35.496536+00:00"
+}

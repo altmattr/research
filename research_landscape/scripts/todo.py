@@ -1,189 +1,159 @@
 #!/usr/bin/env python3
-"""Manage the human-in-the-loop TODO list."""
+"""Things that need a human. Both lists are derived, never stored:
+
+1. Papers to download: pending papers that need their full text (they passed
+   abstract screening, or have no abstract to screen) and have none cached.
+   Unscreened papers wait, so you never download a paper that the abstract
+   would have ruled out. Save the PDF into inbox/ as
+   <paper_id>.pdf; the inbox files it and the paper drops off the list.
+2. Open questions: `## ...` sections in topics/<topic>/questions.md that have
+   no answer yet. Agents add questions; you answer under each one with a line
+   starting `A:`.
+
+    python3 scripts/todo.py            # print both lists
+"""
 
 from __future__ import annotations
 
 import argparse
-import json
-import sys
+import re
+from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from common import (
-    PROJECT_ROOT,
-    atomic_write_json,
-    ensure_dir,
-    load_json,
-    now_iso,
-    stable_id,
-)
+from common import iter_topic_dirs, load_papers, load_site_config, load_topic, paper_id, paper_status, venue_shortener
 
-STATE_PATH = PROJECT_ROOT / "state" / "todo.json"
+QUESTIONS_FILE = "questions.md"
+QUESTION_RE = re.compile(r"(?m)^##[ \t]+(.+?)[ \t]*$")
+ANSWER_RE = re.compile(r"(?mi)^A:[ \t]*(\S.*)$")
+PAPER_RE = re.compile(r"(?mi)^paper:[ \t]*([0-9a-f]{6,})")
 
-KIND_LABELS = {
-    "discovery_failed": "Discovery failed",
-    "missing_source": "Missing full text or source",
-    "unknown_venue": "Unknown venue mapping",
-    "review_uncertain": "Review needs human judgement",
-    "review_failed": "Review failed",
-    "summarise_failed": "Narrative drafting failed",
-    "draft_review": "AI draft needs commentary",
-    "config": "Configuration gap",
-    "model": "Model or agent unavailable",
-    "other": "Other",
-}
+QUESTIONS_HEADER = """# Questions for the researcher
 
-KIND_DESCRIPTIONS = {
-    "discovery_failed": "Search providers returned no usable candidates.",
-    "missing_source": "Papers that need a PDF URL, manual text, or abstract review.",
-    "unknown_venue": "Venues that need mapping to a canonical name.",
-    "review_uncertain": "Reviews where at least one filter needs a human decision.",
-    "review_failed": "Review runs that errored before producing a valid result.",
-    "summarise_failed": "Narrative drafting runs that errored.",
-    "draft_review": "AI narrative drafts waiting for human commentary or an override.",
-    "config": "Topic or site configuration that needs confirmation.",
-    "model": "opencode or the configured model/agent is unavailable.",
-    "other": "Other generated tasks.",
-}
+Agents add a `## question` section when they need a human decision. Answer by
+adding a line starting `A:` under the question (more lines may follow).
+Questions without an answer appear on TODO.html.
+"""
 
 
-def load_tasks() -> List[Dict[str, Any]]:
-    data = load_json(STATE_PATH, [])
-    return data if isinstance(data, list) else []
-
-
-def save_tasks(tasks: List[Dict[str, Any]]) -> None:
-    ensure_dir(STATE_PATH.parent)
-    atomic_write_json(STATE_PATH, tasks)
-
-
-def add_task(
-    kind: str,
-    message: str,
-    *,
-    topic: Optional[str] = None,
-    paper: Optional[str] = None,
-    action: Optional[str] = None,
-) -> Dict[str, Any]:
-    tasks = load_tasks()
-    task_id = stable_id(kind, topic or "", paper or "", message, length=10)
-    existing = next((task for task in tasks if task.get("id") == task_id), None)
-    if existing:
-        existing["message"] = message
-        existing["action"] = action or existing.get("action", "")
-        existing["updated_at"] = now_iso()
-        save_tasks(tasks)
-        return existing
-    task = {
-        "id": task_id,
-        "kind": kind,
-        "topic": topic or "",
-        "paper": paper or "",
-        "message": message,
-        "action": action or "",
-        "status": "open",
-        "created_at": now_iso(),
-        "updated_at": now_iso(),
-    }
-    tasks.append(task)
-    save_tasks(tasks)
-    return task
-
-
-def resolve_task(task_id: str) -> bool:
-    tasks = load_tasks()
-    changed = False
-    for task in tasks:
-        if task.get("id") == task_id and task.get("status") == "open":
-            task["status"] = "done"
-            task["updated_at"] = now_iso()
-            changed = True
-    if changed:
-        save_tasks(tasks)
-    return changed
-
-
-def resolve_matching(**criteria: Any) -> int:
-    tasks = load_tasks()
-    changed = 0
-    for task in tasks:
-        if task.get("status") != "open":
-            continue
-        if all(task.get(key) == value for key, value in criteria.items()):
-            task["status"] = "done"
-            task["updated_at"] = now_iso()
-            changed += 1
-    if changed:
-        save_tasks(tasks)
-    return changed
-
-
-def open_tasks() -> List[Dict[str, Any]]:
-    return [task for task in load_tasks() if task.get("status") == "open"]
-
-
-def grouped_open_tasks(tasks: Optional[List[Dict[str, Any]]] = None) -> List[Dict[str, Any]]:
-    tasks = open_tasks() if tasks is None else tasks
-    grouped: Dict[str, List[Dict[str, Any]]] = {}
-    for task in tasks:
-        grouped.setdefault(str(task.get("kind") or "other"), []).append(task)
-    groups = []
-    for kind in sorted(grouped, key=lambda value: KIND_LABELS.get(value, value)):
-        groups.append(
+def parse_questions(text: str) -> List[Dict[str, Any]]:
+    matches = list(QUESTION_RE.finditer(text or ""))
+    out = []
+    for index, match in enumerate(matches):
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
+        body = text[match.end() : end].strip()
+        answer = ANSWER_RE.search(body)
+        paper = PAPER_RE.search(body)
+        details = body[: answer.start()].strip() if answer else body
+        out.append(
             {
-                "kind": kind,
-                "label": KIND_LABELS.get(kind, kind),
-                "description": KIND_DESCRIPTIONS.get(kind, ""),
-                "count": len(grouped[kind]),
-                "tasks": sorted(grouped[kind], key=lambda item: item.get("created_at", "")),
+                "question": match.group(1).strip(),
+                "details": details,
+                "answer": body[answer.start() + 2 :].strip() if answer else "",
+                "paper": paper.group(1) if paper else "",
+                "open": answer is None,
             }
         )
-    return groups
+    return out
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Manage research landscape TODO items.")
-    sub = parser.add_subparsers(dest="command", required=True)
+def topic_questions(topic_dir: Path) -> List[Dict[str, Any]]:
+    path = topic_dir / QUESTIONS_FILE
+    if not path.exists():
+        return []
+    return parse_questions(path.read_text(encoding="utf-8", errors="replace"))
 
-    add = sub.add_parser("add", help="Add or refresh a task")
-    add.add_argument("--kind", required=True, choices=sorted(KIND_LABELS))
-    add.add_argument("--message", required=True)
-    add.add_argument("--topic", default="")
-    add.add_argument("--paper", default="")
-    add.add_argument("--action", default="")
 
-    resolve = sub.add_parser("resolve", help="Resolve a task by id")
-    resolve.add_argument("--id", required=True)
-
-    sub.add_parser("list", help="List open tasks")
-    sub.add_parser("json", help="Print open tasks as JSON")
-
-    args = parser.parse_args()
-    if args.command == "add":
-        task = add_task(
-            args.kind,
-            args.message,
-            topic=args.topic or None,
-            paper=args.paper or None,
-            action=args.action or None,
+def topic_downloads(topic_dir: Path, site_cfg: Optional[Dict[str, Any]] = None) -> List[Dict[str, Any]]:
+    site_cfg = site_cfg or load_site_config()
+    short = venue_shortener(load_topic(topic_dir)["preferred_venues"])
+    out = []
+    for paper in load_papers(topic_dir):
+        if not paper_status(topic_dir, paper, site_cfg)["needs_source"]:
+            continue
+        doi = str(paper.get("doi") or "").strip()
+        out.append(
+            {
+                "paper_id": paper_id(paper),
+                "title": str(paper.get("title") or paper.get("key") or ""),
+                "year": paper.get("year") or "",
+                "venue": str(paper.get("venue") or ""),
+                "venue_short": short(str(paper.get("venue") or ""), str(paper.get("venue_id") or "")),
+                "link": f"https://doi.org/{doi}" if doi else str(paper.get("url") or ""),
+                "pdf_url": str(paper.get("pdf_url") or ""),
+                "filename": f"{paper_id(paper)}.pdf",
+            }
         )
-        print(json.dumps(task, ensure_ascii=False))
-        print("Run `python3 scripts/build.py` to refresh TODO.html.")
+    return out
+
+
+def collect(topic_dirs: Optional[List[Path]] = None) -> List[Dict[str, Any]]:
+    """Per topic: {id, title, downloads, questions (open only)}; empty topics omitted."""
+    out = []
+    for topic_dir in topic_dirs or iter_topic_dirs():
+        topic = load_topic(topic_dir)
+        downloads = topic_downloads(topic_dir)
+        questions = [item for item in topic_questions(topic_dir) if item["open"]]
+        if downloads or questions:
+            out.append(
+                {
+                    "id": str(topic["id"]),
+                    "title": str(topic.get("title") or topic["id"]),
+                    "downloads": downloads,
+                    "questions": questions,
+                    "questions_file": f"topics/{topic_dir.name}/{QUESTIONS_FILE}",
+                }
+            )
+    return out
+
+
+def count(topics: List[Dict[str, Any]]) -> int:
+    return sum(len(topic["downloads"]) + len(topic["questions"]) for topic in topics)
+
+
+def ask(topic_dir: Path, question: str, details: str = "", paper: str = "") -> Path:
+    """Append a question to the topic's questions.md (used by agents)."""
+    path = topic_dir / QUESTIONS_FILE
+    text = path.read_text(encoding="utf-8") if path.exists() else QUESTIONS_HEADER
+    block = f"\n## {question.strip()}\n"
+    if paper:
+        block += f"Paper: {paper}\n"
+    if details.strip():
+        block += f"\n{details.strip()}\n"
+    path.write_text(text.rstrip("\n") + "\n" + block, encoding="utf-8")
+    return path
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description="List what needs a human.")
+    parser.add_argument("command", nargs="?", default="list", choices=["list", "ask"])
+    parser.add_argument("--topic", help="ask: topic id")
+    parser.add_argument("--paper", default="", help="ask: paper id the question is about")
+    parser.add_argument("--details", default="", help="ask: context for the question")
+    parser.add_argument("question", nargs="?", help="ask: the question")
+    args = parser.parse_args(argv)
+
+    if args.command == "ask":
+        if not args.topic or not args.question:
+            parser.error("ask needs --topic and a question")
+        from common import get_topic_dir
+
+        print(ask(get_topic_dir(args.topic), args.question, args.details, args.paper))
         return 0
-    if args.command == "resolve":
-        if not resolve_task(args.id):
-            print(f"No open task with id {args.id}", file=sys.stderr)
-            return 1
-        print(f"Resolved {args.id}")
-        print("Run `python3 scripts/build.py` to refresh TODO.html.")
-        return 0
-    if args.command == "list":
-        for task in open_tasks():
-            print(f"{task['id']} [{task['kind']}] {task['message']}")
-        return 0
-    if args.command == "json":
-        print(json.dumps(open_tasks(), indent=2, ensure_ascii=False))
-        return 0
-    return 2
+
+    topics = collect()
+    if not topics:
+        print("Nothing needs a human.")
+    for topic in topics:
+        print(f"== {topic['id']}")
+        if topic["downloads"]:
+            print(f"  Download into inbox/ ({len(topic['downloads'])}):")
+            for item in topic["downloads"]:
+                print(f"    {item['filename']}  {item['title'][:70]} ({item['year']})  {item['link']}")
+        if topic["questions"]:
+            print(f"  Open questions in {topic['questions_file']} ({len(topic['questions'])}):")
+            for item in topic["questions"]:
+                print(f"    - {item['question']}")
+    return 0
 
 
 if __name__ == "__main__":

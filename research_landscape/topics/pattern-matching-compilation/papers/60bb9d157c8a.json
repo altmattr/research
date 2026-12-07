@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2005192022",
+  "openalex_id": "W2005192022",
+  "title": "Dependent types in practical programming",
+  "authors": [
+    "Hongwei Xi",
+    "Frank Pfenning"
+  ],
+  "year": 1999,
+  "published_date": "1999-01-01",
+  "venue": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+  "venue_id": "S7407088133",
+  "doi": "10.1145/292540.292560",
+  "url": "https://doi.org/10.1145/292540.292560",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/292540.292560",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/292540.292560",
+    "https://doi.org/10.1145/292540.292560"
+  ],
+  "abstract": "We present an approach to enriching the type system of ML with a restricted form of dependent types, where type index objects are drawn from a constraint domain C, leading to the DML(C) language schema. This allows specification and inference of significantly more precise type information, facilitating program error detection and compiler optimization. A major complication resulting from introducing dependent types is that pure type inference for the enriched system is no longer possible, but we show that type-checking a sufficiently annotated program in DML(C) can be reduced to constraint satisfaction in the constraint domain C. We exhibit the unobtrusiveness of our approach through practical examples and prove that DML(C) is conservative over ML. The main contribution of the paper lies in our language design, including the formulation of type-checking rules which makes the approach practical. To our knowledge, no previous type system for a general purpose programming language such as ML has combined dependent types with features including datatype declarations, higher-order functions, general recursions, let-polymorphism, mutable references, and exceptions. In addition, we have finished a prototype implementation of DML(C) for an integer constraint domain C, where constraints are linear inequalities (Xi and Pfenning 1998).",
+  "is_oa": true,
+  "key": "doi:10.1145/292540.292560",
+  "paper_id": "60bb9d157c8a",
+  "discovered_at": "2026-12-07T23:20:35.422067+00:00"
+}

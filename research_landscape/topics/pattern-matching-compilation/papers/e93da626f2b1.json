@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7140856549",
+  "openalex_id": "W7140856549",
+  "title": "Adapting the MVVM pattern to C++ frontends and Agda-based backends",
+  "authors": [
+    "Viktor Csimma"
+  ],
+  "year": 2026,
+  "published_date": "2026-08-13",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.46298/jfp.17822",
+  "url": "https://doi.org/10.46298/jfp.17822",
+  "pdf_url": "https://jfp.episciences.org/en/articles/17822/download",
+  "source_urls": [
+    "https://arxiv.org/pdf/2603.24199",
+    "https://arxiv.org/abs/2603.24199",
+    "https://jfp.episciences.org/en/articles/17822/download",
+    "https://doi.org/10.46298/jfp.17822"
+  ],
+  "abstract": "Using agda2hs and ad-hoc Haskell FFI bindings, writing Qt applications in C++ with Agda- or Haskell-based backends (possibly including correctness proofs) is already possible. However, there was no repeatable methodology to do so, nor to use arbitrary Haskell built-in libraries in Agda code. We present a well-documented, general methodology to address this, applying the ideas of the Model-View-ViewModel architecture to models implemented in functional languages. This is augmented by a software development kit providing easy installation and automated compilation. For obstacles arising, we provide solutions and ideas that are novel contributions by themselves. We describe and compare solutions for using arbitrary Haskell built-ins in Agda code, highlighting their advantages and disadvantages. Also, for user interruption, we present a new Haskell future design that, to the best of our knowledge, is the first to provide for arbitrary interruption and the first to provide for interruption via direct FFI calls from C and C++. Finally, we prove with benchmarks that the agda2hs compiler at the base of our methodology is viable when compared to other solutions, specifically to the OCaml extraction feature of Rocq and the default MAlonzo backend of Agda.",
+  "is_oa": true,
+  "key": "doi:10.46298/jfp.17822",
+  "paper_id": "e93da626f2b1",
+  "discovered_at": "2026-12-07T23:20:35.499425+00:00"
+}

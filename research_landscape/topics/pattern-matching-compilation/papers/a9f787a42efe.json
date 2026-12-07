@@ -1,0 +1,29 @@
+{
+  "source": "openalex",
+  "source_id": "W4390603371",
+  "openalex_id": "W4390603371",
+  "title": "Ill-Typed Programs Don’t Evaluate",
+  "authors": [
+    "Steven Ramsay",
+    "Charlie Walpole"
+  ],
+  "year": 2024,
+  "published_date": "2024-01-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "venue_id": "S4210216081",
+  "doi": "10.1145/3632909",
+  "url": "https://doi.org/10.1145/3632909",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3632909",
+  "source_urls": [
+    "https://arxiv.org/pdf/2307.06928",
+    "https://hdl.handle.net/1983/ba5a793d-0f26-4979-b52e-587a315b5313",
+    "http://arxiv.org/abs/2307.06928",
+    "https://dl.acm.org/doi/pdf/10.1145/3632909",
+    "https://doi.org/10.1145/3632909"
+  ],
+  "abstract": "We introduce two-sided type systems, which are sequent calculi for typing formulas. Two-sided type systems allow for hypothetical reasoning over the typing of compound program expressions, and the refutation of typing formulas. By incorporating a type of all values, these type systems support more refined notions of well-typing and ill-typing, guaranteeing both that well-typed programs don’t go wrong and that ill-typed programs don’t evaluate - that is, reach a value. This makes two-sided type systems suitable for incorrectness reasoning in higher-order program verification, which we illustrate through an application to precise data-flow typing in a language with constructors and pattern matching. Finally, we investigate the internalisation of the meta-level negation in the system as a complement operator on types. This motivates an alternative semantics for the typing judgement, which guarantees that ill-typed programs don’t evaluate, but in which well-typed programs may yet go wrong.",
+  "is_oa": true,
+  "key": "doi:10.1145/3632909",
+  "paper_id": "a9f787a42efe",
+  "discovered_at": "2026-12-07T23:20:35.451476+00:00"
+}

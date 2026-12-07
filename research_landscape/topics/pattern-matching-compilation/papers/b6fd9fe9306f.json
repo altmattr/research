@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2027620096",
+  "openalex_id": "W2027620096",
+  "title": "A Debugger for Standard ML",
+  "authors": [
+    "Andrew P. Tolmach",
+    "Andrew W. Appel"
+  ],
+  "year": 1995,
+  "published_date": "1995-04-01",
+  "venue": "Journal of Functional Programming",
+  "venue_id": "S12266929",
+  "doi": "10.1017/s0956796800001313",
+  "url": "https://doi.org/10.1017/s0956796800001313",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BF54A954B1F2E6447C9B404627F87EC4/S0956796800001313a.pdf/div-class-title-a-debugger-for-standard-ml-a-href-fn01-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+  "source_urls": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BF54A954B1F2E6447C9B404627F87EC4/S0956796800001313a.pdf/div-class-title-a-debugger-for-standard-ml-a-href-fn01-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+    "https://doi.org/10.1017/s0956796800001313"
+  ],
+  "abstract": "We have built a portable, instrumentation-based, replay debugger for the Standard ML of New Jersey compiler. Traditional ‘source-level’ debuggers for compiled languages actually operate at machine level, which makes them complex, difficult to port, and intolerant of compiler optimization. For secure languages like ML, however, debugging support can be provided without reference to the underlying machine, by adding instrumentation to program source code before compilation. Because instrumented code is (almost) ordinary source, it can be processed by the ordinary compiler. Our debugger is thus independent from the underlying hardware and runtime system, and from the optimization strategies used by the compiler. The debugger also provides reverse execution, both as a user feature and an internal mechanism. Reverse execution is implemented using a checkpoint and replay system; checkpoints are represented primarily by first-class continuations.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800001313",
+  "paper_id": "b6fd9fe9306f",
+  "discovered_at": "2026-12-07T23:20:35.509421+00:00"
+}

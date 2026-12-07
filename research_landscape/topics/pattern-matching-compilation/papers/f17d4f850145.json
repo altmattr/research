@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2031722188",
+  "openalex_id": "W2031722188",
+  "title": "Anatomy of a hardware compiler",
+  "authors": [
+    "Kurt Keutzer",
+    "Wayne Hendrix Wolf"
+  ],
+  "year": 1988,
+  "published_date": "1988-06-01",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/960116.54000",
+  "url": "https://doi.org/10.1145/960116.54000",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/960116.54000",
+  "source_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/960116.54000",
+    "https://doi.org/10.1145/960116.54000"
+  ],
+  "abstract": "Programming-language compilers generate code targeted to machines with fixed architectures, either parallel or serial. Compiler techniques can also be used to generate the hardware on which these programming languages are executed. In this paper we demonstrate that many compilation techniques developed for programming languages are applicable to compilation of register-transfer hardware designs. Our approach uses a typical syntax-directed translation → global optimization → local optimization → code generation → peephole optimization method. In this paper we will describe ways in which we have both followed and diverged from traditional compiler approaches to these problems and compare our approach to other compiler oriented approaches to hardware compilation.",
+  "is_oa": true,
+  "key": "doi:10.1145/960116.54000",
+  "paper_id": "f17d4f850145",
+  "discovered_at": "2026-12-07T23:20:35.503771+00:00"
+}

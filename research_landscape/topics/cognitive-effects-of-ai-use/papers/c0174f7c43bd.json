@@ -12,11 +12,16 @@
   "doi": "10.1186/s41239-026-00638-1",
   "url": "https://doi.org/10.1186/s41239-026-00638-1",
   "pdf_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00638-1.pdf",
+  "source_urls": [
+    "https://link.springer.com/content/pdf/10.1186/s41239-026-00638-1.pdf",
+    "https://doi.org/10.1186/s41239-026-00638-1"
+  ],
   "abstract": "",
   "is_oa": true,
   "key": "doi:10.1186/s41239-026-00638-1",
-  "discovered_at": "2026-12-05T03:29:11.891371+00:00",
-  "updated_at": "2026-12-05T03:36:50.259038+00:00",
+  "paper_id": "c0174f7c43bd",
+  "discovered_at": "2026-12-07T07:08:23.410817+00:00",
+  "updated_at": "2026-12-07T07:28:15.118433+00:00",
   "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
-  "paper_id": "c0174f7c43bd"
+  "arxiv_id": ""
 }

@@ -1,0 +1,28 @@
+{
+  "source": "openalex",
+  "source_id": "W1982230416",
+  "openalex_id": "W1982230416",
+  "title": "Type checking with open type functions",
+  "authors": [
+    "Tom Schrijvers",
+    "Simon Jones",
+    "Manuel M. T. Chakravarty",
+    "Martin Sulzmann"
+  ],
+  "year": 2008,
+  "published_date": "2008-09-20",
+  "venue": "ACM SIGPLAN Notices",
+  "venue_id": "S148324379",
+  "doi": "10.1145/1411203.1411215",
+  "url": "https://doi.org/10.1145/1411203.1411215",
+  "pdf_url": "https://lirias.kuleuven.be/retrieve/0fed4de1-4505-4cc1-9337-f9fe59e7a008",
+  "source_urls": [
+    "https://lirias.kuleuven.be/retrieve/0fed4de1-4505-4cc1-9337-f9fe59e7a008",
+    "https://lirias.kuleuven.be/handle/123456789/236011"
+  ],
+  "abstract": "We report on an extension of Haskell with open type-level functions and equality constraints that unifies earlier work on GADTs, functional dependencies, and associated types. The contribution of the paper is that we identify and characterise the key technical challenge of entailment checking; and we give a novel, decidable, sound, and complete algorithm to solve it, together with some practically-important variants. Our system is implemented in GHC, and is already in active use.",
+  "is_oa": true,
+  "key": "doi:10.1145/1411203.1411215",
+  "paper_id": "f82ec5865e12",
+  "discovered_at": "2026-12-07T23:20:35.453919+00:00"
+}
