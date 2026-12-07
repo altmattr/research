@@ -1,0 +1,11 @@
+- Treat pattern matching as a language construct, not regex, string matching, data mining, or generic pattern recognition.
+- Cover both classic compilation algorithms and modern implementations in general-purpose languages.
+- Include nested, guarded, or-, view, active, and dependent pattern matching when tied to compilation.
+- For each paper, note the language or languages, pattern features, compiler or IR, compilation strategy, and evaluation method.
+- Distinguish compilation from type checking and exhaustiveness checking, but include exhaustiveness and redundancy algorithms when they support compilation.
+- Prefer peer-reviewed programming-language papers, compiler implementation papers, and authoritative language or compiler documentation.
+- Mark clearly whether claims are formal, implementation-based, or empirical.
+- Exclude DSLs and theorem provers unless the technique clearly generalises to general-purpose languages.
+- For each paper, fill out a table in the review giving which types of pattern matching it covers.
+- Maintain a file "patterns.yaml" which maps each type of pattern matching to the papers that discuss how to compile that type of pattern (and use that as input to each review)
+- Maintian a file "schemes.yaml" which maps each different compilation scheme (decision trees, etc) to which paper uses them (and use that as input to each review).

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4406230623",
+  "openalex_id": "W4406230623",
+  "title": "Fulminate: Testing CN Separation-Logic Specifications in C",
+  "authors": [
+    "Rini Banerjee",
+    "Kayvan Memarian",
+    "Dhruv C. Makwana",
+    "Christopher Pulte",
+    "Neelakantan R. Krishnaswami",
+    "Peter Sewell"
+  ],
+  "year": 2025,
+  "published_date": "2025-01-07",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3704879",
+  "url": "https://doi.org/10.1145/3704879",
+  "pdf_url": "",
+  "abstract": "Separation logic has become an important tool for formally capturing and reasoning about the ownership patterns of imperative programs, originally for paper proof, and now the foundation for industrial static analyses and multiple proof tools. However, there has been very little work on program testing of separationlogic specifications in concrete execution. At first sight, separation-logic formulas are hard to evaluate in reasonable time, with their implicit quantification over heap splittings, and other explicit existentials. In this paper we observe that a restricted fragment of separation logic, adopted in the CN proof tool to enable predictable proof automation, also has a natural and readable computational interpretation, that makes it practically usable in runtime testing. We discuss various design issues and develop this as a C + CN source to C source translation, Fulminate. This adds checks – including ownership checks and ownership transfer – for C code annotated with CN pre- and post-conditions; we demonstrate this on nontrivial examples, including the allocator from a production hypervisor. We formalise our runtime ownership testing scheme, showing (and proving) how its reified ghost state correctly captures ownership passing, in a semantics for a small C-like language.",
+  "is_oa": true,
+  "key": "doi:10.1145/3704879",
+  "paper_id": "e618d6f3c2ae",
+  "discovered_at": "2026-12-07T01:41:12.521952+00:00",
+  "updated_at": "2026-12-07T01:41:12.521961+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

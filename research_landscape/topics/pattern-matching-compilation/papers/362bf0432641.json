@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2065176261",
+  "openalex_id": "W2065176261",
+  "title": "Optimality for dynamic patterns",
+  "authors": [
+    "Thibaut Balabonski"
+  ],
+  "year": 2010,
+  "published_date": "2010-07-26",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "doi": "10.1145/1836089.1836119",
+  "url": "https://doi.org/10.1145/1836089.1836119",
+  "pdf_url": "https://hal.science/hal-00508393/document",
+  "abstract": "Evaluation of a weak calculus featuring expressive pattern matching mechanisms is investigated by means of the construction of an efficient model of sharing. The sharing theory and its graph implementation are based on a labelling system derived from an analysis of causality relation between evaluation steps. The labelled calculus enjoys properties of confluence and finite developments, and is also used for proving correctness and optimality of a whole set of reduction strategies.",
+  "is_oa": true,
+  "key": "doi:10.1145/1836089.1836119",
+  "paper_id": "362bf0432641",
+  "discovered_at": "2026-12-07T01:41:12.526707+00:00",
+  "updated_at": "2026-12-07T01:41:12.526715+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

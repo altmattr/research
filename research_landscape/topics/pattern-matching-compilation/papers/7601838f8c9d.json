@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2093184382",
+  "openalex_id": "W2093184382",
+  "title": "Minimal deterministic left-to-right pattern-matching automata",
+  "authors": [
+    "Nadia Nedjah"
+  ],
+  "year": 1998,
+  "published_date": "1998-01-01",
+  "venue": "ACM SIGPLAN Notices",
+  "doi": "10.1145/609742.609748",
+  "url": "https://doi.org/10.1145/609742.609748",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/609742.609748",
+  "abstract": "We propose a practical technique to compile pattern-matching of prioritised overlapping patterns in equational languages to an minimal deterministic left-to-right matching automaton. First, we present a method to construct a tree matching automaton for such patterns. The automaton obtained allows pattern-matching to be performed without any backtracking. Although this automaton is efficient since it avoids symbol re-examination, it can only achieve this at the cost of increased space requirements. Such space requirements could be minimised by using a dag automaton that shares all the isomorphic subautomata which are duplicated in a tree automaton. We design an efficient method to identify such subautomata and avoid their construction while generating the dag automaton. This is achieved without constructing the tree automaton first.",
+  "is_oa": true,
+  "key": "doi:10.1145/609742.609748",
+  "paper_id": "7601838f8c9d",
+  "discovered_at": "2026-12-07T01:41:12.528701+00:00",
+  "updated_at": "2026-12-07T01:41:12.528708+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

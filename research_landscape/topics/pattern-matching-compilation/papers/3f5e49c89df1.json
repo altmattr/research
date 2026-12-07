@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2056852345",
+  "openalex_id": "W2056852345",
+  "title": "The 1999 ICFP programming contest",
+  "authors": [
+    "Norman F. Ramsey",
+    "Kevin Scott"
+  ],
+  "year": 2000,
+  "published_date": "2000-03-01",
+  "venue": "ACM SIGPLAN Notices",
+  "doi": "10.1145/351159.351178",
+  "url": "https://doi.org/10.1145/351159.351178",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/351159.351178",
+  "abstract": "Introduction The International Conference on Functional Programming (ICFP) sponsors an annual programming contest. The most recent contest was held from September 2 to September 5, 1999. The contest is primarily for fun, but it also serves two serious purposes: to show how functional languages can help people solve hard problems quickly, and to provide a \\reality check\" by comparing programs written in functional languages to programs written using the more popular imperative and object-oriented paradigms. The contest is open to all, and entrants may use any programming language|the only limitation is that entries must work on a Pentium running Linux. The Judges award First and Second prizes based on objective criteria, and they award a Judges' Prize to another entry which, in their subjective opinion, is most deserving. The prizes include cash awards, books on functional programming, and peer recognition, including \\unlimited bragging rights.\" Entrants may enter alone, or in",
+  "is_oa": true,
+  "key": "doi:10.1145/351159.351178",
+  "paper_id": "3f5e49c89df1",
+  "discovered_at": "2026-12-07T01:41:12.528444+00:00",
+  "updated_at": "2026-12-07T01:41:12.528452+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

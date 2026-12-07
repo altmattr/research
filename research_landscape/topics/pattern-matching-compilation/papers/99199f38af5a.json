@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W1973765637",
+  "openalex_id": "W1973765637",
+  "title": "Refined compiliation of pattern-matching for functional languages",
+  "authors": [
+    "Philippe Schnoebelen"
+  ],
+  "year": 1988,
+  "published_date": "1988-12-01",
+  "venue": "Science of Computer Programming",
+  "doi": "10.1016/0167-6423(88)90002-0",
+  "url": "https://doi.org/10.1016/0167-6423(88)90002-0",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/0167642388900020/pdf",
+  "abstract": "",
+  "is_oa": true,
+  "key": "doi:10.1016/0167-6423(88)90002-0",
+  "paper_id": "99199f38af5a",
+  "discovered_at": "2026-12-07T01:41:12.531451+00:00",
+  "updated_at": "2026-12-07T01:41:12.531459+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

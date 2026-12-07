@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2070047551",
+  "openalex_id": "W2070047551",
+  "title": "Partial evaluation applied to numerical computation",
+  "authors": [
+    "Andrew A. Berlin"
+  ],
+  "year": 1990,
+  "published_date": "1990-05-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "doi": "10.1145/91556.91612",
+  "url": "https://doi.org/10.1145/91556.91612",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/91556.91612",
+  "abstract": "There have been many demonstrations that the expressive power of Lisp can greatly simplify the process of writing numerical programs, but at the cost of reduced performance.[10][16] I show that by coupling Lisp's abstract, expressive style of programming with a compiler that uses partial evaluation, data abstractions can be eliminated at compile time, producing extremely high-performance code. For an important class of numerical programs, partial evaluation achieves order-of-magnitude speed-ups over conventional Lisp compilation technology. This approach has proven to be especially effective when used in conjunction with schedulers for VLIW and highly pipelined architectures, because the elimination of data structures and procedural abstractions exposes the low-level parallelism inherent in a computation.",
+  "is_oa": true,
+  "key": "doi:10.1145/91556.91612",
+  "paper_id": "94793cf2ce5f",
+  "discovered_at": "2026-12-07T01:41:12.533517+00:00",
+  "updated_at": "2026-12-07T01:41:12.533525+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

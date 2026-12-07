@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7241652447",
+  "openalex_id": "W7241652447",
+  "title": "Students’ and academic staff perceptions of factors shaping curriculum responsiveness in Public Management: a case of a university of technology in KwaZulu-Natal",
+  "authors": [
+    "Vuyani Khumalo",
+    "Sybert Mutereko"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-30",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1860447",
+  "url": "https://doi.org/10.3389/feduc.2026.1860447",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1860447/pdf",
+  "abstract": "Purpose This article investigates students’ and academic staff members' perceptions of the factors that shape the Public Management curriculum at a university of technology in KwaZulu-Natal and examines these perceptions through Moll's Stratified Model of Curriculum Responsiveness. Design/methodology/approach This article draws on data that were collected using a mixed-methods approach in the Department of Public Administration and Economics at a university of technology in KwaZulu-Natal province (KZN). This article emerged from a Master's dissertation with multiple sources of data, that is, from interviews and survey questionnaires. Findings The findings suggest that participants perceived lecturer qualifications, student voice, stakeholder engagement, labour market needs, accreditation requirements and policy frameworks as important influences on curriculum responsiveness within the Public Management programme. Practical implications The article highlights the need to align public administration curricula with labour market demands. Stronger collaboration with employers and increased student involvement are essential for relevance and employability. Improving practical training and readiness will support national development goals and build a more capable public service. Originality/value The article contributes to the discourse on curriculum reform by identifying key variables affecting PA education and offers recommendations for improving curriculum relevance, adaptability, and graduate employability in the public sector. Key concepts Curriculum responsiveness, public administration education, employability, public management, labour market.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1860447",
+  "discovered_at": "2026-12-05T03:29:11.891609+00:00",
+  "updated_at": "2026-12-05T03:29:11.891612+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "1e0b2092f4c0"
+}

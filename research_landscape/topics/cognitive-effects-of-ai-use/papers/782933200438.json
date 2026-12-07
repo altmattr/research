@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W7240211319",
+  "openalex_id": "W7240211319",
+  "title": "The effect of a training program based on metamemory skills in developing cognitive flexibility and self-efficacy",
+  "authors": [
+    "Adnan Yousef Atoum",
+    "Ayat Bani Khaled",
+    "Wlla H. Alenazi",
+    "Anwar T. Bani Khaled"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-27",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1954581",
+  "url": "https://doi.org/10.3389/feduc.2026.1954581",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1954581/pdf",
+  "abstract": "Background Memory has recently emerged as a focal point of interest due to its significance in learning and enhancing academic achievement. This study examined whether a 12-session metamemory skills training program improved self-reported cognitive flexibility and self-efficacy among 40 tenth-grade female students from one public school in Jordan. Methods Students were assigned to an experimental group (n = 20) or a control group (n = 20). Both groups completed pre- and post-tests; only the experimental group completed a follow-up assessment two months later. Sessions lasted 45 minutes and were delivered twice weekly. Findings After adjusting for pre-test scores, the experimental group scored higher than the control group on self-efficacy, F (1, 37) = 17.048, p < .001, partial η ² = .315. The reported analyses also indicated a between-group difference in cognitive flexibility. No statistically significant post-test-to-follow-up change was detected in the experimental group; this does not establish that the benefits were maintained. Conclusions The findings suggest promising short-term improvements in self-reported outcomes within this small, single-school sample and warrant replication in larger studies.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1954581",
+  "discovered_at": "2026-12-05T03:29:11.891632+00:00",
+  "updated_at": "2026-12-05T03:29:11.891634+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "782933200438"
+}

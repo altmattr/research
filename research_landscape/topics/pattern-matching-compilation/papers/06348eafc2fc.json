@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W1986749897",
+  "openalex_id": "W1986749897",
+  "title": "Safe fusion of functional expressions II: Further improvements",
+  "authors": [
+    "Wei-Ngan Chin"
+  ],
+  "year": 1994,
+  "published_date": "1994-10-01",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796800001179",
+  "url": "https://doi.org/10.1017/s0956796800001179",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3388FFCCA872572087B8D1678D752F44/S0956796800001179a.pdf/div-class-title-safe-fusion-of-functional-expressions-ii-further-improvements-a-href-fn01-ref-type-fn-a-div.pdf",
+  "abstract": "Large functional programs are often constructed by decomposing each big task into smaller tasks which can be performed by simpler functions. This hierarchical style of developing programs has been found to improve programmers' productivity because smaller functions are easier to construct and reuse. However, programs written in this way tend to be less efficient. Unnecessary intermediate data structures may be created. More function invocations may be required. To reduce such performance penalties, Phil Wadler proposed a transformation algorithm, called deforestation, which could automatically fuse certain composed expressions together to eliminate intermediate tree-like data structures. However, his technique is currently safe (terminates with no loss of efficiency) for only a subset of first-order expressions. This paper will generalise the deforestation technique to make it safe for all first-order and higher-order functional programs. Our generalisation is explained using a model for safe fusion which views each function as a producer and its parameters as consumers. Through this model, syntactic program properties are proposed to classify producers and consumers as either safe or unsafe. This classification is used to identify sub-terms that can be safely fused/eliminated. We present the generalised transformation algorithm, illustrate it with examples and provide a termination proof for the transformation algorithm of first-order programs. This paper also contains a suite of additional techniques to further improve the basic safe fusion method. These improvements could be viewed as enhancements to compensate for some inadequacies of the syntactic analyses used.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800001179",
+  "paper_id": "06348eafc2fc",
+  "discovered_at": "2026-12-07T01:41:12.529703+00:00",
+  "updated_at": "2026-12-07T01:41:12.529710+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

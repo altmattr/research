@@ -1,0 +1,18 @@
+{
+  "title": "A meta-analysis of the effects of generative artificial intelligence on learning, cognitive, and linguistic outcomes",
+  "url": "https://doi.org/10.3389/feduc.2026.1971476",
+  "doi": "10.3389/feduc.2026.1971476",
+  "snippet": "Meta-analysis (68 effects, 58 studies). Pooled positive effect on learning/cognitive/linguistic outcomes but heterogeneity and small-study inflation cautions noted.",
+  "source_query": "\"cognitive effects of AI use\" education research paper 2024 2025 2026",
+  "urls": [
+    "https://doi.org/10.3389/feduc.2026.1971476"
+  ],
+  "discovered_at": "2026-12-04T01:31:19.028675+00:00",
+  "notes": "Fetched page returned short snippet; insufficient full text",
+  "updated_at": "2026-12-04T04:31:58.715547+00:00",
+  "key": "doi:10.3389/feduc.2026.1971476",
+  "source": "legacy",
+  "text_path": "cache/75c3e0b51e93b0b1.txt",
+  "source_state": "html",
+  "paper_id": "75c3e0b51e93"
+}

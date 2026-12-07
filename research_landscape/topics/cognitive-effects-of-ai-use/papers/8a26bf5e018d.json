@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W7242234224",
+  "openalex_id": "W7242234224",
+  "title": "AI and adaptive learning in higher education: conceptual design of the Pi–IMI assessment model and descriptive analysis of scores",
+  "authors": [
+    "Marcela Ulloa-Zamora",
+    "Diana Carolina Burbano González",
+    "Lorena Galeazzi",
+    "Cristian Barria-Huidobro",
+    "Victoria Alejandra García Fajardo"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1956524",
+  "url": "https://doi.org/10.3389/feduc.2026.1956524",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1956524/pdf",
+  "abstract": "The incorporation of artificial intelligence into adaptive learning in higher education creates a need to integrate pedagogical, technological, and ethical dimensions. The objective was to design the Pi-IMI model and conduct a preliminary examination of its scoring procedure. Pi expresses the relative contribution of six criteria, and IMI represents a weighted composite score normalized to a scale from 0 to 1. The quasi-experimental experience involved 185 students from four cohorts: 79 in A, with pathways and feedback preconfigured in Moodle and Copilot available for consultation, and 106 in B, with a linear sequence. Descriptive statistics are presented by group, without estimating effects across item banks that have not been equated. Mean pretest and posttest scores on a 0–100 scale were 36.25 and 31.10 in A, and 80.16 and 79.99 in B; the pretest-posttest correlations were 0.0093 and −0.0186. In this application, IMI reweights the same twenty posttest values and approximates the posttest score divided by 100, but it does not constitute an independent measure of the environment. Aiken's V of 0.91 pertains to 24 perception statements reviewed by two experts, distinct from the student item bank. Discrepancies between items and blocks limit the interpretation of profiles as constructs. The contribution is an integrated framework with explicit criteria, operations, and conditions of use; the application demonstrates neither educational effectiveness nor implementation maturity.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1956524",
+  "discovered_at": "2026-12-05T03:29:11.891410+00:00",
+  "updated_at": "2026-12-05T03:29:11.891413+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "8a26bf5e018d"
+}

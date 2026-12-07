@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W4362659494",
+  "openalex_id": "W4362659494",
+  "title": "Live Pattern Matching with Typed Holes",
+  "authors": [
+    "Yongwei Yuan",
+    "Scott Guest",
+    "Eric Griffis",
+    "Hannah Potter",
+    "David Moon",
+    "Cyrus Omar"
+  ],
+  "year": 2023,
+  "published_date": "2023-04-06",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3586048",
+  "url": "https://doi.org/10.1145/3586048",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3586048",
+  "abstract": "Several modern programming systems, including GHC Haskell, Agda, Idris, and Hazel, support typed holes. Assigning static and, to varying degree, dynamic meaning to programs with holes allows program editors and other tools to offer meaningful feedback and assistance throughout editing, i.e. in a live manner. Prior work, however, has considered only holes appearing in expressions and types. This paper considers, from type theoretic and logical first principles, the problem of typed pattern holes. We confront two main difficulties, (1) statically reasoning about exhaustiveness and irredundancy when patterns are not fully known, and (2) live evaluation of expressions containing both pattern and expression holes. In both cases, this requires reasoning conservatively about all possible hole fillings. We develop a typed lambda calculus, Peanut, where reasoning about exhaustiveness and redundancy is mapped to the problem of deriving first order entailments. We equip Peanut with an operational semantics in the style of Hazelnut Live that allows us to evaluate around holes in both expressions and patterns. We mechanize the metatheory of Peanut in Agda and formalize a procedure capable of deciding the necessary entailments. Finally, we scale up and implement these mechanisms within Hazel, a programming environment for a dialect of Elm that automatically inserts holes during editing to provide static and dynamic feedback to the programmer in a maximally live manner, i.e. for every possible editor state. Hazel is the first maximally live environment for a general-purpose functional language.",
+  "is_oa": true,
+  "key": "doi:10.1145/3586048",
+  "paper_id": "b5cb49af1824",
+  "discovered_at": "2026-12-07T01:41:12.523864+00:00",
+  "updated_at": "2026-12-07T01:41:12.523872+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

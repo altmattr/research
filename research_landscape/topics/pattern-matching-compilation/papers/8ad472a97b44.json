@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2164474969",
+  "openalex_id": "W2164474969",
+  "title": "Warnings for pattern matching",
+  "authors": [
+    "Luc Maranget"
+  ],
+  "year": 2007,
+  "published_date": "2007-02-15",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796807006223",
+  "url": "https://doi.org/10.1017/s0956796807006223",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3165B75113781E2431E3856972940347/S0956796807006223a.pdf/div-class-title-warnings-for-pattern-matching-div.pdf",
+  "abstract": "We examine the ML pattern-matching anomalies of useless clauses and non-exhaustive matches. We state the definition of these anomalies, building upon pattern matching semantics, and propose a simple algorithm to detect them. We have integrated the algorithm in the Objective Caml compiler, but we show that the same algorithm is also usable in a non-strict language such as Haskell. Or-patterns are considered for both strict and non-strict languages.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796807006223",
+  "paper_id": "8ad472a97b44",
+  "discovered_at": "2026-12-07T01:41:12.527190+00:00",
+  "updated_at": "2026-12-07T01:41:12.527197+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

@@ -1,0 +1,95 @@
+id: pattern-matching-compilation
+title: How is pattern matching compiled in general purpose programming languages?
+description: >-
+  Algorithms, intermediate representations, and implementation strategies used
+  to compile pattern matching in general-purpose programming languages.
+
+search_terms:
+  - '"compiling pattern matching"'
+  - '"compilation of pattern matching"'
+  - '"pattern matching" decision tree compiler'
+  - '"pattern matching" backtracking automaton'
+  - '"pattern matching" exhaustiveness checking'
+  - '"or-patterns" compilation'
+  - '"view patterns" compilation'
+  - '"pattern matching" intermediate representation'
+
+year_from: 1960
+year_to: null
+
+preferred_venues:
+  - Symposium on Principles of Programming Languages
+  - Conference on Programming Language Design and Implementation
+  - International Conference on Functional Programming
+  - Conference on Object-Oriented Programming Systems, Languages, and Applications
+  - European Conference on Object-Oriented Programming
+  - European Symposium on Programming
+  - International Conference on Compiler Construction
+  - International Symposium on Code Generation and Optimization
+  - Workshop on Partial Evaluation and Program Manipulation
+  - ACM SIGPLAN Haskell Symposium
+  - ACM SIGPLAN Workshop on ML
+  - ACM SIGPLAN Scala Symposium
+  - Practical Aspects of Declarative Languages
+  - International Symposium on Principles and Practice of Declarative Programming
+  - Implementation and Application of Functional Languages
+  - Symposium on Trends in Functional Programming
+  - Proceedings of the ACM on Programming Languages
+  - ACM Transactions on Programming Languages and Systems
+  - Journal of Functional Programming
+  - Science of Computer Programming
+  - Higher-Order and Symbolic Computation
+  - Lisp and Symbolic Computation
+  - Computer Languages, Systems & Structures
+  - "Software: Practice and Experience"
+  - ACM SIGPLAN Notices
+  - ACM Letters on Programming Languages and Systems
+  - Functional Programming Languages and Computer Architecture
+  - Conference on Lisp and Functional Programming
+
+subquestions:
+  - Which algorithms are used to compile nested, guarded, or-, view, active, and dependent patterns?
+  - How do decision trees, backtracking automata, and matrix-based algorithms compare?
+  - How do lazy and strict languages differ in their compilation strategies?
+  - How are exhaustiveness and redundancy checked, and how are diagnostics produced?
+  - What optimisations target code size, compile time, and runtime performance?
+  - How are pattern matches represented in compiler IRs and verified?
+  - What trade-offs are reported between compilation strategies?
+
+topic_filters:
+  - id: language_pattern_matching
+    question: Does the paper focus on pattern matching as a programming-language construct?
+    instruction: >-
+      Require pattern matching in a programming language. Exclude regex, string
+      matching, data mining, graph matching, and generic pattern recognition
+      unless the work directly concerns language compilation.
+  - id: compilation_or_implementation
+    question: Does the paper describe how pattern matching is compiled or implemented?
+    instruction: >-
+      Include compilation algorithms, IR design, code generation, exhaustiveness
+      or redundancy analysis used by compilers, and implementation reports.
+      Exclude papers that only use pattern matching as a language feature.
+  - id: general_purpose_language
+    question: Is the work about a general-purpose programming language or compiler?
+    instruction: >-
+      Include ML-family languages, Haskell, Rust, Scala, Swift, C#, Erlang,
+      Elixir, OCaml, and similar. Exclude DSLs and theorem provers unless the
+      technique clearly transfers to general-purpose languages.
+  - id: technical_contribution
+    question: Does the paper make a technical contribution that can inform compiler design?
+    instruction: >-
+      Include formal methods, algorithms, implementation experience, and
+      empirical evaluation. Exclude tutorials, user guides, and opinion pieces
+      unless they document compiler internals.
+
+display_fields:
+  - year
+  - venue
+  - title
+  - authors
+  - research_question
+  - key_findings
+  - limitations
+  - evidence_strength
+  - doi
+  - url

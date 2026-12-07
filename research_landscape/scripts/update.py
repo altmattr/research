@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 from common import PROJECT_ROOT, ensure_dir, now_iso, write_log
-from todo import add_task, render_file
+from todo import add_task
 
 SCRIPTS = PROJECT_ROOT / "scripts"
 
@@ -71,7 +71,6 @@ def main() -> int:
         if not args.skip_build and not args.dry_run:
             failures += run_step("build.py", [])
 
-        render_file()
         write_log("update", f"finish {now_iso()} failures={failures}")
         return 1 if failures else 0
 

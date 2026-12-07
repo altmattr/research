@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7241643178",
+  "openalex_id": "W7241643178",
+  "title": "Motivated to go global: how motivation for internationalization relates to academic performance in higher education – a narrative review",
+  "authors": [
+    "Isabel Maria Matos",
+    "R Matos Sousa"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-30",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1742735",
+  "url": "https://doi.org/10.3389/feduc.2026.1742735",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1742735/pdf",
+  "abstract": "This narrative review summarizes the evidence on how students’ motivation interacts with internationalization to influence academic performance in higher education. Based on the perspective of distinct motivational theories, with the self-determination theory as the main framework and the expectancy-value-cost and self-efficacy theories as complementary lenses, we explored how motivation to engage in international learning experiences, through physical mobility but also through internationalization at home, relates to students’ participation, engagement and academic performance. The literature was identified through a structured search and organized by modality of internationalization (physical mobility, virtual exchange or collaborative online international learning (COIL), English-medium instruction and internationalized curricula) and by type of outcome. The available evidence suggests that motivational variables, namely intrinsic and identified motivation, task value and self-efficacy, predict the intention to participate in international experiences and are associated with engagement and academic performance. However, most studies are observational and susceptible to self-selection, few measure academic performance directly, and quasi-experimental studies on physical mobility report heterogeneous effects that depend on the timing and duration of the experience and on students’ characteristics. Evidence is strongest for the role of motivation in the decision to participate and weakest for internationalization at home. We propose a conceptual model whereby internationalization may increase the value and relevance of the task, offer options that support autonomy and structure competence and academic literacy that, in turn, may promote self-efficacy and sense of belonging and, ultimately, deeper learning and better academic results; importantly, these pathways are likely bidirectional and remain largely to be tested. We also analyze several moderating factors, including language proficiency, pedagogical practices, socioeconomic status and equity, describe the limitations of the available research, and offer suggestions on how to obtain stronger, causal evidence. Finally, based on the evidence reviewed, we provide recommendations on how institutions may design internationalization programs to increase their success and the range of their impact.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1742735",
+  "discovered_at": "2026-12-05T03:29:11.891587+00:00",
+  "updated_at": "2026-12-05T03:29:11.891590+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "25561c234159"
+}

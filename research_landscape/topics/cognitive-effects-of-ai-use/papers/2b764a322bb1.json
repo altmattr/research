@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7242318983",
+  "openalex_id": "W7242318983",
+  "title": "Corpus-based instrument for assessing performance on metaphorically motivated collocations in L2 academic English",
+  "authors": [
+    "U Sujatha",
+    "Vijay Anand Rajasekaran"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1947339",
+  "url": "https://doi.org/10.3389/feduc.2026.1947339",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1947339/pdf",
+  "abstract": "This study reports the development and preliminary evaluation of the Metaphorical Collocation Performance Test (MCPT), a corpus-based instrument designed to assess L2 learners’ performance on metaphorically motivated collocations in academic English. An initial pool of 300 collocations from the Academic Collocation List was screened using corpus evidence, MIPVU-based metaphoricity identification, and specialist review, resulting in a 30-item form. Following pilot testing with 50 participants, five weak Task 1 items were removed, producing a provisional 25-item form. Before the independent evaluation, four of the five collocations retained in Task 1 after the pilot were replaced with alternatives selected from the previously screened pool of approximately 140 candidates originating from the initial 300 ACL entries. Task 2 response options and selected sentence wording were also revised. The revised 25-item instrument was then administered to an independent sample of 120 first-year undergraduate engineering students learning English as a second language. The MCPT comprised three tasks: metaphor recognition, contextual comprehension, and controlled productive collocational recall. The revised form showed good internal consistency (Cronbach's α = .875; 95% CI [.840,.905]; SEM = 2.12). Item facility values ranged from.26 to.69, and corrected item–total correlations ranged from.224 to.681. Task scores were positively correlated (r = .641–.681). Expert ratings indicated full agreement on item relevance and clarity (I-CVI and S-CVI/Ave = 1.00). Independent metaphoricity verification of 30 mixed cases yielded 90% agreement (κ = .737). Further validation is required to examine the instrument's dimensional structure and its performance across different learner populations.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1947339",
+  "discovered_at": "2026-12-05T03:29:11.891481+00:00",
+  "updated_at": "2026-12-05T03:29:11.891483+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "2b764a322bb1"
+}

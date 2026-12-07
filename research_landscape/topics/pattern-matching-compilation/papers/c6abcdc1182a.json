@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2028862920",
+  "openalex_id": "W2028862920",
+  "title": "Real-Time Matching of Antescofo Temporal Patterns",
+  "authors": [
+    "Jean‐Louis Giavitto",
+    "José Echeveste"
+  ],
+  "year": 2014,
+  "published_date": "2014-09-08",
+  "venue": "International Symposium on Principles and Practice of Declarative Programming (PPDP)",
+  "doi": "10.1145/2643135.2643158",
+  "url": "https://doi.org/10.1145/2643135.2643158",
+  "pdf_url": "https://hal.archives-ouvertes.fr/hal-01054667/file/ppdp-declarative-pattern-version-Hal.pdf",
+  "abstract": "This paper presents Antescofo temporal patterns (ATP) and their online matching. Antescofo is a real-time system for performance coordination between musicians and computer processes during live music concert. ATP are used to define complex events that correspond to a combination of perceived events in the musical environment as well as arbitrary logical and metrical temporal conditions. The real-time recognition of such event is used to trigger arbitrary actions in the style of event-condition-action rules. The musical context, the rationales of temporal patterns and several illustrative examples are introduced to motivate the design of ATP. The semantics of ATP matching is defined to parallel the well-known notion of regular expression and Brzozowski's derivatives but extended to handle an infinite alphabet, arbitrary predicates, elapsing time and inhibitory conditions. This approach is compared to those developed in log auditing and for the runtime verification of realtime logics. ATP are implemented by translation into a core subset of the Antescofo domain-specific language. This compilation has proven efficient enough to avoid the extension of the real-time runtime of the language and has been validated with composers in actual pieces.",
+  "is_oa": true,
+  "key": "doi:10.1145/2643135.2643158",
+  "paper_id": "c6abcdc1182a",
+  "discovered_at": "2026-12-07T01:41:12.526197+00:00",
+  "updated_at": "2026-12-07T01:41:12.526204+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

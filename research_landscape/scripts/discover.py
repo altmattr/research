@@ -12,19 +12,26 @@ from common import (
     PROJECT_ROOT,
     atomic_write_json,
     canonical_key,
+    enqueue,
     eprint,
     get_topic_dir,
     iter_topic_dirs,
     load_global_config,
     load_json,
+    load_papers,
+    load_queue,
     load_site_config,
     load_topic,
     now_iso,
-    paper_label,
+    paper_id,
+    queue_entry,
+    review_path,
+    save_paper,
+    save_queue,
     write_log,
 )
 from providers import get_provider
-from todo import add_task, render_file
+from todo import add_task
 
 STATE_PATH = PROJECT_ROOT / "state" / "last_run.json"
 
@@ -41,14 +48,9 @@ def save_state(state: Dict[str, Any]) -> None:
     atomic_write_json(STATE_PATH, state)
 
 
-def load_queue(topic_dir) -> List[Dict[str, Any]]:
-    data = load_json(topic_dir / "queue.json", [])
-    return data if isinstance(data, list) else []
-
-
 def merge_candidate(existing: Dict[str, Any], candidate: Dict[str, Any]) -> None:
     for field, value in candidate.items():
-        if field in ("status", "review", "human", "discovered_at"):
+        if field in ("paper_id", "key", "discovered_at", "updated_at", "notes", "text_path", "source_state", "pdf_path"):
             continue
         current = existing.get(field)
         if current in (None, "", [], {}) and value not in (None, "", [], {}):
@@ -71,7 +73,8 @@ def discover_topic(
     topic = load_topic(topic_dir)
     topic_id = str(topic["id"])
     queue = load_queue(topic_dir)
-    by_key = {str(item.get("key")): item for item in queue if item.get("key")}
+    papers = load_papers(topic_dir)
+    by_key = {str(item.get("key")): item for item in papers if item.get("key")}
     topic_state = state["topics"].get(topic_id, {})
     last_run = topic_state.get("last_run")
     if last_run:
@@ -136,24 +139,29 @@ def discover_topic(
         key = canonical_key(candidate)
         candidate["key"] = key
         if key in by_key:
-            merge_candidate(by_key[key], candidate)
+            paper = by_key[key]
+            merge_candidate(paper, candidate)
+            if not review_path(topic_dir, paper).exists() and not queue_entry(queue, paper):
+                enqueue(queue, paper, action="review", reason="new")
+            if not dry_run:
+                save_paper(topic_dir, paper)
             updated += 1
             continue
-        record = dict(candidate)
-        record.setdefault("source", used_provider or "unknown")
-        record["key"] = key
-        record["status"] = "new"
-        record["discovered_at"] = now_iso()
-        record["updated_at"] = now_iso()
-        record["source_query"] = " | ".join(str(term) for term in topic.get("search_terms") or [])
-        record.setdefault("review", {})
-        record.setdefault("human", {"status": "unreviewed", "commentary": ""})
-        queue.append(record)
-        by_key[key] = record
+        paper = dict(candidate)
+        paper.setdefault("source", used_provider or "unknown")
+        paper["key"] = key
+        paper["paper_id"] = paper_id(key)
+        paper["discovered_at"] = now_iso()
+        paper["updated_at"] = now_iso()
+        paper["source_query"] = " | ".join(str(term) for term in topic.get("search_terms") or [])
+        enqueue(queue, paper, action="review", reason="new")
+        by_key[key] = paper
+        if not dry_run:
+            save_paper(topic_dir, paper)
         added += 1
 
     if not dry_run:
-        atomic_write_json(topic_dir / "queue.json", queue)
+        save_queue(topic_dir, queue)
         state["topics"][topic_id] = {
             "last_run": now_iso(),
             "since": since.isoformat(),
@@ -212,8 +220,6 @@ def main() -> int:
             f"{result['topic']}: provider={result['provider'] or '-'} "
             f"found={result['found']} added={result['added']} updated={result['updated']}"
         )
-    if not args.dry_run:
-        render_file()
     return 0
 
 

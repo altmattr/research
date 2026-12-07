@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7242304085",
+  "openalex_id": "W7242304085",
+  "title": "Sustainable development and academic capabilities among Saudi and Egyptian university students: a comparative correlational study",
+  "authors": [
+    "Hany Mohamed Bahaa Eldin Ali Hegazy",
+    "Jasmine Nagy El-Saeed Shabar"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1981640",
+  "url": "https://doi.org/10.3389/feduc.2026.1981640",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1981640/pdf",
+  "abstract": "Background This study examined the relationship between sustainable development and academic capabilities among Egyptian and Saudi university students. It also investigated group differences and the statistical contribution of sustainable development dimensions to academic capabilities. Sustainable development encompassed sustainability-related knowledge, attitudes, practices, professional readiness, and institutional engagement, whereas academic capabilities covered broader academic functioning, including task management, academic communication, collaboration, and the application of disciplinary knowledge. Methods Using a comparative correlational design, the study collected data from 242 university students (132 Egyptian and 110 Saudi) using the Sustainable Development Scale and the Academic Capabilities Scale. The Saudi group comprised the same 110 students whose data had previously been used in the exploratory factor analysis and initial psychometric examination of the instruments. Analyses included Pearson correlations, independent-samples t -tests, adjusted group comparisons, and regression analyses. Results All sustainable development dimensions were positively correlated with academic capabilities (r = .612 –.801, p < .01). Exploratory comparisons of observed scores showed that Saudi students scored significantly higher on all three sustainable development dimensions and the overall score, and these differences remained significant after Benjamini -Hochberg false discovery rate adjustment. An unadjusted difference was also found for Research and Applied Technology Competence (p = .048), but it did not remain statistically significant after adjustment (q = .077). After adjustment for gender, study level, academic specialization, and language of instruction, the adjusted nationality-group effect remained statistically significant for observed sustainable development scores but not for observed academic capabilities scores. Multiple regression showed that the three sustainable development dimensions jointly explained 64.9% of the variance in overall academic capabilities (R ² = .649). Simple linear regression indicated that overall sustainable development statistically predicted overall academic capabilities, explaining 64.2% of the variance (R ² = .642). Conclusion The findings indicate a substantial statistical association between sustainable development and academic capabilities. However, group comparisons should be interpreted cautiously because measurement invariance was not tested and the groups differed in recruitment histories and sample composition. Although the two constructs differ in their primary context and purpose, some content overlap exists in skills development and knowledge application; therefore, their association should also be interpreted cautiously.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1981640",
+  "discovered_at": "2026-12-05T03:29:11.891457+00:00",
+  "updated_at": "2026-12-05T03:29:11.891459+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "544cd08cd748"
+}

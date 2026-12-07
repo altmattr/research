@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2120121081",
+  "openalex_id": "W2120121081",
+  "title": "Generalized partial computation for a lazy functional language",
+  "authors": [
+    "Akihiko Takano"
+  ],
+  "year": 1991,
+  "published_date": "1991-01-01",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "doi": "10.1145/115865.115867",
+  "url": "https://doi.org/10.1145/115865.115867",
+  "pdf_url": "",
+  "abstract": "article Free Access Share on Generalized partial computation for a lazy functional language Author: Akihiko Takano Advanced Research Laboratory, Hitachi, Ltd., Hatoyama, Saitama 350-03, Japan Advanced Research Laboratory, Hitachi, Ltd., Hatoyama, Saitama 350-03, JapanView Profile Authors Info & Claims ACM SIGPLAN NoticesVolume 26Issue 9Sept. 1991 pp 1–11https://doi.org/10.1145/115866.115867Online:01 May 1991Publication History 17citation280DownloadsMetricsTotal Citations17Total Downloads280Last 12 Months10Last 6 weeks3 Get Citation AlertsNew Citation Alert added! This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited. To manage your alert preferences, click on the button below. Manage my Alerts New Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteeReaderPDF",
+  "is_oa": false,
+  "key": "doi:10.1145/115865.115867",
+  "paper_id": "a9b2910c4b66",
+  "discovered_at": "2026-12-07T01:41:12.530940+00:00",
+  "updated_at": "2026-12-07T01:41:12.530947+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

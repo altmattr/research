@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W1971417898",
+  "openalex_id": "W1971417898",
+  "title": "Fast strictness analysis based on demand propagation",
+  "authors": [
+    "R. Sekar",
+    "I. V. Ramakrishnan"
+  ],
+  "year": 1995,
+  "published_date": "1995-11-30",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "doi": "10.1145/218570.218573",
+  "url": "https://doi.org/10.1145/218570.218573",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/218570.218573",
+  "abstract": "Strictnessanalysis is a well-known technique used in compilers for optimization of sequential and '90..",
+  "is_oa": true,
+  "key": "doi:10.1145/218570.218573",
+  "paper_id": "ebc8f3cf3ebb",
+  "discovered_at": "2026-12-07T01:41:12.529465+00:00",
+  "updated_at": "2026-12-07T01:41:12.529473+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W7242418716",
+  "openalex_id": "W7242418716",
+  "title": "Professional agency as a key mechanism for implementing the principles of universal design in the university: expert opinions",
+  "authors": [
+    "Fedina Ludmila",
+    "Semenov Maksim",
+    "Bruk Zhanna"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-03",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2019705",
+  "url": "https://doi.org/10.3389/feduc.2026.2019705",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2019705/pdf",
+  "abstract": "In the context of rapid social and technological change, the contemporary university faces the need to move from a discourse of “assistance and accommodation” to the proactive design of an inclusive environment grounded in the concept of Universal Design for Learning (UDL). Despite growing interest in UDL, the practical mechanisms of its implementation in higher education remain insufficiently studied, and the role of the professional agency of teachers and students is often regarded merely as a by-product rather than as a decisive factor of success. Aim of the study to identify and systematize experts' concepts of the mechanisms for implementing the principles of Universal Design for Learning in the context of the professional agency of teachers and students in an inclusive university. Materials and Methods The empirical base comprised 70 expert interviews with faculty members and administrators of Russian universities (Moscow, St. Petersburg, Tyumen, Novosibirsk, and others) with experience in implementing inclusive education. The data were analyzed using open coding. The criteria for selecting experts were at least three years of university work experience and direct participation in inclusive projects. Results Based on the frequency of mentions and the results of factor ranking, the experts distinguished two levels of UDL implementation mechanisms: the basic (resource) level: an accessible environment, institutional support, and funding, i.e., mechanisms without which implementation is impossible; and the subject-related (transformational) level: professional self-determination, socio-psychological integration, and technological mediation, i.e., mechanisms that “bring the resources to life.” Experts report that professional agency acts not as one of several ordinary mechanisms but as a meta-mechanism that determines the effectiveness of all the others. An interaction matrix has been identified: the educational environment remains “empty” until the activity of the teacher (designing variability, ethical navigation) intersects with that of the student (barrier navigation, self-advocacy). The key inhibiting factor is the “administrative gap,” which leads to teacher burnout and to the “invisibility” of students owing to fear of stigma. Conclusions Successful implementation of UDL depends on the synchronization of the activities of both parties. Investment in professional self-determination and in the formation of horizontal communities should precede technological and infrastructural investment, since it is precisely these that form the agency to use the available resources. Without a transformation of teachers' professional identity and the development of student agency, the formal introduction of inclusive practices results in their simulation.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2019705",
+  "discovered_at": "2026-12-05T03:29:11.891328+00:00",
+  "updated_at": "2026-12-05T03:32:39.864990+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "source_state": "abstract",
+  "paper_id": "76488d28e655"
+}

@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2092632814",
+  "openalex_id": "W2092632814",
+  "title": "A polymorphic record calculus and its compilation",
+  "authors": [
+    "Atsushi Ohori"
+  ],
+  "year": 1995,
+  "published_date": "1995-11-30",
+  "venue": "ACM Transactions on Programming Languages and Systems",
+  "doi": "10.1145/218570.218572",
+  "url": "https://doi.org/10.1145/218570.218572",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/218570.218572",
+  "abstract": "The motivation of this work is to provide a type-theoretical basis for developing a practical polymorphic programming language with labeled records and labeled variants. Our goal is to establish both a polymorphic type discipline and an efficient compilation method for a calculus with those labeled data structures. We define a second-order, polymorphic record calculus as an extension of Girard-Reynolds polymorphic lambda calculus. We then develop an ML-style type inference algorithm for a predicative subset of the second-order record calculus. The soundness of the type system and the completeness of the type inference algorithm are shown. These results extend Milner's type inference algorithm, Damas and Milner's account of ML's let polymorphism, and Harper and Mitchell's analysis on XML To establish an efficient compilation method for the polymorphic record calculus, we first define an implementation calculus, where records are represented as vectors whose elements are accessed by direct indexing, and variants are represented as values tagged with a natural number indicating the position in the vector of functions m a switch statement. We then develop an algorithm to translate the polymorphic record calculus into the implementation calculus using type reformation obtained by the type inference algorithm. The correctness of the compilation algorithm is proved, that is, the compdation algorithm is shown to preserve both typing and the operational behavior of a program. Based on these results, Standard ML has been extended with labeled records, and its compiler has been implemented.",
+  "is_oa": true,
+  "key": "doi:10.1145/218570.218572",
+  "paper_id": "086f8c3f2017",
+  "discovered_at": "2026-12-07T01:41:12.532492+00:00",
+  "updated_at": "2026-12-07T01:41:12.532499+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

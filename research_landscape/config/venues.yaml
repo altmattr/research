@@ -1,6 +1,6 @@
 # Canonical venue names used by the landscape generator.
 # OpenAlex source IDs can be added once resolved; discover.py also tries to
-# resolve names automatically and records unknown venues in TODO.md.
+# resolve names automatically and records unknown venues in TODO.html.
 venues:
   - name: Computers & Education
     aliases:
@@ -74,4 +74,166 @@ venues:
     aliases:
       - EDUCON
       - Global Engineering Education Conference
+    openalex_ids: []
+  - name: Symposium on Principles of Programming Languages
+    aliases:
+      - POPL
+      - Principles of Programming Languages
+      - ACM SIGPLAN Symposium on Principles of Programming Languages
+      - ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages
+    openalex_ids: []
+  - name: Conference on Programming Language Design and Implementation
+    aliases:
+      - PLDI
+      - Programming Language Design and Implementation
+      - ACM SIGPLAN Conference on Programming Language Design and Implementation
+      - ACM SIGPLAN Conference on Programming Language Design & Implementation
+    openalex_ids: []
+  - name: International Conference on Functional Programming
+    aliases:
+      - ICFP
+      - ACM SIGPLAN International Conference on Functional Programming
+      - ACM SIGPLAN International Conference on Functional Programming (ICFP)
+    openalex_ids: []
+  - name: Conference on Object-Oriented Programming Systems, Languages, and Applications
+    aliases:
+      - OOPSLA
+      - Object-Oriented Programming Systems Languages and Applications
+      - ACM SIGPLAN International Conference on Object-Oriented Programming Systems Languages and Applications
+      - Conference on Object-Oriented Programming Systems Languages and Applications
+    openalex_ids: []
+  - name: European Conference on Object-Oriented Programming
+    aliases:
+      - ECOOP
+      - European Conference on Object Oriented Programming
+    openalex_ids: []
+  - name: European Symposium on Programming
+    aliases:
+      - ESOP
+      - European Symposium on Programming Languages and Systems
+    openalex_ids: []
+  - name: International Conference on Compiler Construction
+    aliases:
+      - CC
+      - Compiler Construction
+      - International Conference on Compiler Construction (CC)
+    openalex_ids: []
+  - name: International Symposium on Code Generation and Optimization
+    aliases:
+      - CGO
+      - Code Generation and Optimization
+      - IEEE/ACM International Symposium on Code Generation and Optimization
+    openalex_ids: []
+  - name: Workshop on Partial Evaluation and Program Manipulation
+    aliases:
+      - PEPM
+      - Partial Evaluation and Program Manipulation
+      - ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation
+      - Symposium on Partial Evaluation and Program Manipulation
+    openalex_ids: []
+  - name: ACM SIGPLAN Haskell Symposium
+    aliases:
+      - Haskell Symposium
+      - International Symposium on Haskell
+      - Haskell
+    openalex_ids:
+      - S4306420149
+  - name: ACM SIGPLAN Workshop on ML
+    aliases:
+      - ML Workshop
+      - Workshop on ML
+    openalex_ids: []
+  - name: ACM SIGPLAN Scala Symposium
+    aliases:
+      - Scala Symposium
+      - Symposium on Scala
+      - Scala
+    openalex_ids:
+      - S4306420996
+  - name: Practical Aspects of Declarative Languages
+    aliases:
+      - PADL
+      - International Symposium on Practical Aspects of Declarative Languages
+    openalex_ids: []
+  - name: International Symposium on Principles and Practice of Declarative Programming
+    aliases:
+      - PPDP
+      - Principles and Practice of Declarative Programming
+      - International ACM SIGPLAN Symposium on Principles and Practice of Declarative Programming
+    openalex_ids: []
+  - name: Implementation and Application of Functional Languages
+    aliases:
+      - IFL
+      - International Symposium on Implementation and Application of Functional Languages
+    openalex_ids: []
+  - name: Symposium on Trends in Functional Programming
+    aliases:
+      - TFP
+      - Trends in Functional Programming
+    openalex_ids:
+      - S4306421085
+  - name: Proceedings of the ACM on Programming Languages
+    aliases:
+      - PACMPL
+      - Proc. ACM Program. Lang.
+    openalex_ids: []
+  - name: ACM Transactions on Programming Languages and Systems
+    aliases:
+      - TOPLAS
+      - ACM Trans. Program. Lang. Syst.
+      - Trans. Program. Lang. Syst.
+    openalex_ids: []
+  - name: Journal of Functional Programming
+    aliases:
+      - JFP
+      - J. Funct. Program.
+    openalex_ids: []
+  - name: Science of Computer Programming
+    aliases:
+      - SCP
+      - Sci. Comput. Program.
+    openalex_ids: []
+  - name: Higher-Order and Symbolic Computation
+    aliases:
+      - HOSC
+      - Higher Order and Symbolic Computation
+    openalex_ids: []
+  - name: Lisp and Symbolic Computation
+    aliases:
+      - LSC
+      - Lisp and Symbolic Computation: An International Journal
+    openalex_ids: []
+  - name: Computer Languages, Systems & Structures
+    aliases:
+      - Computer Languages Systems and Structures
+      - Computer Languages, Systems and Structures
+      - COMLAN
+      - COMLAS
+    openalex_ids: []
+  - name: "Software: Practice and Experience"
+    aliases:
+      - Software Practice and Experience
+      - Softw. Pract. Exp.
+      - SPE
+    openalex_ids: []
+  - name: ACM SIGPLAN Notices
+    aliases:
+      - SIGPLAN Notices
+    openalex_ids: []
+  - name: ACM Letters on Programming Languages and Systems
+    aliases:
+      - LOPLAS
+      - ACM Lett. Program. Lang. Syst.
+    openalex_ids: []
+  - name: Functional Programming Languages and Computer Architecture
+    aliases:
+      - FPCA
+      - Conference on Functional Programming Languages and Computer Architecture
+      - ACM Conference on Functional Programming Languages and Computer Architecture
+    openalex_ids: []
+  - name: Conference on Lisp and Functional Programming
+    aliases:
+      - LFP
+      - Lisp and Functional Programming
+      - ACM Conference on Lisp and Functional Programming
     openalex_ids: []

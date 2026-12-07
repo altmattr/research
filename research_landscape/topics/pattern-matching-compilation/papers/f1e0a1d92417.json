@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2095621310",
+  "openalex_id": "W2095621310",
+  "title": "Implementing lazy functional languages on stock hardware: the Spineless Tagless G-machine",
+  "authors": [
+    "Simon Jones"
+  ],
+  "year": 1992,
+  "published_date": "1992-04-01",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796800000319",
+  "url": "https://doi.org/10.1017/s0956796800000319",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/354FFB29102309CCD2A3824F894A2799/S0956796800000319a.pdf/div-class-title-implementing-lazy-functional-languages-on-stock-hardware-the-spineless-tagless-g-machine-div.pdf",
+  "abstract": "The Spineless Tagless G-machine is an abstract machine designed to support non-strict higher-order functional languages. This presentation of the machine falls into three parts. Firstly, we give a general discussion of the design issues involved in implementing non-strict functional languages. Next, we present the STG language, an austere but recognizably-functional language, which as well as a denotational meaning has a well-defined operational semantics. The STG language is the ‘abstract machine code’ for the Spineless Tagless G-machine. Lastly, we discuss the mapping of the STG language onto stock hardware. The success of an abstract machine model depends largely on how efficient this mapping can be made, though this topic is often relegated to a short section. Instead, we give a detailed discussion of the design issues and the choices we have made. Our principal target is the C language, treating the C compiler as a portable assembler.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800000319",
+  "paper_id": "f1e0a1d92417",
+  "discovered_at": "2026-12-07T01:41:12.532999+00:00",
+  "updated_at": "2026-12-07T01:41:12.533007+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

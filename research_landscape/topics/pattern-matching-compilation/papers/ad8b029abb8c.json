@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4390604866",
+  "openalex_id": "W4390604866",
+  "title": "Unboxed Data Constructors: Or, How cpp Decides a Halting Problem",
+  "authors": [
+    "Nicolas Chataing",
+    "Stephen Dolan",
+    "Gabriel Scherer",
+    "Jeremy Yallop"
+  ],
+  "year": 2024,
+  "published_date": "2024-01-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3632893",
+  "url": "https://doi.org/10.1145/3632893",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3632893",
+  "abstract": "We propose a new language feature for ML-family languages, the ability to selectively unbox certain data constructors, so that their runtime representation gets compiled away to just the identity on their argument. Unboxing must be statically rejected when it could introduce confusion, that is, distinct values with the same representation. We discuss the use-case of big numbers, where unboxing allows to write code that is both efficient and safe, replacing either a safe but slow version or a fast but unsafe version. We explain the static analysis necessary to reject incorrect unboxing requests. We present our prototype implementation of this feature for the OCaml programming language, discuss several design choices and the interaction with advanced features such as Guarded Algebraic Datatypes. Our static analysis requires expanding type definitions in type expressions, which is not necessarily normalizing in presence of recursive type definitions. In other words, we must decide normalization of terms in the first-order λ -calculus with recursion. We provide an algorithm to detect non-termination on-the-fly during reduction, with proofs of correctness and completeness. Our algorithm turns out to be closely related to the normalization strategy for macro expansion in the cpp preprocessor.",
+  "is_oa": true,
+  "key": "doi:10.1145/3632893",
+  "paper_id": "ad8b029abb8c",
+  "discovered_at": "2026-12-07T01:41:12.523339+00:00",
+  "updated_at": "2026-12-07T01:41:12.523346+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

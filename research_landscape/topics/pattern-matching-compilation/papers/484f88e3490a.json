@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2516238737",
+  "openalex_id": "W2516238737",
+  "title": "Eliminating dependent pattern matching without K",
+  "authors": [
+    "Jesper Cockx",
+    "Dominique Devriese",
+    "Frank Piessens"
+  ],
+  "year": 2016,
+  "published_date": "2016-08-30",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796816000174",
+  "url": "https://doi.org/10.1017/s0956796816000174",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4BC4EA2D02D801E5ABED264FE5FB177A/S0956796816000174a.pdf/div-class-title-eliminating-dependent-pattern-matching-without-k-div.pdf",
+  "abstract": "Dependent pattern matching is an intuitive way to write programs and proofs in dependently typed languages. It is reminiscent of both pattern matching in functional languages and case analysis in on-paper mathematics. However, in general, it is incompatible with new type theories such as homotopy type theory (HoTT). As a consequence, proofs in such theories are typically harder to write and to understand. The source of this incompatibility is the reliance of dependent pattern matching on the so-called K axiom – also known as the uniqueness of identity proofs – which is inadmissible in HoTT. In this paper, we propose a new criterion for dependent pattern matching without K, and prove it correct by a translation to eliminators in the style of Goguen et al. (2006 Algebra, Meaning, and Computation). Our criterion is both less restrictive than existing proposals, and solves a previously undetected problem in the old criterion offered by Agda. It has been implemented in Agda and is the first to be supported by a formal proof. Thus, it brings the benefits of dependent pattern matching to contexts where we cannot assume K, such as HoTT.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796816000174",
+  "paper_id": "484f88e3490a",
+  "discovered_at": "2026-12-07T01:41:12.525933+00:00",
+  "updated_at": "2026-12-07T01:41:12.525941+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

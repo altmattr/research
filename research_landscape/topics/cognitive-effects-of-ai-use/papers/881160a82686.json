@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W7241634511",
+  "openalex_id": "W7241634511",
+  "title": "Academic mentoring as a learned and institutionally shaped practice: perspectives of established STEM researchers in Mexico",
+  "authors": [
+    "Rosaura Hernández‐Montelongo",
+    "Humberto Gutiérrez-Pulido",
+    "María Teresa Romero-Gutiérrez",
+    "Omar Paredes",
+    "Abraham Gabriel Alvarado-Mendoza"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-30",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1987095",
+  "url": "https://doi.org/10.3389/feduc.2026.1987095",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1987095/pdf",
+  "abstract": "Introduction Academic mentoring plays a key role in training new generations of researchers, but less is known about how established researchers reconstruct their own formative experiences and translate them into current mentoring practices. This study examines the meanings, practices, and tensions associated with mentoring from the perspective of established STEM researchers at a university center in Mexico. Methods A qualitative study was conducted based on 21 semi-structured interviews with researchers recognized at Level III of Mexico's National System of Researchers (SNII), the highest level of recognition within the system. Interviews were conducted using a study-specific guide developed from the research objectives, conceptual framework, and literature on academic mentoring. Data were analyzed using reflexive thematic analysis, with a predominantly deductive orientation, semantic coding, and an experiential orientation grounded in a realist perspective. Results The findings were organized into four themes: learning to mentor from one's own academic trajectory; tailoring mentoring to foster autonomy; sustaining mentoring amid commitments to training and institutional pressures; and building institutional conditions to strengthen academic mentoring. The findings show that mentoring competence does not automatically follow from an established research career; rather, mentoring is a biographical, intergenerational, and adaptive practice shaped by institutional tensions. Discussion The main contribution is to shift attention from mentoring as a formal program or dyadic relationship toward its retrospective reconstruction by established researchers within a Mexican STEM ecosystem strongly shaped by research evaluation systems.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1987095",
+  "discovered_at": "2026-12-05T03:29:11.891578+00:00",
+  "updated_at": "2026-12-05T03:29:11.891581+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "881160a82686"
+}

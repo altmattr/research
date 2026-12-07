@@ -36,24 +36,27 @@ DEFAULT_SITE_CONFIG = {
         "user_agent": "research-landscape-generator/1.0",
     },
     "review": {
-        "agent": "research-paper-reviewer",
+        "agent": "review",
+        "profile": "",
         "max_papers_per_run": 10,
         "delay_seconds": 1,
         "prompt_version": "1",
         "max_text_chars": 15000,
         "timeout_seconds": 600,
-        "model": "opencode/deepseek-v4.1-flash-free",
+        "model": "",
         "abstract_screen": {
             "enabled": True,
-            "agent": "research-paper-screener",
+            "agent": "screen",
+            "profile": "",
             "model": "",
             "min_abstract_chars": 200,
             "max_abstract_chars": 5000,
         },
     },
     "narrative": {
-        "agent": "research-landscape-writer",
-        "model": "opencode/deepseek-v4.1-flash-free",
+        "agent": "summarise",
+        "profile": "",
+        "model": "",
         "max_papers": 30,
         "stale_days": 30,
     },
@@ -95,6 +98,45 @@ def load_yaml(path: Path, default: Any = None) -> Any:
         return default
     data = yaml.safe_load(text)
     return default if data is None else data
+
+
+def load_env_file(path: Optional[Path] = None) -> Dict[str, str]:
+    """Load simple KEY=VALUE pairs without overriding the real environment."""
+    env_path = path or PROJECT_ROOT / ".env"
+    if not env_path.exists():
+        return {}
+    loaded: Dict[str, str] = {}
+    for raw_line in env_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("export "):
+            line = line[7:].lstrip()
+        key, separator, value = line.partition("=")
+        key = key.strip()
+        value = value.strip()
+        if not separator or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", key):
+            continue
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in {"'", '"'}:
+            quote = value[0]
+            value = value[1:-1]
+            if quote == '"':
+                value = (
+                    value.replace("\\n", "\n")
+                    .replace("\\r", "\r")
+                    .replace("\\t", "\t")
+                    .replace('\\"', '"')
+                    .replace("\\\\", "\\")
+                )
+        else:
+            value = value.split(" #", 1)[0].strip()
+        loaded[key] = value
+        os.environ.setdefault(key, value)
+    return loaded
+
+
+ENV_FILE = PROJECT_ROOT / ".env"
+load_env_file(ENV_FILE)
 
 
 def load_json(path: Path, default: Any = None) -> Any:
@@ -172,9 +214,35 @@ def load_topic(topic_dir: Path) -> Dict[str, Any]:
     if "specific_guidance" not in data and "important_questions" in data:
         data["specific_guidance"] = data["important_questions"]
     data.setdefault("specific_guidance", [])
+    guidance_path = topic_dir / "guidance.md"
+    if guidance_path.exists():
+        guidance = guidance_path.read_text(encoding="utf-8", errors="replace").strip()
+        if guidance:
+            data["specific_guidance"] = guidance
     data.setdefault("display_fields", [])
-    data.setdefault("allow_abstract_review", False)
     return data
+
+
+def build_filters(topic: Dict[str, Any], global_cfg: Dict[str, Any]) -> List[Dict[str, str]]:
+    topic_name = str(topic.get("title") or topic.get("id"))
+    filters: List[Dict[str, str]] = []
+    for item in global_cfg.get("filters", []) or []:
+        filters.append(
+            {
+                "id": str(item.get("id")),
+                "question": substitute(str(item.get("question") or ""), topic=topic_name),
+                "instruction": str(item.get("instruction") or ""),
+            }
+        )
+    for item in topic.get("topic_filters", []) or []:
+        filters.append(
+            {
+                "id": str(item.get("id")),
+                "question": substitute(str(item.get("question") or ""), topic=topic_name),
+                "instruction": str(item.get("instruction") or ""),
+            }
+        )
+    return filters
 
 
 def get_topic_dir(topic_id: str) -> Path:
@@ -219,6 +287,332 @@ def stable_id(*parts: Any, length: int = 12) -> str:
     return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:length]
 
 
+PAPER_ID_LENGTH = 12
+HUMAN_REVIEW_PLACEHOLDER = (
+    "<!-- Freeform notes. This section is preserved when the auto review is regenerated, "
+    "and takes precedence in the narrative. -->"
+)
+
+
+def paper_id(value: Any) -> str:
+    if isinstance(value, dict):
+        existing = str(value.get("paper_id") or "").strip()
+        if existing:
+            return existing
+        key = str(value.get("key") or canonical_key(value))
+    else:
+        key = str(value or "")
+    return stable_id(key, length=PAPER_ID_LENGTH)
+
+
+def papers_dir(topic_dir: Path) -> Path:
+    return topic_dir / "papers"
+
+
+def paper_path(topic_dir: Path, value: Any) -> Path:
+    return papers_dir(topic_dir) / f"{paper_id(value)}.json"
+
+
+def review_path(topic_dir: Path, value: Any) -> Path:
+    return topic_dir / "reviews" / f"{paper_id(value)}.md"
+
+
+def screen_path(topic_dir: Path, value: Any) -> Path:
+    return topic_dir / "cache" / f"{paper_id(value)}.screen.json"
+
+
+def load_papers(topic_dir: Path) -> List[Dict[str, Any]]:
+    folder = papers_dir(topic_dir)
+    if not folder.exists():
+        return []
+    papers: List[Dict[str, Any]] = []
+    for path in sorted(folder.glob("*.json")):
+        data = load_json(path, None)
+        if not isinstance(data, dict):
+            continue
+        data.setdefault("paper_id", path.stem)
+        data.setdefault("key", "")
+        papers.append(data)
+    return papers
+
+
+def save_paper(topic_dir: Path, paper: Dict[str, Any]) -> Path:
+    paper["paper_id"] = paper_id(paper)
+    path = paper_path(topic_dir, paper)
+    atomic_write_json(path, paper)
+    return path
+
+
+def find_paper(papers: List[Dict[str, Any]], value: str) -> Optional[Dict[str, Any]]:
+    needle = str(value or "").strip()
+    if not needle:
+        return None
+    for paper in papers:
+        if needle in {str(paper.get("paper_id") or ""), str(paper.get("key") or "")}:
+            return paper
+    return None
+
+
+def load_queue(topic_dir: Path) -> List[Dict[str, Any]]:
+    data = load_json(topic_dir / "queue.json", [])
+    return data if isinstance(data, list) else []
+
+
+def save_queue(topic_dir: Path, queue: List[Dict[str, Any]]) -> None:
+    atomic_write_json(topic_dir / "queue.json", queue)
+
+
+def queue_entry(queue: List[Dict[str, Any]], value: Any) -> Optional[Dict[str, Any]]:
+    pid = paper_id(value)
+    return next((item for item in queue if item.get("paper_id") == pid), None)
+
+
+def enqueue(
+    queue: List[Dict[str, Any]],
+    value: Any,
+    *,
+    action: str = "review",
+    reason: str = "new",
+    error: str = "",
+) -> Dict[str, Any]:
+    pid = paper_id(value)
+    entry = queue_entry(queue, value)
+    if entry is None:
+        entry = {
+            "paper_id": pid,
+            "action": action,
+            "reason": reason,
+            "attempts": 0,
+            "last_error": "",
+            "added_at": now_iso(),
+        }
+        queue.append(entry)
+    entry["action"] = action
+    entry["reason"] = reason
+    entry["last_error"] = error
+    entry["updated_at"] = now_iso()
+    return entry
+
+
+def dequeue(queue: List[Dict[str, Any]], value: Any) -> bool:
+    pid = paper_id(value)
+    before = len(queue)
+    queue[:] = [item for item in queue if item.get("paper_id") != pid]
+    return len(queue) != before
+
+
+def strip_human_placeholder(text: str) -> str:
+    return re.sub(r"(?s)<!--.*?-->", "", text or "").strip()
+
+
+FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n?(.*)\Z", re.S)
+AUTO_REVIEW_RE = re.compile(r"(?m)^#\s+Auto Review\s*$")
+HUMAN_REVIEW_RE = re.compile(r"(?m)^#\s+Human Review\s*$")
+
+
+def parse_review_document(text: str) -> Dict[str, Any]:
+    meta: Dict[str, Any] = {}
+    body = text or ""
+    match = FRONT_MATTER_RE.match(body)
+    if match:
+        try:
+            parsed = yaml.safe_load(match.group(1))
+            if isinstance(parsed, dict):
+                meta = parsed
+        except Exception:
+            meta = {}
+        body = match.group(2)
+    auto_match = AUTO_REVIEW_RE.search(body)
+    human_match = HUMAN_REVIEW_RE.search(body)
+    auto = ""
+    human = ""
+    if auto_match:
+        end = human_match.start() if human_match and human_match.start() > auto_match.end() else len(body)
+        auto = body[auto_match.end() : end].strip()
+    if human_match:
+        human = body[human_match.end() :].strip()
+    return {
+        "meta": meta,
+        "auto": auto,
+        "human": human,
+        "human_text": strip_human_placeholder(human),
+    }
+
+
+def _markdown_section(text: str, heading: str, next_heading: Optional[str]) -> str:
+    end = rf"(?=^##[ \t]+{re.escape(next_heading)}[ \t]*$|\Z)" if next_heading else r"\Z"
+    match = re.search(
+        rf"(?ms)^##[ \t]+{re.escape(heading)}[ \t]*$\n?(.*?){end}",
+        text or "",
+    )
+    return match.group(1).strip() if match else ""
+
+
+def parse_auto_review(text: str) -> Dict[str, Any]:
+    summary = _markdown_section(text, "Summary", "Filters")
+    if summary == "(none)":
+        summary = ""
+    filter_text = _markdown_section(text, "Filters", "Extracted fields")
+    field_text = _markdown_section(text, "Extracted fields", None)
+
+    filters: List[Dict[str, str]] = []
+    current: Optional[Dict[str, str]] = None
+    for raw in filter_text.splitlines():
+        line = raw.rstrip()
+        match = re.match(r"^-\s+\*\*(YES|NO|UNCERTAIN)\*\*\s*(?:\[([^\]]+)\]\s*)?(.*)$", line, re.I)
+        if match:
+            current = {
+                "id": (match.group(2) or "").strip(),
+                "question": match.group(3).strip(),
+                "answer": match.group(1).lower(),
+                "rationale": "",
+            }
+            filters.append(current)
+        elif current is not None and line.startswith("  "):
+            piece = line.strip()
+            if piece:
+                current["rationale"] = (current["rationale"] + "\n" + piece).strip()
+
+    fields: Dict[str, str] = {}
+    current_field: Optional[str] = None
+    for raw in field_text.splitlines():
+        line = raw.rstrip()
+        match = re.match(r"^-\s+\*\*(.+?):\*\*\s*(.*)$", line)
+        if match:
+            current_field = match.group(1).strip()
+            fields[current_field] = match.group(2).strip()
+        elif current_field is not None and line.strip():
+            fields[current_field] = (fields[current_field] + "\n" + line.strip()).strip()
+
+    return {"summary": summary, "filters": filters, "fields": fields}
+
+
+def load_review_record(topic_dir: Path, value: Any) -> Optional[Dict[str, Any]]:
+    path = review_path(topic_dir, value)
+    if not path.exists():
+        return None
+    doc = parse_review_document(path.read_text(encoding="utf-8", errors="replace"))
+    meta = dict(doc["meta"])
+    if not meta:
+        return None
+    parsed = parse_auto_review(doc["auto"])
+    if parsed["summary"]:
+        meta["summary"] = parsed["summary"]
+    if parsed["filters"]:
+        meta["filters"] = parsed["filters"]
+    if parsed["fields"]:
+        meta["fields"] = parsed["fields"]
+    meta.setdefault("summary", "")
+    meta.setdefault("filters", [])
+    meta.setdefault("fields", {})
+    meta["failed_filters"] = [item.get("id") for item in meta["filters"] if item.get("answer") == "no"]
+    meta["uncertain_filters"] = [item.get("id") for item in meta["filters"] if item.get("answer") == "uncertain"]
+    meta["human"] = doc["human_text"]
+    meta["human_raw"] = doc["human"]
+    meta["auto"] = doc["auto"]
+    meta["review_file"] = path.relative_to(topic_dir).as_posix()
+    return meta
+
+
+def render_auto_review(paper: Dict[str, Any], review: Dict[str, Any]) -> str:
+    lines = [
+        f"**{paper.get('title') or paper.get('key') or 'Untitled'}**",
+        "",
+        f"- **Decision:** {review.get('decision', '')}",
+        f"- **Stage:** {review.get('stage') or 'full_text'}",
+        f"- **Confidence:** {review.get('confidence', '')}",
+        f"- **Model:** {review.get('model') or 'unknown'}",
+    ]
+    if review.get("agent_profile"):
+        lines.append(f"- **Agent profile:** {review['agent_profile']}")
+    lines += [
+        f"- **Year:** {paper.get('year', '')}",
+        f"- **Venue:** {paper.get('venue', '')}",
+        f"- **DOI:** {paper.get('doi', '')}",
+        f"- **URL:** {paper.get('url', '')}",
+        f"- **Reviewed:** {review.get('reviewed_at', '')}",
+        "",
+        "## Summary",
+        "",
+        str(review.get("summary") or "(none)"),
+        "",
+        "## Filters",
+        "",
+    ]
+    for item in review.get("filters", []) or []:
+        filter_id = f"[{item.get('id')}] " if item.get("id") else ""
+        lines.append(f"- **{str(item.get('answer', '')).upper()}** {filter_id}{item.get('question', '')}")
+        if item.get("rationale"):
+            lines.extend(f"  {line}" for line in str(item["rationale"]).splitlines())
+    lines += ["", "## Extracted fields", ""]
+    for key, value in (review.get("fields") or {}).items():
+        lines.append(f"- **{key}:** {value}")
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def write_review_record(
+    topic_dir: Path,
+    paper: Dict[str, Any],
+    review: Dict[str, Any],
+    *,
+    model: str = "",
+    human_override: Optional[str] = None,
+) -> Path:
+    path = review_path(topic_dir, paper)
+    previous = parse_review_document(path.read_text(encoding="utf-8", errors="replace")) if path.exists() else {}
+    if human_override is not None:
+        human = human_override
+    else:
+        human = str(previous.get("human") or "")
+    if not human.strip():
+        human = HUMAN_REVIEW_PLACEHOLDER
+
+    content = dict(review)
+    content["model"] = str(content.get("model") or model or "unknown")
+    content["reviewed_at"] = content.get("reviewed_at") or now_iso()
+    content.setdefault("stage", "full_text")
+    content.setdefault("summary", "")
+    content.setdefault("filters", [])
+    content.setdefault("fields", {})
+    stored: Dict[str, Any] = {
+        "schema_version": 2,
+        "paper_id": paper_id(paper),
+        "paper_key": str(paper.get("key") or ""),
+        "title": str(paper.get("title") or ""),
+        "year": paper.get("year"),
+        "venue": paper.get("venue"),
+        "doi": paper.get("doi"),
+        "url": paper.get("url"),
+        "decision": content.get("decision", ""),
+        "stage": content.get("stage"),
+        "confidence": content.get("confidence", ""),
+        "model_decision": content.get("model_decision", ""),
+        "model": content["model"],
+        "reviewed_at": content["reviewed_at"],
+    }
+    front_matter = yaml.safe_dump(stored, allow_unicode=True, sort_keys=False).strip()
+    text = (
+        "---\n"
+        f"{front_matter}\n"
+        "---\n\n"
+        "# Auto Review\n\n"
+        f"{render_auto_review(paper, content)}"
+        "\n# Human Review\n\n"
+        f"{human.strip()}\n"
+    )
+    atomic_write_text(path, text)
+    return path
+
+
+def load_screen_cache(topic_dir: Path, value: Any) -> Dict[str, Any]:
+    data = load_json(screen_path(topic_dir, value), {})
+    return data if isinstance(data, dict) else {}
+
+
+def save_screen_cache(topic_dir: Path, value: Any, screen: Dict[str, Any]) -> None:
+    atomic_write_json(screen_path(topic_dir, value), screen)
+
+
 def substitute(text: str, **values: Any) -> str:
     def repl(match: re.Match[str]) -> str:
         return str(values.get(match.group(1), match.group(0)))
@@ -243,10 +637,18 @@ def render_markdown(text: str) -> str:
     except Exception:
         import html
 
-        paragraphs = []
+        blocks = []
         for block in re.split(r"\n\s*\n", text.strip()):
-            paragraphs.append(f"<p>{html.escape(block).replace(chr(10), '<br>')}</p>")
-        return "\n".join(paragraphs)
+            lines = [line for line in block.splitlines() if line.strip()]
+            if lines and all(re.match(r"^\s*[-*+]\s+", line) for line in lines):
+                items = [re.sub(r"^\s*[-*+]\s+", "", line) for line in lines]
+                blocks.append("<ul>\n" + "\n".join(f"<li>{html.escape(item)}</li>" for item in items) + "\n</ul>")
+            elif lines and all(re.match(r"^\s*\d+[.)]\s+", line) for line in lines):
+                items = [re.sub(r"^\s*\d+[.)]\s+", "", line) for line in lines]
+                blocks.append("<ol>\n" + "\n".join(f"<li>{html.escape(item)}</li>" for item in items) + "\n</ol>")
+            else:
+                blocks.append(f"<p>{html.escape(block).replace(chr(10), '<br>')}</p>")
+        return "\n".join(blocks)
 
 
 def strip_code_fences(text: str) -> str:

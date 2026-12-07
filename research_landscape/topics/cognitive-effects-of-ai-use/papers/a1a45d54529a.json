@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W7242233757",
+  "openalex_id": "W7242233757",
+  "title": "Application of Walberg's theory of productivity to examine the causes of Ghanaian high school students’ poor core mathematics performance",
+  "authors": [
+    "Ebenezer Kwesi Lotey",
+    "Yarhands Dissou Arthur",
+    "Ebenezer Owusu",
+    "Isaac Davor",
+    "Benedicta Ofosua"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2000350",
+  "url": "https://doi.org/10.3389/feduc.2026.2000350",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2000350/pdf",
+  "abstract": "Applying Walberg's Theory of Productivity as a conceptual lens, this research examines the essential factors influencing learners’ poor mathematics performance among senior high school (SHS) students in Ashanti Mampong Municipal, Ghana. The investigation employed a qualitative approach with a case study design, gathering data from mathematics 10 facilitators and 30 learners from diverse academic programs across five secondary schools. A purposive sampling method was adopted to sample both learners and facilitators. Deductive thematic analysis was employed, and the findings from the interview transcripts revealed four broad categories that influence mathematics underachievement: student aptitude attributes, instructional factors, social-psychological environment, and cultural variables. Within aptitude, learners’ mathematics anxiety, poor study strategies, weak foundations from basic school, low prior achievement, and negative students’ attitudes emerged as dominant themes. Instructional factors such as inadequate teaching methods, insufficient instructional time, and limited facilitator competence significantly influence performance. Social-psychological factors, reflected in overcrowded classrooms, a negative peer culture, weak parental support, and inadequate learning resources, also hinder performance. Cultural factors, particularly gender stereotypes, reinforced low confidence among specific student groups. It is recommended that learner-centered teaching, provision of resources, smaller class sizes, continuous facilitator training, and improved student study habits be implemented to enhance student performance.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2000350",
+  "discovered_at": "2026-12-05T03:29:11.891402+00:00",
+  "updated_at": "2026-12-05T03:29:11.891405+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "a1a45d54529a"
+}

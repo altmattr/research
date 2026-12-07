@@ -1,0 +1,6 @@
+- Separate all analysis into two streams.  One for general tools and one for those designed for teaching.  Make a point of the differences.
+- Does using generative AI improve or harm students' critical thinking and higher-order thinking?
+- Which patterns of AI use are associated with cognitive gain, and which with over-reliance?
+- Do AI literacy, feedback literacy, and reflective thinking mediate or moderate the relationship?
+- Are the reported effects causal, or are they mostly cross-sectional associations?
+- What evidence exists for long-term cognitive effects rather than short-term performance gains?

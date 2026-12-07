@@ -25,7 +25,7 @@ preview: build
 	$(PYTHON) $(SCRIPTS)/serve.py --host 127.0.0.1 --port 8000
 
 todo:
-	$(PYTHON) $(SCRIPTS)/todo.py render
+	$(PYTHON) $(SCRIPTS)/build.py
 
 test:
 	$(PYTHON) -m unittest discover -s tests -v

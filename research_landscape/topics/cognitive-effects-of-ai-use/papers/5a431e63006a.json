@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7241594581",
+  "openalex_id": "W7241594581",
+  "title": "Digital game-based learning in primary mathematics: associations between implementation conditions and mathematical competencies",
+  "authors": [
+    "Pilar Ester Mariñoso",
+    "Presentación Ángeles Caballero-García"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-30",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2029330",
+  "url": "https://doi.org/10.3389/feduc.2026.2029330",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2029330/pdf",
+  "abstract": "Digital Game-Based Learning (DGBL) has shown potential for improving mathematics learning; however, less is known about how different implementation conditions are associated with student outcomes. This study examined the associations between DGBL implementation conditions and mathematical development among 253 fourth-grade students from five bilingual international schools within one institution. Implementation conditions were established at the school level, with each school implementing one condition. A longitudinal, non-randomised pretest–posttest design was used. The same DGBL platform was implemented under three conditions: curricular integration with teacher guidance, teacher-guided extracurricular use and autonomous home use. Competencies were assessed using the BADyG E2 battery. Regression and pretest-posttest change analyses examined differences across implementation conditions. Students in the curricular integration condition obtained the highest scores in numerical and spatial reasoning, problem-solving, and calculation, followed by those in the after-school and home-based conditions. After adjustment for baseline performance, implementation conditions remained significantly associated with all outcomes, with the strongest and most consistent differences observed between the in-class and home-based conditions. Given the non-randomised design, the structural association between implementation condition and school membership, and the absence of a non-DGBL control group, findings should be interpreted as associations rather than causal effects. Overall, mathematical outcomes were more closely associated with implementation conditions than with accumulated platform use, suggesting that implementation quality may be more important than usage quantity when integrating DGBL into mathematics education. The findings are consistent with the possibility that curriculum alignment, teacher guidance, and structured implementation may play a relevant role in shaping the educational value of DGBL environments.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2029330",
+  "discovered_at": "2026-12-05T03:29:11.891549+00:00",
+  "updated_at": "2026-12-05T03:29:11.891551+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "5a431e63006a"
+}

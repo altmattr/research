@@ -14,7 +14,9 @@ from common import (
     ensure_dir,
     iter_topic_dirs,
     load_global_config,
-    load_json,
+    load_papers,
+    load_queue,
+    load_review_record,
     load_site_config,
     load_topic,
     load_yaml,
@@ -33,11 +35,6 @@ except Exception as exc:  # pragma: no cover - environment guard
     raise SystemExit("Jinja2 is required. Install with: pip install jinja2") from exc
 
 
-def load_queue(topic_dir: Path) -> List[Dict[str, Any]]:
-    data = load_json(topic_dir / "queue.json", [])
-    return data if isinstance(data, list) else []
-
-
 def pretty_time(value: str) -> str:
     if not value:
         return ""
@@ -50,6 +47,38 @@ def pretty_time(value: str) -> str:
 
 def field_labels(global_cfg: Dict[str, Any]) -> Dict[str, str]:
     return {str(item.get("id")): str(item.get("label") or item.get("id")) for item in global_cfg.get("fields", []) or []}
+
+
+def humanize_filter_id(value: str) -> str:
+    words = str(value or "").replace("_", " ").split()
+    labels = []
+    for index, word in enumerate(words):
+        if word.lower() in {"ai", "doi"}:
+            labels.append(word.upper())
+        elif index == 0:
+            labels.append(word.capitalize())
+        else:
+            labels.append(word.lower())
+    return " ".join(labels)
+
+
+def review_filter_labels(global_cfg: Dict[str, Any], topic: Dict[str, Any]) -> Dict[str, str]:
+    labels: Dict[str, str] = {}
+    filters = list(global_cfg.get("filters", []) or [])
+    filters.extend(topic.get("filters", []) or [])
+    filters.extend(topic.get("topic_filters", []) or [])
+    for item in filters:
+        filter_id = str(item.get("id") or "")
+        if filter_id:
+            labels[filter_id] = str(item.get("label") or humanize_filter_id(filter_id))
+    return labels
+
+
+def project_review_path(topic_id: str, review: Dict[str, Any]) -> str:
+    value = str(review.get("review_file") or "").strip()
+    if not value:
+        return ""
+    return f"topics/{topic_id}/{value}"
 
 
 def valid_pdf(path: Path) -> bool:
@@ -168,12 +197,24 @@ def paper_cells(paper: Dict[str, Any], display_fields: List[str], labels: Dict[s
     return cells
 
 
-def rejected_row(paper: Dict[str, Any], pdf_url: str = "") -> Dict[str, Any]:
+def rejected_row(
+    paper: Dict[str, Any],
+    pdf_url: str = "",
+    filter_labels: Optional[Dict[str, str]] = None,
+    review_file: str = "",
+) -> Dict[str, Any]:
     review = paper.get("review") or {}
+    labels = filter_labels or {}
     failed = []
     for item in review.get("filters", []) or []:
         if item.get("answer") == "no":
-            failed.append(item)
+            entry = dict(item)
+            filter_id = str(item.get("id") or "")
+            entry["label"] = labels.get(filter_id) or humanize_filter_id(filter_id)
+            failed.append(entry)
+    failed_summary = ""
+    if failed:
+        failed_summary = f"{len(failed)} failed: " + ", ".join(str(item["label"]) for item in failed)
     stage = review.get("stage") or paper.get("review_stage") or "full_text"
     return {
         "title": paper.get("title") or paper.get("key") or "Untitled",
@@ -183,49 +224,113 @@ def rejected_row(paper: Dict[str, Any], pdf_url: str = "") -> Dict[str, Any]:
         "stage": "Abstract" if stage == "abstract" else "Full text",
         "pdf_url": pdf_url,
         "failed": failed,
+        "failed_summary": failed_summary,
         "summary": review.get("summary") or "",
+        "review_file": review_file,
         "reviewed_at": pretty_time(review.get("reviewed_at") or paper.get("updated_at") or ""),
     }
+
+
+def inventory_date(paper: Dict[str, Any]) -> tuple[str, str]:
+    published = str(paper.get("published_date") or "").strip()
+    if published:
+        return published, published
+    year = str(paper.get("year") or "").strip()
+    if year:
+        return year, f"{year}-01-01"
+    return "not reported", ""
+
+
+def inventory_status(
+    paper: Dict[str, Any],
+    review: Optional[Dict[str, Any]],
+    queue_item: Optional[Dict[str, Any]],
+) -> tuple[str, str]:
+    if review:
+        decision = str(review.get("decision") or "")
+        stage = str(review.get("stage") or paper.get("review_stage") or "full_text")
+        if decision == "desk_rejected":
+            label = "Desk rejected (abstract)" if stage == "abstract" else "Desk rejected (full text)"
+            return label, "rejected"
+        if decision == "accepted_for_human_review":
+            return "Accepted", "accepted"
+        label = decision.replace("_", " ").strip().capitalize() or "Reviewed"
+        return label, "reviewed"
+
+    if queue_item:
+        reason = str(queue_item.get("reason") or "")
+        action = str(queue_item.get("action") or "")
+        if reason == "needs_source" or action == "fetch_source":
+            return "Needs source", "needs-source"
+        if reason == "error":
+            return "Error", "error"
+        if action == "review":
+            return "Awaiting review", "pending"
+        label = reason.replace("_", " ").strip().capitalize() or "Queued"
+        return label, "pending"
+
+    return "Discovered", "discovered"
+
+
+def inventory_row(
+    paper: Dict[str, Any],
+    review: Optional[Dict[str, Any]],
+    queue_item: Optional[Dict[str, Any]],
+) -> Dict[str, str]:
+    date_text, sort_date = inventory_date(paper)
+    status, status_class = inventory_status(paper, review, queue_item)
+    title = str(paper.get("title") or paper.get("key") or "Untitled")
+    url = str(paper.get("url") or "")
+    if not url and paper.get("doi"):
+        url = f"https://doi.org/{paper.get('doi')}"
+    return {
+        "date": date_text,
+        "sort_date": sort_date,
+        "title": title,
+        "url": url,
+        "venue": str(paper.get("venue") or ""),
+        "status": status,
+        "status_class": status_class,
+    }
+
+
+def sort_inventory_rows(rows: List[Dict[str, str]]) -> List[Dict[str, str]]:
+    return sorted(
+        rows,
+        key=lambda row: (row.get("sort_date", ""), row.get("title", "").lower()),
+        reverse=True,
+    )
 
 
 def build_topic(topic_dir: Path, site_cfg: Dict[str, Any], global_cfg: Dict[str, Any], env: Environment, output_dir: Path) -> Dict[str, Any]:
     topic = load_topic(topic_dir)
     topic_id = str(topic["id"])
+    papers = load_papers(topic_dir)
     queue = load_queue(topic_dir)
     annotations = _annotations(topic_dir)
-    labels = field_labels(global_cfg)
-    display_fields = [field for field in (topic.get("display_fields") or []) if field != "title"]
-    display_fields.insert(0, "title")
-    if not display_fields:
-        display_fields = ["title", "year", "venue", "authors", "study_type", "key_findings", "doi", "url"]
     guidance_context = specific_guidance_context(topic, annotations)
 
-    accepted = [paper for paper in queue if paper.get("status") == "accepted_for_human_review"]
-    accepted.sort(key=lambda paper: (str(paper.get("year") or ""), str(paper.get("title") or "")), reverse=True)
-    rejected = [paper for paper in queue if paper.get("status") == "desk_rejected"]
-    rejected.sort(key=lambda paper: str((paper.get("review") or {}).get("reviewed_at") or ""), reverse=True)
-    needs_source = [paper for paper in queue if paper.get("status") == "needs_source"]
-    errors = [paper for paper in queue if paper.get("status") == "error"]
+    accepted: List[tuple[Dict[str, Any], Dict[str, Any]]] = []
+    rejected: List[tuple[Dict[str, Any], Dict[str, Any]]] = []
+    accepted_table_rows: List[Dict[str, str]] = []
+    rejected_table_rows: List[Dict[str, str]] = []
+    queue_by_paper = {str(item.get("paper_id") or ""): item for item in queue}
+    for paper in papers:
+        review = load_review_record(topic_dir, paper)
+        queue_item = queue_by_paper.get(str(paper.get("paper_id") or ""))
+        row = inventory_row(paper, review, queue_item)
+        if review and review.get("decision") == "desk_rejected":
+            rejected.append((paper, review))
+            rejected_table_rows.append(row)
+        else:
+            accepted_table_rows.append(row)
+            if review and review.get("decision") == "accepted_for_human_review":
+                accepted.append((paper, review))
 
-    rows = []
-    for paper in accepted:
-        review = paper.get("review") or {}
-        authors = paper.get("authors") or []
-        if isinstance(authors, list):
-            authors = "; ".join(str(author) for author in authors)
-        meta_parts = [str(paper.get("year") or ""), str(paper.get("venue") or ""), str(authors or "")]
-        local_pdf = publish_pdf(topic_id, topic_dir, paper, output_dir)
-        rows.append(
-            {
-                "paper": paper,
-                "cells": paper_cells(paper, display_fields, labels, review.get("fields") or {}),
-                "meta": " · ".join(part for part in meta_parts if part),
-                "summary": review.get("summary") or "",
-                "filters": review.get("filters") or [],
-                "review_file": paper.get("review_file") or "",
-                "pdf_url": f"../{local_pdf}" if local_pdf else str(paper.get("pdf_url") or ""),
-            }
-        )
+    accepted_table_rows = sort_inventory_rows(accepted_table_rows)
+    rejected_table_rows = sort_inventory_rows(rejected_table_rows)
+    needs_source = [entry for entry in queue if entry.get("reason") == "needs_source" or entry.get("action") == "fetch_source"]
+    errors = [entry for entry in queue if entry.get("reason") == "error"]
 
     narrative = {
         "history": narrative_section(topic_dir, topic, annotations, "history", "history.md"),
@@ -233,26 +338,23 @@ def build_topic(topic_dir: Path, site_cfg: Dict[str, Any], global_cfg: Dict[str,
         "current_questions": narrative_section(topic_dir, topic, annotations, "current_questions", "current-questions.md"),
     }
 
-    rejected_rows = []
-    for paper in rejected:
-        local_pdf = publish_pdf(topic_id, topic_dir, paper, output_dir)
-        pdf_url = f"../{local_pdf}" if local_pdf else str(paper.get("pdf_url") or "")
-        rejected_rows.append(rejected_row(paper, pdf_url))
-
-    timestamps = [str(paper.get("updated_at") or paper.get("discovered_at") or "") for paper in queue]
+    timestamps = [str(paper.get("updated_at") or paper.get("discovered_at") or "") for paper in papers]
+    timestamps.extend(str(review.get("reviewed_at") or "") for _, review in accepted + rejected)
+    timestamps.extend(str(entry.get("updated_at") or entry.get("added_at") or "") for entry in queue)
     last_updated = max([value for value in timestamps if value] or [""])
     context = {
         "topic": topic,
         "narrative": narrative,
         **guidance_context,
-        "accepted_rows": rows,
-        "rejected_rows": rejected_rows,
+        "accepted_table_rows": accepted_table_rows,
+        "rejected_table_rows": rejected_table_rows,
         "counts": {
             "accepted": len(accepted),
             "rejected": len(rejected),
             "needs_source": len(needs_source),
             "errors": len(errors),
-            "total": len(queue),
+            "pending": len(queue),
+            "total": len(papers),
         },
         "last_updated": pretty_time(last_updated),
         "site": site_cfg["site"],
@@ -279,7 +381,7 @@ def task_lookups() -> tuple[Dict[str, Dict[str, Any]], Dict[str, Dict[str, Any]]
         topic = load_topic(topic_dir)
         topic_id = str(topic.get("id") or topic_dir.name)
         topics[topic_id] = topic
-        for paper in load_queue(topic_dir):
+        for paper in load_papers(topic_dir):
             key = str(paper.get("key") or "")
             if key:
                 papers[key] = {
@@ -364,17 +466,17 @@ def build_site() -> Path:
         topics.append(build_topic(topic_dir, site_cfg, global_cfg, env, output_dir))
     topics.sort(key=lambda item: str(item["title"]).lower())
 
-    todo_src = PROJECT_ROOT / "TODO.md"
-    if todo_src.exists():
-        shutil.copy2(todo_src, output_dir / "TODO.md")
     build_todo_page(output_dir, env, site_cfg)
 
     static_src = PROJECT_ROOT / "static"
     static_dst = output_dir / "assets"
     ensure_dir(static_dst)
-    for path in static_src.glob("*"):
+    for path in static_src.rglob("*"):
         if path.is_file():
-            shutil.copy2(path, static_dst / path.name)
+            relative = path.relative_to(static_src)
+            destination = static_dst / relative
+            ensure_dir(destination.parent)
+            shutil.copy2(path, destination)
 
     index_html = env.get_template("index.html").render(
         site=site_cfg["site"],

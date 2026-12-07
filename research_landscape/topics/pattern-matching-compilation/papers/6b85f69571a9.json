@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W2753707546",
+  "openalex_id": "W2753707546",
+  "title": "A metaprogramming framework for formal verification",
+  "authors": [
+    "Gabriel Ebner",
+    "Sebastian Ullrich",
+    "Jared Roesch",
+    "Jeremy D. Avigad",
+    "Leonardo de Moura"
+  ],
+  "year": 2017,
+  "published_date": "2017-08-29",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3110278",
+  "url": "https://doi.org/10.1145/3110278",
+  "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3110278&type=pdf",
+  "abstract": "We describe the metaprogramming framework currently used in Lean, an interactive theorem prover based on dependent type theory. This framework extends Lean's object language with an API to some of Lean's internal structures and procedures, and provides ways of reflecting object-level expressions into the metalanguage. We provide evidence to show that our implementation is performant, and that it provides a convenient and flexible way of writing not only small-scale interactive tactics, but also more substantial kinds of automation.",
+  "is_oa": true,
+  "key": "doi:10.1145/3110278",
+  "paper_id": "6b85f69571a9",
+  "discovered_at": "2026-12-07T01:41:12.525673+00:00",
+  "updated_at": "2026-12-07T01:41:12.525681+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

@@ -20,7 +20,6 @@ providers:
 
 year_from: 2020
 year_to: null
-allow_abstract_review: false
 
 preferred_venues:
   - Computers & Education
@@ -40,14 +39,6 @@ preferred_venues:
   - Frontiers in Education
   - IEEE EDUCON
 
-specific_guidance:
-  - Separate all analysis into two streams.  One for general tools and one for those designed for teaching.  Make a point of the differences.
-  - Does using generative AI improve or harm students' critical thinking and higher-order thinking?
-  - Which patterns of AI use are associated with cognitive gain, and which with over-reliance?
-  - Do AI literacy, feedback literacy, and reflective thinking mediate or moderate the relationship?
-  - Are the reported effects causal, or are they mostly cross-sectional associations?
-  - What evidence exists for long-term cognitive effects rather than short-term performance gains?
-
 subquestions:
   - What cognitive outcomes are measured, and how are they operationalised?
   - Which student populations and educational settings are represented?
@@ -57,6 +48,12 @@ subquestions:
   - What gaps remain in the evidence base?
 
 topic_filters:
+  - id: sufficient_data
+    question: Is there more than 100 students or data points, or an equivalent evidence base for a review?
+    instruction: For reviews and meta-analyses, judge the underlying evidence base.
+  - id: data_available
+    question: Is the data available or clearly stated as available?
+    instruction: Accept a clear statement of availability even if the data are not open.
   - id: cognitive_outcome
     question: Does the paper report a cognitive, learning, or higher-order thinking outcome linked to AI use?
     instruction: Reject papers that only report satisfaction, attitudes, or tool adoption without a cognitive or learning outcome.

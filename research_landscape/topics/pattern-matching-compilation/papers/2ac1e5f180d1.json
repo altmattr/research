@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2089753875",
+  "openalex_id": "W2089753875",
+  "title": "Which model of programming for LISP: sequential, functional or mixed?",
+  "authors": [
+    "C. K. Yuen"
+  ],
+  "year": 1991,
+  "published_date": "1991-10-01",
+  "venue": "ACM SIGPLAN Notices",
+  "doi": "10.1145/122616.122626",
+  "url": "https://doi.org/10.1145/122616.122626",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/122616.122626",
+  "abstract": "This article reviews models of programming applicable to Lisp, and argues that both the sequential model and the functional model have developed in directions of excessive complexity. For future developments, a mixed model based on old-style Lisp, but augmented with new parallel constructs, can provide a simpler tool for handling practical programming tasks.",
+  "is_oa": true,
+  "key": "doi:10.1145/122616.122626",
+  "paper_id": "2ac1e5f180d1",
+  "discovered_at": "2026-12-07T01:41:12.533276+00:00",
+  "updated_at": "2026-12-07T01:41:12.533283+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

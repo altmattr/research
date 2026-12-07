@@ -28,21 +28,21 @@ discovery:
     rows: 50
 
 review:
-  agent: research-paper-reviewer
+  agent: review
+  profile: default
   max_papers_per_run: 10
   delay_seconds: 1
   prompt_version: "1"
   max_text_chars: 15000
   timeout_seconds: 600
-  model: opencode/deepseek-v4.1-flash-free
   abstract_screen:
     enabled: true
-    agent: research-paper-screener
+    agent: screen
     min_abstract_chars: 200
     max_abstract_chars: 5000
 
 narrative:
-  agent: research-landscape-writer
-  model: opencode/deepseek-v4.1-flash-free
+  agent: summarise
+  profile: default
   max_papers: 30
   stale_days: 30

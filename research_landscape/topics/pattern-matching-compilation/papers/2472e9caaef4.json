@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W3011921014",
+  "openalex_id": "W3011921014",
+  "title": "Lower your guards: a compositional pattern-match coverage checker",
+  "authors": [
+    "Sebastian Graf",
+    "Simon Jones",
+    "Ryan G. Scott"
+  ],
+  "year": 2020,
+  "published_date": "2020-08-02",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3408989",
+  "url": "https://doi.org/10.1145/3408989",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3408989",
+  "abstract": "A compiler should warn if a function defined by pattern matching does not cover its inputs—that is, if there are missing or redundant patterns. Generating such warnings accurately is difficult for modern languages due to the myriad of language features that interact with pattern matching. This is especially true in Haskell, a language with a complicated pattern language that is made even more complex by extensions offered by the Glasgow Haskell Compiler (GHC). Although GHC has spent a significant amount of effort towards improving its pattern-match coverage warnings, there are still several cases where it reports inaccurate warnings. We introduce a coverage checking algorithm called Lower Your Guards, which boils down the complexities of pattern matching into guard trees. While the source language may have many exotic forms of patterns, guard trees only have three different constructs, which vastly simplifies the coverage checking process. Our algorithm is modular, allowing for new forms of source-language patterns to be handled with little changes to the overall structure of the algorithm. We have implemented the algorithm in GHC and demonstrate places where it performs better than GHC’s current coverage checker, both in accuracy and performance.",
+  "is_oa": true,
+  "key": "doi:10.1145/3408989",
+  "paper_id": "2472e9caaef4",
+  "discovered_at": "2026-12-07T01:41:12.524876+00:00",
+  "updated_at": "2026-12-07T01:41:12.524883+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

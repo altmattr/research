@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7242308979",
+  "openalex_id": "W7242308979",
+  "title": "Analysis of nomophobia and smartphone use among undergraduate informatics and computer science students across four higher education sites in Mexico",
+  "authors": [
+    "Ramón Ventura Roque-Hernández",
+    "Rolando Salazar-Hernández",
+    "Adán López-Mendoza",
+    "Jorge-Arturo Hernandez-Almazan",
+    "Gerardo Haces-Atondo",
+    "Ignacio Salas-Guzmán"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1953960",
+  "url": "https://doi.org/10.3389/feduc.2026.1953960",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1953960/pdf",
+  "abstract": "Introduction This study characterized self-reported NMP-Q scores and smartphone-use patterns among undergraduate informatics and computer science students at four higher education sites in Mexico. It compared these measures across sites and examined their association.. Methods A quantitative, nonexperimental, comparative-relational study was conducted with 508 students. Participants completed a smartphone-use questionnaire and the Nomophobia Questionnaire (NMP-Q). Analyses included descriptive statistics, Kruskal–Wallis tests, chi-square tests, and Spearman correlations. Bonferroni adjustment was applied. Results Mean self-reported daily smartphone use was 6.95 hours, and the mean NMP-Q score was 71.54. By NMP-Q score category, 3.9% of participants scored in the no-symptoms category, 27.7% in the mild category, 55.0% in the moderate category, and 13.4% in the severe category. The distribution of NMP-Q categories differed across study sites; scores were descriptively highest in Nuevo Laredo and lowest in Zacatecas. After Bonferroni adjustment, modest positive associations remained between NMP-Q scores and auto-reported daily smartphone-use hours, social-media-use hours, fear and dependency. Discussion These findings describe self-reported NMP-Q score categories and smartphone-use patterns in this sample; they do not establish clinical diagnoses or clinical need. They may inform future research and evaluation of voluntary, nonclinical digital well-being initiatives, but the present study did not evaluate intervention effectiveness.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1953960",
+  "discovered_at": "2026-12-05T03:29:11.891464+00:00",
+  "updated_at": "2026-12-05T03:29:11.891467+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "4bb9c5963adf"
+}

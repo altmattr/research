@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2031647786",
+  "openalex_id": "W2031647786",
+  "title": "Regular expression patterns",
+  "authors": [
+    "Niklas Broberg",
+    "Andreas Farre",
+    "Josef David Svenningsson"
+  ],
+  "year": 2004,
+  "published_date": "2004-09-19",
+  "venue": "ACM SIGPLAN Notices",
+  "doi": "10.1145/1016848.1016863",
+  "url": "https://doi.org/10.1145/1016848.1016863",
+  "pdf_url": "https://publications.lib.chalmers.se/records/fulltext/local_22484.pdf",
+  "abstract": "We extend Haskell with regular expression patterns. Regular expression patterns provide means for matching and extracting data which goes well beyond ordinary pattern matching as found in Haskell. It has proven useful for string manipulation and for processing structured data such as XML. Regular expression patterns can be used with arbitrary lists, and work seamlessly together with ordinary pattern matching in Haskell. Our extension is lightweight, it is little more than syntactic sugar. We present a semantics and a type system, and show how to implement it as a preprocessor to Haskell.",
+  "is_oa": true,
+  "key": "doi:10.1145/1016848.1016863",
+  "paper_id": "068389b9620d",
+  "discovered_at": "2026-12-07T01:41:12.527675+00:00",
+  "updated_at": "2026-12-07T01:41:12.527682+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

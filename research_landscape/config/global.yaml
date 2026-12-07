@@ -76,9 +76,3 @@ filters:
   - id: concrete_claims
     question: Are concrete claims extractable?
     instruction: Prefer claims with direction, magnitude, population, and context.
-  - id: sufficient_data
-    question: Is there more than 100 students or data points, or an equivalent evidence base for a review?
-    instruction: For reviews and meta-analyses, judge the underlying evidence base.
-  - id: data_available
-    question: Is the data available or clearly stated as available?
-    instruction: Accept a clear statement of availability even if the data are not open.

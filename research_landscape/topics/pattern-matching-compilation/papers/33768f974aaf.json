@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2003412518",
+  "openalex_id": "W2003412518",
+  "title": "Online partial deduction of logic programs",
+  "authors": [
+    "Steven Prestwich"
+  ],
+  "year": 1993,
+  "published_date": "1993-01-01",
+  "venue": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM)",
+  "doi": "10.1145/154630.154642",
+  "url": "https://doi.org/10.1145/154630.154642",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/154630.154642",
+  "abstract": "Partial deduction systems must be guided by an unfolding strategy, telling them which atoms to unfold and when to stop unfolding. Online strategies exploit knowledge accumulated during the unfolding itself, for example in a goal stack, while offline strategies are fixed before unfolding begins. Online strategies are more powerful, but a major overhead for large programs is the analysis time spent on each atom, which increases as the knowledge grows. We describe an online strategy whose analysis time for each atom is independent of the amount of knowledge about that atom. This reduces transformation times for programs with large search spaces by an order of magnitude, while retaining the power of online analysis. Correctness, termination and nontriviality are shown.",
+  "is_oa": true,
+  "key": "doi:10.1145/154630.154642",
+  "paper_id": "33768f974aaf",
+  "discovered_at": "2026-12-07T01:41:12.529961+00:00",
+  "updated_at": "2026-12-07T01:41:12.529968+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

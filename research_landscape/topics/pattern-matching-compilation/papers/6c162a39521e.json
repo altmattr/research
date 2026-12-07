@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W3160753752",
+  "openalex_id": "W3160753752",
+  "title": "Generalized partial computation for a lazy functional language",
+  "authors": [
+    "Akihiko Takano"
+  ],
+  "year": 1991,
+  "published_date": "1991-05-01",
+  "venue": "ACM SIGPLAN Notices",
+  "doi": "10.1145/115866.115867",
+  "url": "https://doi.org/10.1145/115866.115867",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/115866.115867",
+  "abstract": "GeneralizedPartial Computation (GPC) is a program optimization principle based on partial computation and theorem proving. Techniques in conventional partial computation make use of only static values of given data to specialize programs.GPC employs a theorem prover to explicitly utilize more information such as logical structure of programs, axioms for abstract data types, algebraic properties of primitive functions, etc. In this paper we formalize a GPC transformation method for a lazy first-order language, and extend it to use context information of a program to be partially evaluated. Context information is represented as a projection and is utilized to eliminate redundant transformation.",
+  "is_oa": true,
+  "key": "doi:10.1145/115866.115867",
+  "paper_id": "6c162a39521e",
+  "discovered_at": "2026-12-07T01:41:12.530697+00:00",
+  "updated_at": "2026-12-07T01:41:12.530705+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

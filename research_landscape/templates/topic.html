@@ -12,39 +12,29 @@
         {{ counts.accepted }} accepted for human review ·
         {{ counts.rejected }} desk rejected ·
         {{ counts.needs_source }} awaiting source ·
-        {{ counts.total }} in queue
+        {{ counts.pending }} pending ·
+        {{ counts.total }} papers
         {% if last_updated %} · last updated {{ last_updated }}{% endif %}
       </p>
-      {% if topic.search_terms %}
-        <details class="query-box">
-          <summary>Search terms and preferred venues</summary>
-          <div class="query-grid">
-            <div>
-              <h3>Search terms</h3>
-              <ul>{% for term in topic.search_terms %}<li><code>{{ term }}</code></li>{% endfor %}</ul>
-            </div>
-            <div>
-              <h3>Preferred venues</h3>
-              <ul>{% for venue in topic.preferred_venues %}<li>{{ venue }}</li>{% endfor %}</ul>
-            </div>
-          </div>
-        </details>
-      {% endif %}
     </header>
 
     <section id="specific-guidance">
-      <h2>Specific guidance</h2>
-      {% if specific_guidance_override %}
-        <div class="narrative human">{{ specific_guidance_override }}</div>
-      {% elif specific_guidance_html %}
-        <div class="narrative guidance">{{ specific_guidance_html }}</div>
-      {% elif specific_guidance_items %}
-        <ul class="guidance-list">
-          {% for item in specific_guidance_items %}<li>{{ item }}</li>{% endfor %}
-        </ul>
-      {% else %}
-        <p>No specific guidance configured yet.</p>
-      {% endif %}
+      <details class="section-disclosure">
+        <summary><h2>Specific guidance</h2></summary>
+        <div class="section-body">
+          {% if specific_guidance_override %}
+            <div class="narrative human">{{ specific_guidance_override }}</div>
+          {% elif specific_guidance_html %}
+            <div class="narrative guidance">{{ specific_guidance_html }}</div>
+          {% elif specific_guidance_items %}
+            <ul class="guidance-list">
+              {% for item in specific_guidance_items %}<li>{{ item }}</li>{% endfor %}
+            </ul>
+          {% else %}
+            <p>No specific guidance configured yet.</p>
+          {% endif %}
+        </div>
+      </details>
     </section>
 
     {% for key, title, anchor in [
@@ -54,101 +44,109 @@
     ] %}
       {% set section = narrative[key] %}
       <section id="{{ anchor }}">
-        <h2>{{ title }}</h2>
-        {% if section.badge %}<p class="badge {{ section.source }}">{{ section.badge }}</p>{% endif %}
-        <div class="narrative {{ section.source }}">{{ section.primary }}</div>
-        {% if section.draft %}
-          <details class="ai-draft">
-            <summary>Show AI draft</summary>
-            <div class="narrative ai-draft">{{ section.draft }}</div>
-          </details>
-        {% endif %}
+        <details class="section-disclosure">
+          <summary><h2>{{ title }}</h2></summary>
+          <div class="section-body">
+            {% if section.badge %}<p class="badge {{ section.source }}">{{ section.badge }}</p>{% endif %}
+            <div class="narrative {{ section.source }}">{{ section.primary }}</div>
+            {% if section.draft %}
+              <details class="ai-draft">
+                <summary>Show AI draft</summary>
+                <div class="narrative ai-draft">{{ section.draft }}</div>
+              </details>
+            {% endif %}
+          </div>
+        </details>
       </section>
     {% endfor %}
 
     <section id="accepted">
-      <h2>Accepted for human review</h2>
-      {% if accepted_rows %}
-        <div class="paper-list">
-          {% for row in accepted_rows %}
-            {% set title_cell = row.cells[0] %}
-            <article class="paper-card">
-              <h3>
-                {% if title_cell.link %}<a href="{{ title_cell.link }}">{{ title_cell.text }}</a>{% else %}{{ title_cell.text }}{% endif %}
-              </h3>
-              {% if row.meta or row.pdf_url %}
-                <p class="meta">
-                  {{ row.meta }}{% if row.meta and row.pdf_url %} · {% endif %}
-                  {% if row.pdf_url %}<a class="pdf-link" href="{{ row.pdf_url }}">PDF</a>{% endif %}
-                </p>
-              {% endif %}
-              <dl class="field-list">
-                {% for cell in row.cells[1:] %}
-                  {% if cell.id not in ["year", "venue"] %}
-                    <dt>{{ cell.label }}</dt>
-                    <dd>{% if cell.link %}<a href="{{ cell.link }}">{{ cell.text }}</a>{% else %}{{ cell.text }}{% endif %}</dd>
-                  {% endif %}
-                {% endfor %}
-              </dl>
-              {% if row.summary or row.filters %}
-                <details>
-                  <summary>Review details</summary>
-                  {% if row.summary %}<p>{{ row.summary }}</p>{% endif %}
-                  {% if row.filters %}
-                    <ul class="filter-list">
-                      {% for item in row.filters %}
-                        <li><span class="answer {{ item.answer }}">{{ item.answer }}</span> {{ item.question }}
-                          {% if item.rationale %}<br><span class="rationale">{{ item.rationale }}</span>{% endif %}
-                        </li>
-                      {% endfor %}
-                    </ul>
-                  {% endif %}
-                </details>
-              {% endif %}
-            </article>
-          {% endfor %}
+      <details class="section-disclosure">
+        <summary><h2>Accepted / waiting for review</h2></summary>
+        <div class="section-body">
+          {% if accepted_table_rows %}
+            <div class="table-scroll">
+              <table class="sortable-table" data-sortable data-default-sort="date" data-default-direction="desc">
+                <thead>
+                  <tr>
+                    <th scope="col" data-sort-type="date" aria-sort="descending"><button type="button" class="sort-button" data-sort-key="date">Publication date<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" data-sort-type="text" aria-sort="none"><button type="button" class="sort-button" data-sort-key="title">Title<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" data-sort-type="text" aria-sort="none"><button type="button" class="sort-button" data-sort-key="venue">Venue<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" data-sort-type="text" aria-sort="none"><button type="button" class="sort-button" data-sort-key="status">Status<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for row in accepted_table_rows %}
+                    <tr>
+                      <td data-sort-value="{{ row.sort_date }}">{{ row.date }}</td>
+                      <td data-sort-value="{{ row.title|lower }}">{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}</td>
+                      <td data-sort-value="{{ row.venue|lower }}">{{ row.venue or "not reported" }}</td>
+                      <td data-sort-value="{{ row.status|lower }}"><span class="status {{ row.status_class }}">{{ row.status }}</span></td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          {% else %}
+            <p>No papers accepted or waiting for review yet.</p>
+          {% endif %}
         </div>
-      {% else %}
-        <p>No papers accepted for human review yet.</p>
-      {% endif %}
+      </details>
     </section>
 
     <section id="desk-rejections" class="rejections">
-      <h2>Desk rejections</h2>
-      {% if rejected_rows %}
-        <table>
-          <thead>
-            <tr><th>Paper</th><th>Year</th><th>Venue</th><th>Stage</th><th>PDF</th><th>Failed filters</th><th>Reviewed</th></tr>
-          </thead>
-          <tbody>
-            {% for row in rejected_rows %}
-              <tr>
-                <td>{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}</td>
-                <td>{{ row.year }}</td>
-                <td>{{ row.venue or "not reported" }}</td>
-                <td>{{ row.stage }}</td>
-                <td>{% if row.pdf_url %}<a class="pdf-link" href="{{ row.pdf_url }}">PDF</a>{% else %}—{% endif %}</td>
-                <td>
-                  {% if row.failed %}
-                    <ul class="failed-filters">
-                      {% for item in row.failed %}
-                        <li><strong>{{ item.question }}</strong>{% if item.rationale %}<br><span class="rationale">{{ item.rationale }}</span>{% endif %}</li>
-                      {% endfor %}
-                    </ul>
-                  {% elif row.summary %}
-                    {{ row.summary }}
-                  {% else %}
-                    not recorded
-                  {% endif %}
-                </td>
-                <td>{{ row.reviewed_at }}</td>
-              </tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      {% else %}
-        <p>No desk rejections recorded yet.</p>
-      {% endif %}
+      <details class="section-disclosure">
+        <summary><h2>Desk rejected</h2></summary>
+        <div class="section-body">
+          {% if rejected_table_rows %}
+            <div class="table-scroll">
+              <table class="sortable-table" data-sortable data-default-sort="date" data-default-direction="desc">
+                <thead>
+                  <tr>
+                    <th scope="col" data-sort-type="date" aria-sort="descending"><button type="button" class="sort-button" data-sort-key="date">Publication date<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" data-sort-type="text" aria-sort="none"><button type="button" class="sort-button" data-sort-key="title">Title<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" data-sort-type="text" aria-sort="none"><button type="button" class="sort-button" data-sort-key="venue">Venue<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" data-sort-type="text" aria-sort="none"><button type="button" class="sort-button" data-sort-key="status">Status<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for row in rejected_table_rows %}
+                    <tr>
+                      <td data-sort-value="{{ row.sort_date }}">{{ row.date }}</td>
+                      <td data-sort-value="{{ row.title|lower }}">{% if row.url %}<a href="{{ row.url }}">{{ row.title }}</a>{% else %}{{ row.title }}{% endif %}</td>
+                      <td data-sort-value="{{ row.venue|lower }}">{{ row.venue or "not reported" }}</td>
+                      <td data-sort-value="{{ row.status|lower }}"><span class="status {{ row.status_class }}">{{ row.status }}</span></td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          {% else %}
+            <p>No desk rejections recorded yet.</p>
+          {% endif %}
+        </div>
+      </details>
     </section>
+
+    {% if topic.search_terms %}
+      <section id="search-terms">
+        <details class="section-disclosure">
+          <summary><h2>Search terms and preferred venues</h2></summary>
+          <div class="section-body">
+            <div class="query-grid">
+              <div>
+                <h3>Search terms</h3>
+                <ul>{% for term in topic.search_terms %}<li><code>{{ term }}</code></li>{% endfor %}</ul>
+              </div>
+              <div>
+                <h3>Preferred venues</h3>
+                <ul>{% for venue in topic.preferred_venues %}<li>{{ venue }}</li>{% endfor %}</ul>
+              </div>
+            </div>
+          </div>
+        </details>
+      </section>
+    {% endif %}
   </article>
+  <script src="../assets/table-sort.js" defer></script>
 {% endblock %}

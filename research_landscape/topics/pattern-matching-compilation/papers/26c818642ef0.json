@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2145108549",
+  "openalex_id": "W2145108549",
+  "title": "Idris, a general-purpose dependently typed programming language: Design and implementation",
+  "authors": [
+    "Edwin C. Brady"
+  ],
+  "year": 2013,
+  "published_date": "2013-09-01",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s095679681300018x",
+  "url": "https://doi.org/10.1017/s095679681300018x",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/418409138B4452969AC0736DB0A2C238/S095679681300018Xa.pdf/div-class-title-idris-a-general-purpose-dependently-typed-programming-language-design-and-implementation-div.pdf",
+  "abstract": "Many components of a dependently typed programming language are by now well understood, for example, the underlying type theory, type checking, unification and evaluation. How to combine these components into a realistic and usable high-level language is, however, folklore, discovered anew by successive language implementors. In this paper, I describe the implementation of Idris, a new dependently typed functional programming language. Idris is intended to be a general-purpose programming language and as such provides high-level concepts such as implicit syntax, type classes and do notation. I describe the high-level language and the underlying type theory, and present a tactic-based method for elaborating concrete high-level syntax with implicit arguments and type classes into a fully explicit type theory. Furthermore, I show how this method facilitates the implementation of new high-level language constructs.",
+  "is_oa": true,
+  "key": "doi:10.1017/s095679681300018x",
+  "paper_id": "26c818642ef0",
+  "discovered_at": "2026-12-07T01:41:12.526458+00:00",
+  "updated_at": "2026-12-07T01:41:12.526466+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

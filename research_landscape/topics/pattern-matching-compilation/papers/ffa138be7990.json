@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2091762291",
+  "openalex_id": "W2091762291",
+  "title": "Safe fusion of functional expressions",
+  "authors": [
+    "Wei-Ngan Chin"
+  ],
+  "year": 1992,
+  "published_date": "1992-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "doi": "10.1145/141471.141494",
+  "url": "https://doi.org/10.1145/141471.141494",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/141471.141494",
+  "abstract": "Large functional programs are often constructed by decomposing each big task into smaller tasks which can be performed by simpler functions. This hierarchical style of developing programs has been found to improve programmers' productivity because smaller functions are easier to construct and reuse. However, programs written in this way tend to be less efficient. Unnecessary intermediate data structures may be created. More function invocations may be required. To reduce such performance penalties, Wadler proposed a transformation algorithm, called deforestation, which could automatically fuse certain composed expressions together in order to eliminate intermediate tree-like data structures. However, his technique is only applicable to a subset of first-order expressions. This paper will generalise the deforestation technique to make it applicable to all first-order and higher-order functional programs. Our generalisation is made possible by the adoption of a model for safe fusion which views each function as a producer and its parameters as consumers. Through this model, static program properties are proposed to classify producers and consumers as either safe or unsafe. This classification is used to identify sub-terms that can be safely fused/eliminated. We present the generalised transformation algorithm as a set of syntax-directed rewrite rules, illustrate it with examples, and provide an outline of its termination proof.",
+  "is_oa": true,
+  "key": "doi:10.1145/141471.141494",
+  "paper_id": "ffa138be7990",
+  "discovered_at": "2026-12-07T01:41:12.530208+00:00",
+  "updated_at": "2026-12-07T01:41:12.530215+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

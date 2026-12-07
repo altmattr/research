@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2043687297",
+  "openalex_id": "W2043687297",
+  "title": "Compiling pattern matching by term decomposition",
+  "authors": [
+    "Laurence Puel",
+    "Ascánder Suárez"
+  ],
+  "year": 1990,
+  "published_date": "1990-05-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "doi": "10.1145/91556.91670",
+  "url": "https://doi.org/10.1145/91556.91670",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/91556.91670",
+  "abstract": "We present a method for compiling pattern matching on lazy languages based on previous work of Huet and Lévy and, later on, Laville by coding ambiguous linear sets of patterns using “Term Decomposition”, and producing non ambiguous sets over terms with structural constraints on variables. The method can also be applied on strict languages giving a match algorithm with no useless work when such a match exists.",
+  "is_oa": true,
+  "key": "doi:10.1145/91556.91670",
+  "paper_id": "e0555a2567af",
+  "discovered_at": "2026-12-07T01:41:12.531198+00:00",
+  "updated_at": "2026-12-07T01:41:12.531206+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

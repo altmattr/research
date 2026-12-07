@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W3108056422",
+  "openalex_id": "W3108056422",
+  "title": "Macros for domain-specific languages",
+  "authors": [
+    "Michael Ballantyne",
+    "Alexis King",
+    "Matthias Felleisen"
+  ],
+  "year": 2020,
+  "published_date": "2020-11-13",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3428297",
+  "url": "https://doi.org/10.1145/3428297",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3428297",
+  "abstract": "Macros provide a powerful means of extending languages. They have proven useful in both general-purpose and domain-specific programming contexts. This paper presents an architecture for implementing macro-extensible DSLs on top of macro-extensible host languages. The macro expanders of these DSLs inherit the syntax system, hygienic expansion, and more from the host. They transform the extensible DSL syntax into a DSL core language. This arrangement has several important consequences. It becomes straightforward to integrate the syntax of various DSLs and the host language when their expanders share these inherited components. Also, a DSL compiler may be designed around a fixed core language, even for an extensible DSL. Finally, macros empower programmers to safely grow DSLs on their own and tailor them to their needs.",
+  "is_oa": true,
+  "key": "doi:10.1145/3428297",
+  "paper_id": "2993719de7ff",
+  "discovered_at": "2026-12-07T01:41:12.524633+00:00",
+  "updated_at": "2026-12-07T01:41:12.524641+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

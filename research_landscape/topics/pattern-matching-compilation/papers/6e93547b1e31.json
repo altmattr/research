@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W4401668736",
+  "openalex_id": "W4401668736",
+  "title": "Haskelite: A Tracing Interpreter Based on a Pattern-Matching Calculus",
+  "authors": [
+    "Pedro B. Vasconcelos",
+    "Rodrigo Marques"
+  ],
+  "year": 2024,
+  "published_date": "2024-08-28",
+  "venue": "International Symposium on Haskell",
+  "doi": "10.1145/3677999.3678274",
+  "url": "https://doi.org/10.1145/3677999.3678274",
+  "pdf_url": "https://arxiv.org/pdf/2407.11831",
+  "abstract": "Many Haskell textbooks explain the evaluation of pure functional programs as a process of stepwise rewriting using equations. However, usual implementation techniques perform program transformations that make producing the corresponding tracing evaluations difficult. This paper presents a tracing interpreter for a subset of Haskell based on the pattern matching calculus of Kahl. We start from a big-step semantics in the style of Launchbury and develop a small-step semantics in the style of Sestoft's machines. This machine is used in the implementation of a step-by-step educational interpreter. We also discuss some implementation decisions and present illustrative examples.",
+  "is_oa": true,
+  "key": "doi:10.1145/3677999.3678274",
+  "paper_id": "6e93547b1e31",
+  "discovered_at": "2026-12-07T01:41:12.523089+00:00",
+  "updated_at": "2026-12-07T01:41:12.523096+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

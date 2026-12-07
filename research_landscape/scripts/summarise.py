@@ -11,7 +11,6 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 from common import (
-    PROJECT_ROOT,
     atomic_write_json,
     atomic_write_text,
     ensure_dir,
@@ -19,15 +18,18 @@ from common import (
     get_topic_dir,
     iter_topic_dirs,
     load_json,
+    load_papers,
+    load_review_record,
     load_site_config,
     load_topic,
     load_yaml,
     now_iso,
     paper_label,
+    stable_id,
     write_log,
 )
-from review import run_opencode
-from todo import add_task, render_file
+import llm
+from todo import add_task
 
 SECTIONS = {
     "history": "history.md",
@@ -41,11 +43,6 @@ SECTION_LABELS = {
 }
 
 
-def load_queue(topic_dir: Path) -> List[Dict[str, Any]]:
-    data = load_json(topic_dir / "queue.json", [])
-    return data if isinstance(data, list) else []
-
-
 def metadata_path(topic_dir: Path) -> Path:
     return topic_dir / "narrative" / "drafts" / "metadata.json"
 
@@ -55,12 +52,13 @@ def load_metadata(topic_dir: Path) -> Dict[str, Any]:
     return data if isinstance(data, dict) else {}
 
 
-def accepted_records(queue: List[Dict[str, Any]], limit: int) -> List[Dict[str, Any]]:
+def accepted_records(topic_dir: Path, limit: int) -> List[Dict[str, Any]]:
     records = []
-    for paper in queue:
-        if paper.get("status") != "accepted_for_human_review":
+    for paper in load_papers(topic_dir):
+        review = load_review_record(topic_dir, paper)
+        if not review or review.get("decision") != "accepted_for_human_review":
             continue
-        review = paper.get("review") or {}
+        human = str(review.get("human") or "").strip()
         records.append(
             {
                 "key": paper.get("key"),
@@ -69,7 +67,9 @@ def accepted_records(queue: List[Dict[str, Any]], limit: int) -> List[Dict[str, 
                 "year": paper.get("year"),
                 "venue": paper.get("venue"),
                 "doi": paper.get("doi"),
-                "summary": review.get("summary", ""),
+                "summary": human or review.get("summary", ""),
+                "review_source": "human" if human else "auto",
+                "auto_summary": review.get("summary", ""),
                 "fields": review.get("fields", {}),
                 "filters": review.get("filters", []),
             }
@@ -120,16 +120,20 @@ def write_drafts(topic_dir: Path, drafts: Dict[str, str], records: List[Dict[str
 def summarise_topic(topic_dir: Path, site_cfg: Dict[str, Any], args: argparse.Namespace) -> Dict[str, Any]:
     topic = load_topic(topic_dir)
     topic_id = str(topic["id"])
-    queue = load_queue(topic_dir)
     limit = int(site_cfg["narrative"].get("max_papers", 30))
-    records = accepted_records(queue, limit)
+    records = accepted_records(topic_dir, limit)
     if not records:
         print(f"{topic_id}: no accepted papers, skipping narrative drafts")
         return {"topic": topic_id, "drafted": False, "reason": "no accepted papers"}
 
     source_keys = [str(item.get("key")) for item in records]
+    source_hash = stable_id(json.dumps(records, sort_keys=True, ensure_ascii=False), length=16)
     metadata = load_metadata(topic_dir)
-    if not args.force and metadata.get("source_keys") == source_keys:
+    if (
+        not args.force
+        and metadata.get("source_keys") == source_keys
+        and metadata.get("source_hash") == source_hash
+    ):
         missing = [
             section
             for section, filename in SECTIONS.items()
@@ -140,19 +144,17 @@ def summarise_topic(topic_dir: Path, site_cfg: Dict[str, Any], args: argparse.Na
             return {"topic": topic_id, "drafted": False, "reason": "current"}
 
     payload = build_payload(topic, records)
-    instructions = (
-        "Draft the research landscape sections for this topic using the JSON payload. "
-        "Return only the JSON object described in your system prompt.\n\n"
-        + json.dumps(payload, ensure_ascii=False)
-    )
     if args.dry_run:
         print(f"[dry-run] would draft narrative for {topic_id} from {len(records)} papers")
         return {"topic": topic_id, "drafted": False, "reason": "dry-run"}
 
-    agent = str(site_cfg["narrative"].get("agent") or "research-landscape-writer")
     try:
-        model = str(site_cfg["narrative"].get("model") or "")
-        output = run_opencode(agent, instructions, timeout=args.timeout, model=model)
+        profiles = llm.load_profiles()
+        profile = llm.resolve_profile(site_cfg["narrative"], profiles, role="narrative")
+        llm.validate_profile(profile)
+        agent = str(profile.get("agent") or "summarise")
+        model = str(profile.get("model") or "")
+        output = llm.run_agent("summarise", agent, payload, timeout=args.timeout, model=model, profile=profile, guidance_text=topic.get("specific_guidance", ""))
         raw = extract_json_object(output)
         drafts = validate_draft(raw)
     except Exception as exc:  # noqa: BLE001 - external process boundary
@@ -172,8 +174,11 @@ def summarise_topic(topic_dir: Path, site_cfg: Dict[str, Any], args: argparse.Na
         {
             "generated_at": now_iso(),
             "source_keys": source_keys,
+            "source_hash": source_hash,
             "paper_count": len(records),
             "agent": agent,
+            "model": model,
+            "agent_profile": profile.get("name") or "",
         },
     )
     for section in SECTIONS:
@@ -203,7 +208,6 @@ def main() -> int:
             "The opencode executable is not available on PATH",
             action="Install opencode or fix PATH before running summarise.",
         )
-        render_file()
         print("opencode not found", file=sys.stderr)
         return 2
 
@@ -211,8 +215,6 @@ def main() -> int:
     topic_dirs = [get_topic_dir(args.topic)] if args.topic else iter_topic_dirs()
     for topic_dir in topic_dirs:
         summarise_topic(topic_dir, site_cfg, args)
-    if not args.dry_run:
-        render_file()
     return 0
 
 

@@ -1,0 +1,27 @@
+{
+  "source": "openalex",
+  "source_id": "W7241957312",
+  "openalex_id": "W7241957312",
+  "title": "Exploring students’ reported engagement and perceived understanding in an immersive VR learning environment in secondary education",
+  "authors": [
+    "Aigul Sadvakassova",
+    "Marzhan Galimzhanova",
+    "Gulnur Issakova",
+    "Riza Akhitova",
+    "Aliya Kydyrbekova",
+    "Yerkebulan Zhumashov"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-01",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1971562",
+  "url": "https://doi.org/10.3389/feduc.2026.1971562",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1971562/pdf",
+  "abstract": "This exploratory qualitative study examines secondary school students’ reported engagement and perceived conceptual understanding during a VR-supported informatics lesson. Despite growing interest in immersive technologies, empirical evidence from localized classroom contexts, particularly in non-Western settings, remains limited. To address this gap, a custom VR educational resource was implemented in informatics lesson in two secondary schools in Astana, Kazakhstan. Using a qualitative, exploratory design, the data were collected through semistructured interviews with 17 Grade 10 students who participated in the VR-supported lesson. Thematic analysis of the Kazakh-language transcripts revealed themes related to interest, emotional comfort, learner autonomy, perceived support for understanding through visualization, and ergonomic or navigation difficulties. These findings represent participants’ perceptions rather than objectively measured learning gains or causal effects. This study suggests that immersive VR may support positive classroom experiences when accompanied by teacher guidance, orientation, monitored exposure, and attention to individual discomfort.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1971562",
+  "discovered_at": "2026-12-05T03:29:11.891488+00:00",
+  "updated_at": "2026-12-05T03:29:11.891490+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "17ef11bd4d86"
+}

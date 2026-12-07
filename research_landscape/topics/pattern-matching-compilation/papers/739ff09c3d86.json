@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W4416657954",
+  "openalex_id": "W4416657954",
+  "title": "Implementing Set-Theoretic Types",
+  "authors": [
+    "Mickaël Laurent",
+    "Kim Nguyễn"
+  ],
+  "year": 2026,
+  "published_date": "2026-10-01",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3839466",
+  "url": "https://doi.org/10.1145/3839466",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3839466?download=true",
+  "abstract": "Set-theoretic types provide a rich type algebra that supports unrestricted unions, intersections, and negations, together with a decidable type constraint-solving algorithm known as tallying. These types are particularly well suited for typing dynamic languages, where functions often exhibit both generic and overloaded behavior. However, the complexity of their implementation has hindered their widespread adoption. In this paper, we introduce a modular representation for set-theoretic types and revisit the algorithms for subtyping and tallying. We compare our approach with the historical CDuce implementation and evaluate the performance impact of some optimizations and design choices.",
+  "is_oa": true,
+  "key": "doi:10.1145/3839466",
+  "paper_id": "739ff09c3d86",
+  "discovered_at": "2026-12-07T01:41:12.533777+00:00",
+  "updated_at": "2026-12-07T01:41:12.533784+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

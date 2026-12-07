@@ -1,0 +1,26 @@
+{
+  "source": "openalex",
+  "source_id": "W4412989692",
+  "openalex_id": "W4412989692",
+  "title": "Functional Networking for Millions of Docker Desktops (Experience Report)",
+  "authors": [
+    "Anil Madhavapeddy",
+    "David J. Scott",
+    "Patrick Ferris",
+    "Ryan Thomas Gibb",
+    "Thomas Gazagnaire"
+  ],
+  "year": 2025,
+  "published_date": "2025-08-05",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3747525",
+  "url": "https://doi.org/10.1145/3747525",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3747525",
+  "abstract": "Docker is a developer tool used by millions of developers to build, share and run software stacks. The Docker Desktop clients for Mac and Windows have long used a novel combination of virtualisation and OCaml unikernels to seamlessly run Linux containers on these non-Linux hosts. We reflect on a decade of shipping this functional OCaml code into production across hundreds of millions of developer desktops, and discuss the lessons learnt from our experiences in integrating OCaml deeply into the container architecture that now drives much of the global cloud. We conclude by observing just how good a fit for systems programming that the unikernel approach has been, particularly when combined with the OCaml module and type system.",
+  "is_oa": true,
+  "key": "doi:10.1145/3747525",
+  "paper_id": "b780996f2827",
+  "discovered_at": "2026-12-07T01:41:12.521648+00:00",
+  "updated_at": "2026-12-07T01:41:12.521658+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

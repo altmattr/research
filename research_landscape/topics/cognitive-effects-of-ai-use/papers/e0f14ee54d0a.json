@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7242279860",
+  "openalex_id": "W7242279860",
+  "title": "Strategic Regulation and Learning-Opportunity Substitution in University Students’ GenAI Use: Why Frequency is Not Enough",
+  "authors": [
+    "Yi Xia",
+    "Hewen Wu"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Journal of Educational Computing Research",
+  "doi": "10.1177/07356331261514769",
+  "url": "https://doi.org/10.1177/07356331261514769",
+  "pdf_url": "",
+  "abstract": "Use frequency alone may obscure how students organize learning with generative artificial intelligence (GenAI). This cross-sectional survey examined associations among AI-contextualized intrinsic and extrinsic motivational purposes, perceived GenAI capability, reported strategic regulation (SGR), learning-opportunity substitution (LOS), and self-reported critical-thinking strategy use in 452 undergraduates in China. Robust covariance-based structural equation modeling supported six distinguishable self-report factors. Intrinsic purpose was positively associated with SGR (β = .421) and negatively associated with LOS (β = −.393), whereas extrinsic purpose showed the reverse pattern (β = −.166 and .244). Perceived capability was positively associated with both SGR (β = .298) and LOS (β = .180), although the latter association emerged after motivational-purpose adjustment. Conditional on the predictor-side factors, SGR and LOS were associated with critical-thinking strategy use in opposite directions (β = .471 and −.157). Given the concurrent self-report design, the coefficients are associational and do not establish temporal or causal direction. The findings distinguish regulation of AI interaction from substitution of four learning opportunities and suggest that use frequency alone provides an incomplete account of students’ GenAI engagement.",
+  "is_oa": false,
+  "key": "doi:10.1177/07356331261514769",
+  "discovered_at": "2026-12-05T03:29:11.891441+00:00",
+  "updated_at": "2026-12-05T03:29:11.891444+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "e0f14ee54d0a"
+}

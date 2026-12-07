@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W7242026197",
+  "openalex_id": "W7242026197",
+  "title": "Enjoyment does not preclude anxiety among third-grade pupils learning English as a foreign language in Slovenia",
+  "authors": [
+    "Melita Lemut Bajec",
+    "Manca Jež",
+    "Karmen Pižorn",
+    "Mojca Poredoš"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-01",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2026310",
+  "url": "https://doi.org/10.3389/feduc.2026.2026310",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2026310/pdf",
+  "abstract": "Introduction In this study, foreign language enjoyment (FLE) and foreign language anxiety (FLA) were researched simultaneously to promote a more holistic understanding of the emotional part of the learning process. We focused on young learners as an under-researched cohort in FLA and FLE. Methods The study included 305 Slovenian third-grade primary school learners. It examined how children experience FLA and FLE in the foreign language classroom and explored the strategies they use to regulate and cope with their emotions. An explanatory sequential mixed-methods design was used, employing a questionnaire and a plenary discussion to elicit a more in-depth understanding of FLA and FLE. Quantitative data was analysed using confirmatory factor analysis and a hierarchical cluster analysis. Differences between genders were additionally inspected. The results were further highlighted by the data obtained from the plenary discussions, which were analysed using thematic coding. Results The combination of statistical analyses showed that the majority of pupils experience high levels of FLE in general and a low yet persistent presence of FLA. Only 1% of children in our sample experience extreme FLA. A statistically significant gender difference was found only in enjoyment of English lessons, with girls reporting higher scores than boys (p = .032). On the other hand, qualitative analysis revealed that children predominantly focus on physical symptoms rather than emotional, cognitive, and behavioral symptoms. Among coping strategies, children employed attention-shifting, self-calming, avoidance, and help-seeking strategies. Pupils most often reported turning to their classmates for help and, considerably less frequently, to their teachers. Discussion The findings suggest that enjoyment can coexist with anxiety in early foreign language learning and should not be taken to indicate the absence of anxiety. The study yielded several pedagogical implications. It underscores the importance of tailored approaches to learning, where children's emotional needs are catered for. It highlights the role of a teacher as a facilitator of a stimulating classroom atmosphere, promoting positive emotions and modelling meaningful coping strategies. These implications should be interpreted in light of the regional sample and reliance on self-reported data.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2026310",
+  "discovered_at": "2026-12-05T03:29:11.891526+00:00",
+  "updated_at": "2026-12-05T03:29:11.891529+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "e10e13d45e2a"
+}

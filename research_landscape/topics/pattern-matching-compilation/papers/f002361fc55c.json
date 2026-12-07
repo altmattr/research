@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W2152544235",
+  "openalex_id": "W2152544235",
+  "title": "Efficient manipulation of binary data using pattern matching",
+  "authors": [
+    "PER GUSTAFSSON",
+    "Konstantinos Sagonas"
+  ],
+  "year": 2005,
+  "published_date": "2005-09-12",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796805005745",
+  "url": "https://doi.org/10.1017/s0956796805005745",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5FC43829285903225B3BD0A52B1AD975/S0956796805005745a.pdf/div-class-title-efficient-manipulation-of-binary-data-using-pattern-matching-div.pdf",
+  "abstract": "Pattern matching is an important operation in functional programs. So far, pattern matching has been investigated in the context of structured terms. This article presents an approach to extend pattern matching to terms without (much of a) structure such as binaries which is the kind of data format that network applications typically manipulate. After introducing the binary datatype and a notation for matching binary data against patterns, we present an algorithm that constructs a decision tree automaton from a set of binary patterns. We then show how the pattern matching using this tree automaton can be made adaptive, how redundant tests can be avoided, and how we can further reduce the size of the resulting automaton by taking interferences between patterns into account. Since the size of the tree automaton is exponential in the worst case, we also present an alternative new approach to compiling binary pattern matching which is conservative in space and analyze its complexity properties. The effectiveness of our techniques is evaluated using standard packet filter benchmarks and on implementations of network protocols taken from actual telecom applications.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796805005745",
+  "paper_id": "f002361fc55c",
+  "discovered_at": "2026-12-07T01:41:12.527428+00:00",
+  "updated_at": "2026-12-07T01:41:12.527435+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

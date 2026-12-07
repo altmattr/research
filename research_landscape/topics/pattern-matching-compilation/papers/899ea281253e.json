@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2138149796",
+  "openalex_id": "W2138149796",
+  "title": "Compilation of functional languages using flow graph analysis",
+  "authors": [
+    "Pieter Hartel",
+    "Hugh Glaser",
+    "John M. Wild"
+  ],
+  "year": 1994,
+  "published_date": "1994-02-01",
+  "venue": "Software Practice and Experience",
+  "doi": "10.1002/spe.4380240202",
+  "url": "https://doi.org/10.1002/spe.4380240202",
+  "pdf_url": "",
+  "abstract": "A system based on the notion of a flow graph is used to specify formally and to implement a compiler for a lazy functional language. The compiler takes a simple functional language as input and generates C. The generated C program can then be compiled, and loaded with an extensive run‐time system to provide the facility to experiment with different analysis techniques. The compiler provides a single, unified, efficient, formal framework for all the analysis and synthesis phases, including the generation of C. Many of the standard techniques, such as strictness and boxing analyses, have been included.",
+  "is_oa": true,
+  "key": "doi:10.1002/spe.4380240202",
+  "paper_id": "899ea281253e",
+  "discovered_at": "2026-12-07T01:41:12.532748+00:00",
+  "updated_at": "2026-12-07T01:41:12.532755+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

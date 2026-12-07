@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W1928673936",
+  "openalex_id": "W1928673936",
+  "title": "Promoting rewriting to a programming language: a compiler for non-deterministic rewrite programs in associative-commutative theories",
+  "authors": [
+    "HÉLÈNE KIRCHNER",
+    "Pierre‐Etienne Moreau"
+  ],
+  "year": 2001,
+  "published_date": "2001-03-01",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796800003907",
+  "url": "https://doi.org/10.1017/s0956796800003907",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/668DC798B3CB263206CE9FB50CAAAF02/S0956796800003907a.pdf/div-class-title-promoting-rewriting-to-a-programming-language-a-compiler-for-non-deterministic-rewrite-programs-in-associative-commutative-theories-div.pdf",
+  "abstract": "First-order languages based on rewrite rules share many features with functional languages, but one difference is that matching and rewriting can be made much more expressive and powerful by incorporating some built-in equational theories. To provide reasonable programming environments, compilation techniques for such languages based on rewriting have to be designed. This is the topic addressed in this paper. The proposed techniques are independent from the rewriting language, and may be useful to build a compiler for any system using rewriting modulo Associative and Commutative (AC) theories. An algorithm for many-to-one AC matching is presented, that works efficiently for a restricted class of patterns. Other patterns are transformed to fit into this class. A refined data structure, namely compact bipartite graph, allows encoding of all matching problems relative to a set of rewrite rules. A few optimisations concerning the construction of the substitution and of the reduced term are described. We also address the problem of non-determinism related to AC rewriting, and show how to handle it through the concept of strategies. We explain how an analysis of the determinism can be performed at compile time, and we illustrate the benefits of this analysis for the performance of the compiled evaluation process. Then we briefly introduce the ELAN system and its compiler, in order to give some experimental results and comparisons with other languages or rewrite engines.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800003907",
+  "paper_id": "3df88578bc5e",
+  "discovered_at": "2026-12-07T01:41:12.531957+00:00",
+  "updated_at": "2026-12-07T01:41:12.531965+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

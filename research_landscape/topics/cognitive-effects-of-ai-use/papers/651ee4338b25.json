@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W7240207515",
+  "openalex_id": "W7240207515",
+  "title": "Continuity of support after school violence: a cooperative intervention framework for school-based support teams, families and educational psychologists",
+  "authors": [
+    "Kemoneilwe Noreen Metsing"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-27",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2010501",
+  "url": "https://doi.org/10.3389/feduc.2026.2010501",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2010501/pdf",
+  "abstract": "Learners who survive violence at school need support that continues beyond the classroom and beyond the school year. This conceptual analysis proposes a Cooperative Intervention Framework for organising such support in schools where specialist staff are scarce and first-line support rests with teacher-led teams. The analysis reports no new data. It re-reads the published findings of a completed qualitative study of support structures for learner survivors of violence in five secondary schools in Gauteng, South Africa, reported in an openly available doctoral thesis. Those findings established that support was fragmented, poorly coordinated, unstable and undermined by inadequate teacher preparation, and, in teachers’ accounts, seldom continued at home. Read together, the seven published themes point to one underlying failure: a break in continuity across time, settings and roles. The framework answers that failure with four components: parent and caregiver empowerment, a school-based support programme, an Individual Support Plan, and support monitoring and evaluation. The School-Based Support Team coordinates these under principal leadership, with the educational psychologist positioned as case-process designer and capacity-builder rather than sole case-taker. The article states what the framework adds to the multi-tiered, trauma-informed and South African policy models it draws on, sets out safeguarding, confidentiality and referral responsibilities, including the circumstances in which caregiver involvement is withheld, and gives a decision sequence from disclosure to review. The framework is theorised through multisystemic resilience, read with Southern African scholarship on relationship-resourced and collective support, and through equity-focused school–family partnership. It has not been piloted. Learner-reported and administrative indicators for a pilot are specified, and claims about effectiveness and transferability are conditional on that evidence.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2010501",
+  "discovered_at": "2026-12-05T03:29:11.891624+00:00",
+  "updated_at": "2026-12-05T03:29:11.891627+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "651ee4338b25"
+}

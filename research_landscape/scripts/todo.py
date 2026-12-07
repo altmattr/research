@@ -6,23 +6,18 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from common import (
     PROJECT_ROOT,
     atomic_write_json,
-    atomic_write_text,
     ensure_dir,
     load_json,
     now_iso,
     stable_id,
 )
 
-TODO_START = "<!-- BEGIN AUTO-TODOS -->"
-TODO_END = "<!-- END AUTO-TODOS -->"
 STATE_PATH = PROJECT_ROOT / "state" / "todo.json"
-TODO_PATH = PROJECT_ROOT / "TODO.md"
 
 KIND_LABELS = {
     "discovery_failed": "Discovery failed",
@@ -145,57 +140,6 @@ def grouped_open_tasks(tasks: Optional[List[Dict[str, Any]]] = None) -> List[Dic
     return groups
 
 
-def render_markdown(tasks: Optional[List[Dict[str, Any]]] = None) -> str:
-    tasks = open_tasks() if tasks is None else tasks
-    grouped: Dict[str, List[Dict[str, Any]]] = {}
-    for task in tasks:
-        grouped.setdefault(task.get("kind", "other"), []).append(task)
-
-    lines: List[str] = [TODO_START, ""]
-    if not tasks:
-        lines.append("No outstanding human tasks.")
-    else:
-        lines.append(f"{len(tasks)} outstanding item(s) need human attention.")
-        lines.append("")
-        for kind in sorted(grouped, key=lambda value: KIND_LABELS.get(value, value)):
-            lines.append(f"### {KIND_LABELS.get(kind, kind)}")
-            lines.append("")
-            for task in sorted(grouped[kind], key=lambda item: item.get("created_at", "")):
-                bits = [f"- [ ] `{task.get('id')}` {task.get('message', '')}"]
-                context = []
-                if task.get("topic"):
-                    context.append(f"topic: {task['topic']}")
-                if task.get("paper"):
-                    context.append(f"paper: {task['paper']}")
-                if context:
-                    bits.append(f"  ({'; '.join(context)})")
-                if task.get("action"):
-                    bits.append(f"  Action: {task['action']}")
-                lines.append("".join(bits))
-            lines.append("")
-    lines.append(TODO_END)
-    return "\n".join(lines).rstrip() + "\n"
-
-
-def _merge_with_existing(text: str) -> str:
-    existing = ""
-    if TODO_PATH.exists():
-        existing = TODO_PATH.read_text(encoding="utf-8")
-    if TODO_START in existing and TODO_END in existing:
-        before = existing.split(TODO_START, 1)[0].rstrip()
-        after = existing.split(TODO_END, 1)[1].lstrip()
-        parts = [part for part in (before, text.rstrip(), after) if part.strip()]
-        return "\n\n".join(parts) + "\n"
-    header = "# Human-in-the-loop TODO\n\n"
-    return header + text
-
-
-def render_file() -> Path:
-    ensure_dir(TODO_PATH.parent)
-    atomic_write_text(TODO_PATH, _merge_with_existing(render_markdown()))
-    return TODO_PATH
-
-
 def main() -> int:
     parser = argparse.ArgumentParser(description="Manage research landscape TODO items.")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -210,7 +154,6 @@ def main() -> int:
     resolve = sub.add_parser("resolve", help="Resolve a task by id")
     resolve.add_argument("--id", required=True)
 
-    sub.add_parser("render", help="Regenerate TODO.md")
     sub.add_parser("list", help="List open tasks")
     sub.add_parser("json", help="Print open tasks as JSON")
 
@@ -223,18 +166,15 @@ def main() -> int:
             paper=args.paper or None,
             action=args.action or None,
         )
-        render_file()
         print(json.dumps(task, ensure_ascii=False))
+        print("Run `python3 scripts/build.py` to refresh TODO.html.")
         return 0
     if args.command == "resolve":
         if not resolve_task(args.id):
             print(f"No open task with id {args.id}", file=sys.stderr)
             return 1
-        render_file()
         print(f"Resolved {args.id}")
-        return 0
-    if args.command == "render":
-        print(render_file())
+        print("Run `python3 scripts/build.py` to refresh TODO.html.")
         return 0
     if args.command == "list":
         for task in open_tasks():

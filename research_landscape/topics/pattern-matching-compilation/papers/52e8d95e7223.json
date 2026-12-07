@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W3002727729",
+  "openalex_id": "W3002727729",
+  "title": "Elaborating dependent (co)pattern matching: No pattern left behind",
+  "authors": [
+    "Jesper Cockx",
+    "Andreas M. Abel"
+  ],
+  "year": 2020,
+  "published_date": "2020-01-21",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796819000182",
+  "url": "https://doi.org/10.1017/s0956796819000182",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F13CECDAB2B6200135D45452CA44A8B3/S0956796819000182a.pdf/div-class-title-elaborating-dependent-co-pattern-matching-no-pattern-left-behind-div.pdf",
+  "abstract": "In a dependently typed language, we can guarantee correctness of our programmes by providing formal proofs. To check them, the typechecker elaborates these programs and proofs into a low-level core language. However, this core language is by nature hard to understand by mere humans, so how can we know we proved the right thing? This question occurs in particular for dependent copattern matching, a powerful language construct for writing programmes and proofs by dependent case analysis and mixed induction/coinduction. A definition by copattern matching consists of a list of clauses that are elaborated to a case tree, which can be further translated to primitive eliminators. In previous work this second step has received a lot of attention, but the first step has been mostly ignored so far. We present an algorithm elaborating definitions by dependent copattern matching to a core language with inductive data types, coinductive record types, an identity type, and constants defined by well-typed case trees. To ensure correctness, we prove that elaboration preserves the first-match semantics of the user clauses. Based on this theoretical work, we reimplement the algorithm used by Agda to check left-hand sides of definitions by pattern matching. The new implementation is at the same time more general and less complex, and fixes a number of bugs and usability issues with the old version. Thus, we take another step towards the formally verified implementation of a practical dependently typed language.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796819000182",
+  "paper_id": "52e8d95e7223",
+  "discovered_at": "2026-12-07T01:41:12.525133+00:00",
+  "updated_at": "2026-12-07T01:41:12.525140+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W4307731841",
+  "openalex_id": "W4307731841",
+  "title": "A case for DOT: theoretical foundations for objects with pattern matching and GADT-style reasoning",
+  "authors": [
+    "Aleksander Boruch-Gruszecki",
+    "Radosław Waśko",
+    "Yichen Xu",
+    "Lionel Parreaux"
+  ],
+  "year": 2022,
+  "published_date": "2022-10-31",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3563342",
+  "url": "https://doi.org/10.1145/3563342",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3563342",
+  "abstract": "Many programming languages in the OO tradition now support pattern matching in some form. Historical examples include Scala and Ceylon, with the more recent additions of Java, Kotlin, TypeScript, and Flow. But pattern matching on generic class hierarchies currently results in puzzling type errors in most of these languages. Yet this combination of features occurs naturally in many scenarios, such as when manipulating typed ASTs. To support it properly, compilers needs to implement a form of subtyping reconstruction: the ability to reconstruct subtyping information uncovered at runtime during pattern matching. We introduce cDOT, a new calculus in the family of Dependent Object Types (DOT) intended to serve as a formal foundation for subtyping reconstruction. Being descended from pDOT, itself a formal foundation for Scala, cDOT can be used to encode advanced object-oriented features such as generic inheritance, type constructor variance, F-bounded polymorphism, and first-class recursive modules. We demonstrate that subtyping reconstruction subsumes GADTs by encoding λ 2, G µ, a classical constraint-based GADT calculus, into cDOT.",
+  "is_oa": true,
+  "key": "doi:10.1145/3563342",
+  "paper_id": "276c4b068a57",
+  "discovered_at": "2026-12-07T01:41:12.524120+00:00",
+  "updated_at": "2026-12-07T01:41:12.524127+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

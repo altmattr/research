@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W3198839336",
+  "openalex_id": "W3198839336",
+  "title": "Embedded pattern matching",
+  "authors": [
+    "Trevor L. McDonell",
+    "Joshua D. Meredith",
+    "Gabriele Keller"
+  ],
+  "year": 2022,
+  "published_date": "2022-09-06",
+  "venue": "International Symposium on Haskell",
+  "doi": "10.1145/3546189.3549917",
+  "url": "https://doi.org/10.1145/3546189.3549917",
+  "pdf_url": "",
+  "abstract": "Haskell is a popular choice for hosting deeply embedded languages. A recurring challenge for these embeddings is how to seamlessly integrate user defined algebraic data types. In particular, one important, convenient, and expressive feature for creating and inspecting data—pattern matching—is not directly available on embedded terms. We present a novel technique, embedded pattern matching, which enables a natural and user friendly embedding of user defined algebraic data types into the embedded language, and allows programmers to pattern match on terms in the embedded language in much the same way they would in the host language.",
+  "is_oa": true,
+  "key": "doi:10.1145/3546189.3549917",
+  "paper_id": "4f04020aee72",
+  "discovered_at": "2026-12-07T01:41:12.524386+00:00",
+  "updated_at": "2026-12-07T01:41:12.524393+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

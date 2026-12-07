@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2109326210",
+  "openalex_id": "W2109326210",
+  "title": "Compiling lazy pattern matching",
+  "authors": [
+    "Luc Maranget"
+  ],
+  "year": 1992,
+  "published_date": "1992-01-01",
+  "venue": "ACM Conference on LISP and Functional Programming (LFP)",
+  "doi": "10.1145/141471.141499",
+  "url": "https://doi.org/10.1145/141471.141499",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/141471.141499",
+  "abstract": "this paper we take a more direct approach: we compile pattern matching on overlapping patterns. We first recall the semantics of lazy pattern matching, as given by A. Laville [5]. Then, we explain our compilation technique as a source to source transformation. Given a set of patterns, several compilations are possible, we prove that they all satisfy a partial correctness",
+  "is_oa": true,
+  "key": "doi:10.1145/141471.141499",
+  "paper_id": "e6381fe18f9c",
+  "discovered_at": "2026-12-07T01:41:12.530460+00:00",
+  "updated_at": "2026-12-07T01:41:12.530468+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

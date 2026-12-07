@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W4403223316",
+  "openalex_id": "W4403223316",
+  "title": "Rustlantis: Randomized Differential Testing of the Rust Compiler",
+  "authors": [
+    "Qian Wang",
+    "Ralf Jung"
+  ],
+  "year": 2024,
+  "published_date": "2024-10-08",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "doi": "10.1145/3689780",
+  "url": "https://doi.org/10.1145/3689780",
+  "pdf_url": "",
+  "abstract": "Compilers are at the core of all computer architecture. Their middle-end and back-end are full of subtle code that is easy to get wrong. At the same time, the consequences of compiler bugs can be severe. Therefore, it is important that we develop techniques to increase our confidence in compiler correctness, and to help find the bugs that inevitably happen. One promising such technique that has successfully found many compiler bugs in the past is randomized differential testing, a fuzzing approach whereby the same program is executed with different compilers or different compiler settings to detect any unexpected differences in behavior. We present Rustlantis, the first fuzzer for the Rust programming language that is able to find new correctness bugs in the official Rust compiler. To avoid having to deal with Rust’s strict type and borrow checker, Rustlantis directly generates MIR, the central IR of the Rust compiler for optimizations. The program generation strategy of Rustlantis is a combination of statically tracking the state of the program, obscuring the program state for the compiler, and decoy blocks to lead optimizations astray. This has allowed us to identify 22 previously unknown bugs in the Rust compiler, most of which have been fixed.",
+  "is_oa": true,
+  "key": "doi:10.1145/3689780",
+  "paper_id": "7d11b62dd9a9",
+  "discovered_at": "2026-12-07T01:41:12.522527+00:00",
+  "updated_at": "2026-12-07T01:41:12.522535+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

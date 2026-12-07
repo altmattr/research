@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "source_id": "W7242099494",
+  "openalex_id": "W7242099494",
+  "title": "AI-mediated vocabulary learning in tertiary education: a scoping review of technologies, pedagogical approaches, and research gaps",
+  "authors": [
+    "Harish Derangula",
+    "J. Mary Jennifer"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.1913011",
+  "url": "https://doi.org/10.3389/feduc.2026.1913011",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1913011/pdf",
+  "abstract": "The growing involvement of AI technology has significantly transformed pedagogical practices in language education, specifically in vocabulary learning. Although significant research has examined AI-enabled vocabulary learning, the available evidence remains fragmented across AI tools, pedagogical approaches, research designs, and learning-related outcomes, limiting a comprehensive understanding of the field. To address this gap, the present review adopts a scoping review methodology to systematically map the nature and characteristics of existing literature on the use of AI tools for vocabulary development, pedagogical practices, and learner perceptions in tertiary educational contexts. Arksey and O'Malley's five-stage framework was incorporated in accordance with PRISMA-ScR guidelines in the review. Thirty-six studies met the inclusion criteria after screening 62,499 abstracts from Scopus, Web of Science, IEEE Xplore, and ERIC databases. The included studies employed experimental, quasi- experimental, empirical studies, and survey-based approaches. The reviewed studies predominantly reported that AI tools were employed as instructional and learning facilitators, supporting personalized learning, adaptive feedback, and increased learner engagement. The included studies were largely grounded in constructivist, cognitive, and self-regulated learning frameworks. The review also identified limited evidence concerning long-term retention, diverse learner populations, and robust experimental controls are limited in the existing studies. Finally, this scoping review identifies important methodological and pedagogical considerations, and offers directions for future AI-enabled vocabulary research and practice in tertiary education.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.1913011",
+  "discovered_at": "2026-12-05T03:29:11.891354+00:00",
+  "updated_at": "2026-12-05T03:34:55.028074+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "text_path": "cache/226192886fd1a886.txt",
+  "source_state": "pdf",
+  "paper_id": "226192886fd1"
+}

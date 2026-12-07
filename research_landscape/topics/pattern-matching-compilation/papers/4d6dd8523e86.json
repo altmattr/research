@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W2125977928",
+  "openalex_id": "W2125977928",
+  "title": "A positive supercompiler",
+  "authors": [
+    "Morten Heine Sørensen",
+    "Robert Glück",
+    "N. D. Jones"
+  ],
+  "year": 1996,
+  "published_date": "1996-11-01",
+  "venue": "Journal of Functional Programming",
+  "doi": "10.1017/s0956796800002008",
+  "url": "https://doi.org/10.1017/s0956796800002008",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4EEE2EBC972AA2FDC861EF7A713EE898/S0956796800002008a.pdf/div-class-title-a-positive-supercompiler-div.pdf",
+  "abstract": "We introduce a positive supercompiler, a version of Turchin's supercompiler maintaining only positive information during transformation, and using folding without generalization. The positive supercompiler can also be regarded as a variant of Wadler's deforestation maintaining an increased amount of information. We compare our algorithm to deforestation and, in less detail, to partial evaluation, Turchin's supercompiler, Generalized Partial Computation (GPC), and partial deduction by classifying these transformers by the amount of information they maintain during transformation. This factor is significant, as a differentiating example reveals: positive supercompilation, Turchin's supercompiler, GPC and partial deduction can specialize a general pattern matcher with respect to a fixed pattern to obtain an efficient matcher very similar to the Knuth–Morris–Pratt algorithm. Deforestation and traditional partial evaluation achieve this effect only after a non-trivial hand rewriting of the general matcher.",
+  "is_oa": true,
+  "key": "doi:10.1017/s0956796800002008",
+  "paper_id": "4d6dd8523e86",
+  "discovered_at": "2026-12-07T01:41:12.532227+00:00",
+  "updated_at": "2026-12-07T01:41:12.532235+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}

@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W7240215134",
+  "openalex_id": "W7240215134",
+  "title": "Evaluating personalized homework and the homework–examination gap in civil engineering courses for architectural engineering students",
+  "authors": [
+    "Mahmoud M. Higazey"
+  ],
+  "year": 2026,
+  "published_date": "2026-11-27",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2000404",
+  "url": "https://doi.org/10.3389/feduc.2026.2000404",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2000404/pdf",
+  "abstract": "Homework is widely used in engineering education to enhance conceptual understanding and problem-solving skills. However, significant gaps often exist between student performance in homework and examination. This retrospective, quasi-experimental observational study investigated the association between personalized homework and homework–examination performance gaps among 97 architectural engineering students across six course groups at one institution. Three groups completed personalized homework, in which each student received identical problems with unique numerical parameters derived from each student's identification number. The remaining three groups completed standard homework. Courses were taught at different academic levels by different instructors to investigate potential influences on results. Descriptive statistics, independent-sample t-tests, and effect size calculations were used to evaluate the influence of personalized homework. The results indicate that personalized homework was associated with substantially smaller homework–exam performance gaps, with relative differences ranging from 38% to 71% compared with standard homework. These differences were primarily associated with lower homework scores in the personalized groups, whereas between-format differences in examination scores were not statistically significant. Comparisons across instructors and course levels were inconclusive; however, potential instructor, semester, and course-level effects could not be fully isolated due to the observational study design.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2000404",
+  "discovered_at": "2026-12-05T03:29:11.891654+00:00",
+  "updated_at": "2026-12-05T03:29:11.891657+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "697dc1911aa0"
+}

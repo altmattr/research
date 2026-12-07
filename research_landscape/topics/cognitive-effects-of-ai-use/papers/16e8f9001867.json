@@ -1,0 +1,24 @@
+{
+  "source": "openalex",
+  "source_id": "W7242206921",
+  "openalex_id": "W7242206921",
+  "title": "Supervising AI-mediated research: the SAGE-R framework for accountable research ownership",
+  "authors": [
+    "Mahmoud Elkhodr",
+    "Ergun Gide"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2030368",
+  "url": "https://doi.org/10.3389/feduc.2026.2030368",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2030368/pdf",
+  "abstract": "Generative artificial intelligence (GenAI) can help to produce research without showing that the candidate understands the decisions involved. Higher degree by research (HDR) supervision already examines independent research capability; the challenge is to identify when AI assistance needs closer attention and to make that attention part of researcher development. This conceptual article presents Structured AI-Guided Education for Research (SAGE-R), which extends the SAGE programme’s assurance-by-design approach, in which opportunities to show understanding are planned from the outset rather than added at the end, to research candidature. Its aim is accountable epistemic ownership: the candidate’s demonstrable understanding of, and responsibility for, the research decisions and claims that AI assistance has helped to shape. SAGE-R is organised in three stages: Use, Own and Defend. Candidates remain responsible for all AI-assisted work, whatever its purpose. A simple self-check asks whether AI assistance has changed a research claim, supported by three guiding questions about the claim’s contribution to the research, the consequences of an unnoticed error and whether the output can be verified independently. Where a claim has changed, the candidate builds ownership before relying on it by understanding, checking and deciding (Own), and then explains, justifies, verifies and stands behind it in a discussion at a milestone that already exists, such as a progress review (Defend). A claim that cannot yet be defended remains provisional and returns to Own with targeted learning. Because key claims are discussed whether or not AI use is raised, the approach relies neither on AI detection nor on self-report. Educational design, sustainable assessment, supervisory dialogue, psychological ownership and accountability theory ground the framework, and a bounded scan of 18 guidance documents positions it within existing governance and supervisory practice. Seven hypothetical cases illustrate how permitted uses can reach an ownership threshold, moving from routine support into decisions that shape a claim. SAGE-R offers an integrated basis for deciding what needs discussion, how understanding becomes visible and when to revisit it across candidature. Its effectiveness remains untested; evaluation should prioritise research reasoning alongside workload, accessibility, trust, disclosure and consistency of supervisory judgement.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2030368",
+  "discovered_at": "2026-12-05T03:29:11.891394+00:00",
+  "updated_at": "2026-12-06T07:36:53.634140+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "paper_id": "16e8f9001867",
+  "source_state": "abstract"
+}

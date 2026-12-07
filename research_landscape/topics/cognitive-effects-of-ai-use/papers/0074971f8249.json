@@ -1,0 +1,23 @@
+{
+  "source": "openalex",
+  "source_id": "W7242094143",
+  "openalex_id": "W7242094143",
+  "title": "Leadership and institutional conditions shaping access to school libraries in public primary schools in Zomba District, Malawi",
+  "authors": [
+    "Nancy Namwai Mpekansambo"
+  ],
+  "year": 2026,
+  "published_date": "2026-12-02",
+  "venue": "Frontiers in Education",
+  "doi": "10.3389/feduc.2026.2017345",
+  "url": "https://doi.org/10.3389/feduc.2026.2017345",
+  "pdf_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2017345/pdf",
+  "abstract": "School leaders decide how schools use their resources, and a school library gives learners access to books only if someone is responsible for it, has time and training to run it, and has money to stock it. Evidence on how leadership and management arrangements shape library access in low-resource primary schools is limited, and in Malawi, school libraries receive little attention in national planning and monitoring. We used a concurrent mixed-methods design in 32 public primary schools in Zomba District (24 rural, 8 urban). We surveyed 798 learners and 30 teachers, interviewed ten key informants and held focus groups. A Student Accessibility Index was constructed as the unweighted mean of five components (library existence, proximity, anytime access, borrowing and assistance) and rescaled from 0 to 100. Rural–urban differences were examined using school-clustered regression and wild cluster bootstrap inference, and qualitative data were thematically analysed and integrated with the survey results using a joint display. Nine of 32 schools had a library. The mean index was 36.20 in urban and 14.66 in rural schools, a difference of 21.53 points that was not statistically significant after clustering (95% CI −8.88 to 51.95; p = 0.159; bootstrap p = 0.201). The study therefore shows low absolute levels of access, while the rural–urban contrast is suggestive and not statistically confirmed in this sample. The gap was concentrated in library existence and proximity (5.59 points each), followed by assistance (5.46) and borrowing (4.80). Use of existing libraries depended on leadership and management arrangements: library duties were added to teachers’ classroom loads, no library manager had formal university education, interviewees described no dedicated budget, and rooms were used as offices or stores. Only 22.5% of learners in schools with a library reported books for learners with disabilities. Having a library did not mean learners could use it; these arrangements reflect decisions and conditions that fall within the purview of head teachers, education offices and the ministry, and none is monitored. Monitoring should assess whether libraries are functional, staffed, open for borrowing and inclusive.",
+  "is_oa": true,
+  "key": "doi:10.3389/feduc.2026.2017345",
+  "discovered_at": "2026-12-05T03:29:11.891346+00:00",
+  "updated_at": "2026-12-05T03:33:13.366623+00:00",
+  "source_query": "\"cognitive effects of AI use\" OR \"generative AI\" AND (\"critical thinking\" OR \"higher-order thinking\" OR cognition OR learning) | (\"AI chatbot\" OR \"generative AI\" OR \"large language model\") AND (\"critical thinking\" OR \"cognitive\" OR \"metacognition\") AND education",
+  "source_state": "abstract",
+  "paper_id": "0074971f8249"
+}

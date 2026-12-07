@@ -1,0 +1,22 @@
+{
+  "source": "openalex",
+  "source_id": "W2129256695",
+  "openalex_id": "W2129256695",
+  "title": "Compiling pattern matching to good decision trees",
+  "authors": [
+    "Luc Maranget"
+  ],
+  "year": 2008,
+  "published_date": "2008-09-21",
+  "venue": "ACM SIGPLAN Workshop on ML (ML)",
+  "doi": "10.1145/1411304.1411311",
+  "url": "https://doi.org/10.1145/1411304.1411311",
+  "pdf_url": "",
+  "abstract": "We address the issue of compiling ML pattern matching to compact and efficient decisions trees. Traditionally, compilation to decision trees is optimized by (1) implementing decision trees as dags with maximal sharing; (2) guiding a simple compiler with heuristics. We first design new heuristics that are inspired by necessity, a concept from lazy pattern matching that we rephrase in terms of decision tree semantics. Thereby, we simplify previous semantic frameworks and demonstrate a straightforward connection between necessity and decision tree runtime efficiency. We complete our study by experiments, showing that optimizing compilation to decision trees is competitive with the optimizing match compiler of Le Fessant and Maranget (2001).",
+  "is_oa": false,
+  "key": "doi:10.1145/1411304.1411311",
+  "paper_id": "b10043846d7d",
+  "discovered_at": "2026-12-07T01:41:12.526945+00:00",
+  "updated_at": "2026-12-07T01:41:12.526953+00:00",
+  "source_query": "\"compiling pattern matching\" | \"compilation of pattern matching\" | \"pattern matching\" decision tree compiler | \"pattern matching\" backtracking automaton | \"pattern matching\" exhaustiveness checking | \"or-patterns\" compilation | \"view patterns\" compilation | \"pattern matching\" intermediate representation"
+}
